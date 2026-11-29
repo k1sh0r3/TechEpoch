@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-11-29T06:24:09.881Z",
+  "updatedAt": "2026-11-29T20:07:50.119Z",
   "totalItems": 120,
   "categories": {
-    "AI": 58,
+    "AI": 56,
     "Robotics": 14,
     "Machine Learning": 4,
-    "Research": 41,
-    "Tech": 3
+    "Research": 42,
+    "Tech": 4
   },
   "items": [
     {
@@ -18,16 +18,6 @@
       "summary": "",
       "category": "AI",
       "score": 55.602
-    },
-    {
-      "id": "87-of-the-anthropic-power-will-come-from-gas-and-11-from-coa-fkbup2",
-      "title": "87% of the Anthropic power will come from gas and 11% from coal in 2028",
-      "url": "https://betterdatacenterproject.com/2026/11/16/how-ai-is-powered-a-breakdown-of-byop-and-grid-power/",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-11-22T08:57:34Z",
-      "summary": "",
-      "category": "AI",
-      "score": 52.624
     },
     {
       "id": "gemini-refused-to-give-me-the-lyrics-to-twinkle-twinkle-litt-rtebm1",
@@ -130,6 +120,16 @@
       "score": 51.801
     },
     {
+      "id": "spectral-imaging-through-time-elad-orbach-u3ibms",
+      "title": "Spectral imaging through time – Elad Orbach",
+      "url": "https://eladorbach.com/writing/rolling-shutter-multispectral/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-11-29T16:37:15Z",
+      "summary": "",
+      "category": "AI",
+      "score": 51.64
+    },
+    {
       "id": "kagi-mail-public-beta-8138ev",
       "title": "Kagi Mail (public beta)",
       "url": "https://blog.kagi.com/kagi-mail-public-beta",
@@ -148,16 +148,6 @@
       "summary": "",
       "category": "AI",
       "score": 51.186
-    },
-    {
-      "id": "show-hn-i-built-a-game-where-you-are-an-llm-s-subagent-elp55a",
-      "title": "Show HN: I built a game where you are an LLM's subagent",
-      "url": "https://github.com/gulivan/worker755",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-11-22T13:56:58Z",
-      "summary": "",
-      "category": "AI",
-      "score": 51.141
     },
     {
       "id": "openai-may-be-in-cost-control-mode-6qbyvi",
@@ -260,16 +250,6 @@
       "score": 47.342
     },
     {
-      "id": "gpt-6-2-astra-is-the-first-model-to-beat-googlers-code-golf--rvwqqy",
-      "title": "GPT-6.2 Astra is the first model to beat Googlers' code golf records",
-      "url": "https://bjin.github.io/go-codegolf-benchmark/#leaderboard",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-11-22T16:44:48Z",
-      "summary": "",
-      "category": "AI",
-      "score": 46.862
-    },
-    {
       "id": "cybersecurity-researchers-aren-t-happy-about-the-guardrails--1efk70",
       "title": "Cybersecurity researchers aren't happy about the guardrails on Anthropic's Fable",
       "url": "https://techcrunch.com/2026/06/10/cybersecurity-researchers-arent-happy-about-the-guardrails-on-anthropics-fable/",
@@ -300,16 +280,6 @@
       "score": 45.182
     },
     {
-      "id": "google-search-alternative-kagi-launches-gmail-rival-58ssgj",
-      "title": "Google search alternative Kagi launches Gmail rival",
-      "url": "https://arstechnica.com/gadgets/2026/11/google-search-alternative-kagi-launches-gmail-rival/",
-      "sourceName": "Ars Technica",
-      "publishedAt": "2026-11-25T20:57:09.000Z",
-      "summary": "The pitch is an unusual combination of privacy promises and AI features.",
-      "category": "AI",
-      "score": 44.466
-    },
-    {
       "id": "a-legendary-philosopher-isn-t-buying-anthropic-s-consciousne-31ct2a",
       "title": "A legendary philosopher isn’t buying Anthropic’s consciousness argument",
       "url": "https://www.technologyreview.com/2026/11/23/1149569/a-legendary-philosopher-isnt-buying-anthropics-consciousness-argument/",
@@ -320,6 +290,16 @@
       "score": 44.337
     },
     {
+      "id": "google-search-alternative-kagi-launches-gmail-rival-58ssgj",
+      "title": "Google search alternative Kagi launches Gmail rival",
+      "url": "https://arstechnica.com/gadgets/2026/11/google-search-alternative-kagi-launches-gmail-rival/",
+      "sourceName": "Ars Technica",
+      "publishedAt": "2026-11-25T20:57:09.000Z",
+      "summary": "The pitch is an unusual combination of privacy promises and AI features.",
+      "category": "AI",
+      "score": 44.101
+    },
+    {
       "id": "a-familiar-iranian-hacking-group-has-found-a-new-way-to-caus-dvt0ac",
       "title": "A familiar Iranian hacking group has found a new way to cause chaos",
       "url": "https://arstechnica.com/security/2026/11/a-familiar-iranian-hacking-group-has-found-a-new-way-to-cause-chaos/",
@@ -327,7 +307,7 @@
       "publishedAt": "2026-11-25T14:29:43.000Z",
       "summary": "France blames an Iranian cyber unit for sabotaging hundreds of supermarket freezers.",
       "category": "AI",
-      "score": 44.282
+      "score": 43.963
     },
     {
       "id": "half-of-nasa-s-aging-mars-fleet-knocked-offline-by-technical-m26vra",
@@ -338,16 +318,6 @@
       "summary": "Perseverance is having trouble transmitting to Earth. Odyssey is rapidly burning through its waning fuel supply.",
       "category": "AI",
       "score": 43.925
-    },
-    {
-      "id": "how-gemini-is-changing-the-game-for-golden-state-s-organizat-yymaj8",
-      "title": "How Gemini is changing the game for Golden State's organization and fans.",
-      "url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
-      "sourceName": "Google AI Blog",
-      "publishedAt": "2026-11-24T16:00:00.000Z",
-      "summary": "Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries, and Chase Center. See the news.",
-      "category": "AI",
-      "score": 43.802
     },
     {
       "id": "if-you-are-still-calling-ai-artificial-intelligence-you-are--isxrjv",
@@ -400,6 +370,16 @@
       "score": 43.699
     },
     {
+      "id": "how-gemini-is-changing-the-game-for-golden-state-s-organizat-yymaj8",
+      "title": "How Gemini is changing the game for Golden State's organization and fans.",
+      "url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
+      "sourceName": "Google AI Blog",
+      "publishedAt": "2026-11-24T16:00:00.000Z",
+      "summary": "Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries, and Chase Center. See the news.",
+      "category": "AI",
+      "score": 43.603
+    },
+    {
       "id": "quartz-has-acquired-intelligentsia-ai-an-artificial-intellig-gfmk84",
       "title": "Quartz has acquired Intelligentsia.ai, an artificial intelligence research firm",
       "url": "https://qz.com/887545/quartz-has-acquired-intelligentsia-ai-an-artificial-intelligence-research-firm/",
@@ -428,16 +408,6 @@
       "summary": "",
       "category": "Robotics",
       "score": 43.602
-    },
-    {
-      "id": "a-more-tailored-google-search-that-s-uniquely-yours-4chx1m",
-      "title": "A more tailored Google Search that’s uniquely yours",
-      "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
-      "sourceName": "Google AI Blog",
-      "publishedAt": "2026-11-23T17:00:00.000Z",
-      "summary": "Get more helpful Search responses by securely opting in to connect Google Wallet, Drive, and the Gemini app to Personal Intelligence in AI Mode.",
-      "category": "AI",
-      "score": 43.497
     },
     {
       "id": "which-jobs-will-ai-artificial-intelligence-kill-f8du5g",
@@ -508,6 +478,16 @@
       "summary": "",
       "category": "Robotics",
       "score": 43.477
+    },
+    {
+      "id": "a-more-tailored-google-search-that-s-uniquely-yours-4chx1m",
+      "title": "A more tailored Google Search that’s uniquely yours",
+      "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
+      "sourceName": "Google AI Blog",
+      "publishedAt": "2026-11-23T17:00:00.000Z",
+      "summary": "Get more helpful Search responses by securely opting in to connect Google Wallet, Drive, and the Gemini app to Personal Intelligence in AI Mode.",
+      "category": "AI",
+      "score": 43.373
     },
     {
       "id": "the-ai-daily-brief-formerly-the-ai-breakdown-artificial-inte-7k9v29",
@@ -637,7 +617,7 @@
       "publishedAt": "2026-11-19T18:00:00.000Z",
       "summary": "Give your agents access to hundreds of tools while using fewer tokens with Tool Retrieval, now in preview in the Gemini API.",
       "category": "AI",
-      "score": 43.069
+      "score": 43.052
     },
     {
       "id": "the-gemini-app-is-now-available-on-lower-memory-android-devi-f4q034",
@@ -647,7 +627,7 @@
       "publishedAt": "2026-11-18T17:00:00.000Z",
       "summary": "The Google Gemini app now supports lower-memory Android devices. Access Gemini Live and custom image creation on your phone. Download the app today.",
       "category": "AI",
-      "score": 43.041
+      "score": 43.031
     },
     {
       "id": "put-gemini-to-work-for-you-pfe3ek",
@@ -657,7 +637,7 @@
       "publishedAt": "2026-11-17T17:00:00.000Z",
       "summary": "Tasks in Gemini is now free of charge in six countries, with new features starting in the U.S. and deeper Google Workspace integration to get things done on your behalf.",
       "category": "AI",
-      "score": 43.025
+      "score": 43.019
     },
     {
       "id": "google-search-gets-a-major-upgrade-with-gemini-4-hydrogen-2papnd",
@@ -897,7 +877,7 @@
       "publishedAt": "2026-11-25T18:59:59.000Z",
       "summary": "Camera-controlled video generation re-renders a video along a target camera trajectory, yet moving the camera around an object, the most natural way to change the viewpoint of an object-centric scene, remains difficult. ",
       "category": "Research",
-      "score": 37.759
+      "score": 37.057
     },
     {
       "id": "tracking-any-point-with-agentic-visual-reasoning-aki6a4",
@@ -907,7 +887,7 @@
       "publishedAt": "2026-11-25T18:59:58.000Z",
       "summary": "A general-purpose Vision-Language Model (VLM) has surpassed expert vision models in many domains such as object detection and video recognition. However, point correspondence is known to be challenging for VLMs since it ",
       "category": "Research",
-      "score": 37.759
+      "score": 37.057
     },
     {
       "id": "spectrum-adaptation-of-ai-native-autoencoder-communications--eyxziy",
@@ -917,7 +897,7 @@
       "publishedAt": "2026-11-25T18:59:57.000Z",
       "summary": "End-to-end physical-layer learning replaces separate modulation, coding, and detection operations with an autoencoder (AE) that consists of a jointly trained encoder-decoder pair at the transmitter and the receiver. This",
       "category": "Research",
-      "score": 37.759
+      "score": 37.057
     },
     {
       "id": "improving-and-expanding-video-editing-capabilities-without-v-ccztdt",
@@ -927,7 +907,7 @@
       "publishedAt": "2026-11-25T18:59:55.000Z",
       "summary": "Image editing models can follow a wide range of instructions, but video editing models still lag behind, limited in part by the difficulty of collecting paired source and edited videos. Is it possible to transfer advance",
       "category": "Research",
-      "score": 37.759
+      "score": 37.057
     },
     {
       "id": "luxavatar-real-time-relightable-head-avatars-via-causal-neur-rkkpm2",
@@ -937,7 +917,7 @@
       "publishedAt": "2026-11-25T18:59:46.000Z",
       "summary": "We present LuxAvatar, a feed-forward framework for real-time head avatar animation and relighting from a single portrait. To achieve both 3D controllability and complex facial light transport, we factorize avatar synthes",
       "category": "Research",
-      "score": 37.759
+      "score": 37.057
     },
     {
       "id": "a-mesh-for-every-moment-hyn18w",
@@ -947,7 +927,7 @@
       "publishedAt": "2026-11-25T18:59:45.000Z",
       "summary": "We present MEMO (a Mesh for Every MOment), a method that reconstructs the geometry of complete dynamic scenes, captured by multiple synchronized cameras, and extracts a mesh at every frame. Existing dynamic Gaussian spla",
       "category": "Research",
-      "score": 37.759
+      "score": 37.057
     },
     {
       "id": "tokenisation-is-not-in-apx-bjcs4d",
@@ -957,7 +937,7 @@
       "publishedAt": "2026-11-25T18:59:38.000Z",
       "summary": "In this paper, we prove that, unless P=NP, no polynomial-time algorithm can find a tokeniser whose objective is within any constant factor of the optimum, meaning that tokenisation is not in the APX complexity class. We ",
       "category": "Research",
-      "score": 37.759
+      "score": 37.057
     },
     {
       "id": "dexlink-synthesizing-dexterous-behaviors-from-chained-hand-o-6hlhx5",
@@ -967,7 +947,7 @@
       "publishedAt": "2026-11-25T18:59:36.000Z",
       "summary": "Synthesizing diverse dexterous manipulation policies is challenging: existing simulation-based approaches rely on human demonstrations which are difficult to scale, or use generic reward functions, which provide limited ",
       "category": "Research",
-      "score": 37.759
+      "score": 37.057
     },
     {
       "id": "can-image-generation-help-visual-reasoning-an-empirical-stud-c4grfb",
@@ -977,7 +957,7 @@
       "publishedAt": "2026-11-25T18:59:31.000Z",
       "summary": "Language models think in words; then multimodal models might think in images. We test whether a generated helper improves the answer to a visual question. A model describes the helper it needs and then answers using the ",
       "category": "Research",
-      "score": 37.758
+      "score": 37.057
     },
     {
       "id": "attack-policy-selection-can-mislead-monitor-evaluators-trp52p",
@@ -987,7 +967,7 @@
       "publishedAt": "2026-11-25T18:59:28.000Z",
       "summary": "AI monitors, classifiers that flag dangerous behaviour by AI agents, are often evaluated against transcripts generated by attack policies acting as proxies for dangerous behaviour in deployment. We evaluate an ex-product",
       "category": "Research",
-      "score": 37.758
+      "score": 37.057
     },
     {
       "id": "merloc-robust-robot-localization-in-dynamic-environments-wit-u5tc99",
@@ -997,7 +977,7 @@
       "publishedAt": "2026-11-25T18:59:23.000Z",
       "summary": "Robots operating in previously mapped spaces must localize accurately despite moving people and rearranged objects. Most localization pipelines match the query against a sparse set of captured reference images retrieved ",
       "category": "Research",
-      "score": 37.758
+      "score": 37.057
     },
     {
       "id": "dynmf2-rigid-motion-factorization-by-expectation-maximizatio-kozjlw",
@@ -1007,7 +987,7 @@
       "publishedAt": "2026-11-25T18:59:14.000Z",
       "summary": "A single casual video leaves a moving scene under-determined: a point seen once from each place can slide toward or away from the camera and still match every frame. We constrain the reconstruction with the structure of ",
       "category": "Research",
-      "score": 37.758
+      "score": 37.057
     },
     {
       "id": "a-gene-informed-benchmark-for-bioscoring-of-pathology-founda-wt9tcw",
@@ -1017,7 +997,7 @@
       "publishedAt": "2026-11-25T18:59:13.000Z",
       "summary": "Pathology foundation models are usually compared by their performance on downstream tasks such as classification and retrieval. While such benchmarks measure how useful a model is, they provide no insight into the biolog",
       "category": "Research",
-      "score": 37.758
+      "score": 37.057
     },
     {
       "id": "high-fidelity-image-matting-with-pixel-space-diffusion-trans-cfcr4m",
@@ -1027,7 +1007,7 @@
       "publishedAt": "2026-11-25T18:59:12.000Z",
       "summary": "Diffusion models have shown strong potential for image matting by transferring generative priors learned from large-scale pretraining. However, existing approaches largely rely on latent diffusion models, whose compresse",
       "category": "Research",
-      "score": 37.758
+      "score": 37.057
     },
     {
       "id": "diverse-alternative-reasoning-traces-for-hard-math-problems-516lff",
@@ -1037,7 +1017,7 @@
       "publishedAt": "2026-11-25T18:59:11.000Z",
       "summary": "Post-training large language models (LLMs) for mathematical reasoning often relies on accepted traces whose final answers pass a verifier. For hard math problems, however, such traces can be rare under independent Monte ",
       "category": "Research",
-      "score": 37.758
+      "score": 37.057
     },
     {
       "id": "one-ocean-many-tasks-a-data-grounded-simulation-suite-and-be-mydeay",
@@ -1047,7 +1027,7 @@
       "publishedAt": "2026-11-25T18:58:56.000Z",
       "summary": "Simulation is essential for marine robotics, yet existing platforms often trade off between visually realistic worlds, high-throughput experimentation, and ocean-condition realism grounded in real data. We present OneOce",
       "category": "Research",
-      "score": 37.758
+      "score": 37.057
     },
     {
       "id": "mixture-of-loops-transformer-lbgjch",
@@ -1057,7 +1037,7 @@
       "publishedAt": "2026-11-25T18:58:53.000Z",
       "summary": "Looped Transformers boost expressivity by reusing shared layers across loops, yet at the cost of efficiency. Pushing their expressivity-efficiency frontier requires rethinking the core mechanism connecting adjacent loops",
       "category": "Research",
-      "score": 37.758
+      "score": 37.057
     },
     {
       "id": "bench-benchmarking-multi-user-task-completion-in-shared-inte-mhuple",
@@ -1067,7 +1047,7 @@
       "publishedAt": "2026-11-25T18:58:42.000Z",
       "summary": "Voice agents in shared spaces must satisfy interdependent multi-user requests while upholding per-user authority, privacy, and task constraints. Existing evaluations offer limited coverage when participants react through",
       "category": "Research",
-      "score": 37.758
+      "score": 37.057
     },
     {
       "id": "memory-is-not-ground-truth-revising-navigation-authority-und-tchhj3",
@@ -1077,7 +1057,7 @@
       "publishedAt": "2026-11-25T18:57:52.000Z",
       "summary": "Vision-language models (VLMs) enable robots to reason about semantic and spatio-temporal context, verify task-relevant objects, and guide sensing and navigation. Persistent memory can reduce redundant search for field ro",
       "category": "Research",
-      "score": 37.757
+      "score": 37.057
     },
     {
       "id": "cairn-object-centric-3d-trajectory-priors-for-steering-froze-9jtj4w",
@@ -1087,7 +1067,7 @@
       "publishedAt": "2026-11-25T18:57:29.000Z",
       "summary": "Vision-language-action models (VLAs) are capable low-level controllers, but they tie where objects go to the layouts they were trained on: when objects are moved or obstacles block the way, they carry them to the wrong p",
       "category": "Research",
-      "score": 37.757
+      "score": 37.057
     },
     {
       "id": "livevae-causal-window-attention-makes-efficient-streaming-vi-mc7ww",
@@ -1097,7 +1077,7 @@
       "publishedAt": "2026-11-25T18:57:14.000Z",
       "summary": "While video diffusion models have grown faster and increasingly streamable, the video VAE remains a primary latency bottleneck across interactive generation and editing pipelines. Existing VAEs and their acceleration met",
       "category": "Research",
-      "score": 37.757
+      "score": 37.056
     },
     {
       "id": "agentic-longlive-asynchronous-agentic-memory-for-long-video--bwo11x",
@@ -1107,7 +1087,7 @@
       "publishedAt": "2026-11-25T18:54:03.000Z",
       "summary": "Real-time autoregressive video generators stream minutes of video and accept new prompts on the fly, but struggle to keep people, objects, and places consistent over a long interactive story. Agent systems provide such m",
       "category": "Research",
-      "score": 37.755
+      "score": 37.055
     },
     {
       "id": "probfas-probabilistic-video-frame-selection-for-mllms-via-mu-lqjov0",
@@ -1117,7 +1097,7 @@
       "publishedAt": "2026-11-25T18:53:10.000Z",
       "summary": "Processing long videos with multimodal large language models (MLLMs) is prohibitively expensive, making informative frame selection essential for accurate video understanding. The default uniform sampling often misses ta",
       "category": "Research",
-      "score": 37.755
+      "score": 37.055
     },
     {
       "id": "enhancing-maritime-domain-awareness-using-latent-space-repre-yfly08",
@@ -1127,7 +1107,7 @@
       "publishedAt": "2026-11-25T18:51:36.000Z",
       "summary": "This work presents a novel application of Earth Observation (EO) embeddings for Maritime Domain Awareness (MDA) from the perspective of the geospatial foundation model TerraMind. By operating directly on compressed laten",
       "category": "Research",
-      "score": 37.754
+      "score": 37.054
     },
     {
       "id": "what-a-drop-reveals-sim-to-real-material-estimation-for-defo-lfyepv",
@@ -1137,7 +1117,7 @@
       "publishedAt": "2026-11-25T18:47:56.000Z",
       "summary": "How an object deforms when it hits the ground reveals what it is made of. From a single real video of a drop, we estimate a deformable object's density-normalized stiffness $E/ρ$, and its yield stress $σ_Y/ρ$ when the im",
       "category": "Research",
-      "score": 37.751
+      "score": 37.053
     },
     {
       "id": "interpretable-and-accurate-hybrid-decision-trees-with-select-g0m34q",
@@ -1147,7 +1127,7 @@
       "publishedAt": "2026-11-25T18:45:35.000Z",
       "summary": "Decision trees are among the most well-known interpretable models in Machine Learning. Over the years, a wide variety of strategies have been proposed to define split conditions within the greedy learning framework, aimi",
       "category": "Research",
-      "score": 37.75
+      "score": 37.052
     },
     {
       "id": "finedex-bridging-fine-grained-human-object-interaction-gener-9pvy5j",
@@ -1157,7 +1137,7 @@
       "publishedAt": "2026-11-25T18:40:47.000Z",
       "summary": "Dexterity is, at its core, finger-level control, yet existing dexterous manipulation and human-object interaction (HOI) generation methods rarely let one specify how an interaction is performed: five-fingered hands are o",
       "category": "Research",
-      "score": 37.747
+      "score": 37.05
     },
     {
       "id": "stranger-things-when-objects-appear-without-their-typical-ne-ybug6d",
@@ -1167,7 +1147,7 @@
       "publishedAt": "2026-11-25T18:39:28.000Z",
       "summary": "Visual context is a powerful cue for object recognition: scenes inform what, where, and at what scale objects are likely to appear. Yet over-reliance on context becomes a failure mode when models predict objects based on",
       "category": "Research",
-      "score": 37.746
+      "score": 37.05
     },
     {
       "id": "towards-closing-the-performance-gap-in-cross-modal-place-rec-3jly2t",
@@ -1177,37 +1157,57 @@
       "publishedAt": "2026-11-25T18:38:09.000Z",
       "summary": "Cross-modal place recognition (CMPR) matches natural language descriptions against databases of geo-tagged reference images, enabling localization without visual queries. Despite its potential for language-guided navigat",
       "category": "Research",
-      "score": 37.745
+      "score": 37.049
     },
     {
-      "id": "attention-kmart-shoppers-music-played-over-the-store-pa-8ioh89",
-      "title": "Attention Kmart shoppers – music played over the store PA",
-      "url": "https://www.attentionshoppers.net/",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-11-29T02:24:23Z",
-      "summary": "",
-      "category": "Tech",
-      "score": 19.581
+      "id": "how-much-do-coding-agents-over-edit-and-why-an-empirical-stu-gp21ja",
+      "title": "How Much Do Coding Agents Over-Edit, and Why? An Empirical Study of Unneeded Edits in Repository-Level Agent Patches",
+      "url": "http://arxiv.org/abs/2611.34875v1",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-11-25T18:37:06.000Z",
+      "summary": "Agent patches are larger than developers', which is widely read as over-editing. But patch size does not say whether the extra edits are needed, what they are, or where they come from. We introduce Delta Residue Attribut",
+      "category": "Research",
+      "score": 37.049
     },
     {
-      "id": "pocketbase-has-moved-off-github-dqkpnk",
-      "title": "PocketBase has moved off GitHub",
-      "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+      "id": "why-i-can-t-sell-you-a-1-email-inbox-3mbge5",
+      "title": "Why I can't sell you a €1 email inbox",
+      "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
       "sourceName": "Hacker News",
-      "publishedAt": "2026-11-28T22:12:15Z",
+      "publishedAt": "2026-11-29T18:35:02Z",
       "summary": "",
       "category": "Tech",
-      "score": 19.185
+      "score": 20.095
     },
     {
-      "id": "the-importance-of-understanding-what-the-fuck-is-going-on-inprdh",
-      "title": "The importance of understanding what the fuck is going on",
-      "url": "https://blog.jsbarretto.com/post/understanding",
+      "id": "trojanmaxxing-one-shotting-vlm-backdoors-with-weight-space-p-9jw512",
+      "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+      "url": "https://arxiv.org/abs/2611.27425",
       "sourceName": "Hacker News",
-      "publishedAt": "2026-11-28T21:41:36Z",
+      "publishedAt": "2026-11-29T17:12:02Z",
       "summary": "",
       "category": "Tech",
-      "score": 19.109
+      "score": 19.685
+    },
+    {
+      "id": "if-you-want-failover-to-work-well-use-it-often-3ze6ig",
+      "title": "If you want failover to work well, use it often",
+      "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-11-29T17:02:54Z",
+      "summary": "",
+      "category": "Tech",
+      "score": 19.658
+    },
+    {
+      "id": "nvidia-seeded-pirated-books-and-shared-them-with-adobe-autho-fjzu51",
+      "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
+      "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-11-29T16:24:27Z",
+      "summary": "",
+      "category": "Tech",
+      "score": 19.656
     }
   ]
 }
