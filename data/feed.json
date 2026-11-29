@@ -1,11 +1,12 @@
 {
-  "updatedAt": "2026-11-28T19:42:44.534Z",
+  "updatedAt": "2026-11-29T06:24:09.881Z",
   "totalItems": 120,
   "categories": {
-    "AI": 59,
+    "AI": 58,
     "Robotics": 14,
-    "Machine Learning": 6,
-    "Research": 41
+    "Machine Learning": 4,
+    "Research": 41,
+    "Tech": 3
   },
   "items": [
     {
@@ -179,16 +180,6 @@
       "score": 50.651
     },
     {
-      "id": "pandex-official-european-law-for-ai-agents-over-mcp-sf71k4",
-      "title": "Pandex – Official European Law for AI Agents, over MCP",
-      "url": "https://www.pandex.io",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-11-21T20:47:41Z",
-      "summary": "",
-      "category": "AI",
-      "score": 50.62
-    },
-    {
       "id": "google-will-make-ai-agents-use-its-mcp-servers-the-gmail-one-u8kpd4",
       "title": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
       "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp/",
@@ -316,17 +307,7 @@
       "publishedAt": "2026-11-25T20:57:09.000Z",
       "summary": "The pitch is an unusual combination of privacy promises and AI features.",
       "category": "AI",
-      "score": 44.832
-    },
-    {
-      "id": "a-familiar-iranian-hacking-group-has-found-a-new-way-to-caus-dvt0ac",
-      "title": "A familiar Iranian hacking group has found a new way to cause chaos",
-      "url": "https://arstechnica.com/security/2026/11/a-familiar-iranian-hacking-group-has-found-a-new-way-to-cause-chaos/",
-      "sourceName": "Ars Technica",
-      "publishedAt": "2026-11-25T14:29:43.000Z",
-      "summary": "France blames an Iranian cyber unit for sabotaging hundreds of supermarket freezers.",
-      "category": "AI",
-      "score": 44.601
+      "score": 44.466
     },
     {
       "id": "a-legendary-philosopher-isn-t-buying-anthropic-s-consciousne-31ct2a",
@@ -339,6 +320,16 @@
       "score": 44.337
     },
     {
+      "id": "a-familiar-iranian-hacking-group-has-found-a-new-way-to-caus-dvt0ac",
+      "title": "A familiar Iranian hacking group has found a new way to cause chaos",
+      "url": "https://arstechnica.com/security/2026/11/a-familiar-iranian-hacking-group-has-found-a-new-way-to-cause-chaos/",
+      "sourceName": "Ars Technica",
+      "publishedAt": "2026-11-25T14:29:43.000Z",
+      "summary": "France blames an Iranian cyber unit for sabotaging hundreds of supermarket freezers.",
+      "category": "AI",
+      "score": 44.282
+    },
+    {
       "id": "half-of-nasa-s-aging-mars-fleet-knocked-offline-by-technical-m26vra",
       "title": "Half of NASA's aging Mars fleet knocked offline by technical issues",
       "url": "https://arstechnica.com/space/2026/11/half-of-nasas-aging-mars-fleet-knocked-offline-by-technical-issues/",
@@ -346,7 +337,7 @@
       "publishedAt": "2026-11-24T22:50:11.000Z",
       "summary": "Perseverance is having trouble transmitting to Earth. Odyssey is rapidly burning through its waning fuel supply.",
       "category": "AI",
-      "score": 44.155
+      "score": 43.925
     },
     {
       "id": "how-gemini-is-changing-the-game-for-golden-state-s-organizat-yymaj8",
@@ -356,7 +347,7 @@
       "publishedAt": "2026-11-24T16:00:00.000Z",
       "summary": "Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries, and Chase Center. See the news.",
       "category": "AI",
-      "score": 44.002
+      "score": 43.802
     },
     {
       "id": "if-you-are-still-calling-ai-artificial-intelligence-you-are--isxrjv",
@@ -409,16 +400,6 @@
       "score": 43.699
     },
     {
-      "id": "a-more-tailored-google-search-that-s-uniquely-yours-4chx1m",
-      "title": "A more tailored Google Search that’s uniquely yours",
-      "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
-      "sourceName": "Google AI Blog",
-      "publishedAt": "2026-11-23T17:00:00.000Z",
-      "summary": "Get more helpful Search responses by securely opting in to connect Google Wallet, Drive, and the Gemini app to Personal Intelligence in AI Mode.",
-      "category": "AI",
-      "score": 43.621
-    },
-    {
       "id": "quartz-has-acquired-intelligentsia-ai-an-artificial-intellig-gfmk84",
       "title": "Quartz has acquired Intelligentsia.ai, an artificial intelligence research firm",
       "url": "https://qz.com/887545/quartz-has-acquired-intelligentsia-ai-an-artificial-intelligence-research-firm/",
@@ -447,6 +428,16 @@
       "summary": "",
       "category": "Robotics",
       "score": 43.602
+    },
+    {
+      "id": "a-more-tailored-google-search-that-s-uniquely-yours-4chx1m",
+      "title": "A more tailored Google Search that’s uniquely yours",
+      "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
+      "sourceName": "Google AI Blog",
+      "publishedAt": "2026-11-23T17:00:00.000Z",
+      "summary": "Get more helpful Search responses by securely opting in to connect Google Wallet, Drive, and the Gemini app to Personal Intelligence in AI Mode.",
+      "category": "AI",
+      "score": 43.497
     },
     {
       "id": "which-jobs-will-ai-artificial-intelligence-kill-f8du5g",
@@ -646,7 +637,7 @@
       "publishedAt": "2026-11-19T18:00:00.000Z",
       "summary": "Give your agents access to hundreds of tools while using fewer tokens with Tool Retrieval, now in preview in the Gemini API.",
       "category": "AI",
-      "score": 43.086
+      "score": 43.069
     },
     {
       "id": "the-gemini-app-is-now-available-on-lower-memory-android-devi-f4q034",
@@ -656,7 +647,7 @@
       "publishedAt": "2026-11-18T17:00:00.000Z",
       "summary": "The Google Gemini app now supports lower-memory Android devices. Access Gemini Live and custom image creation on your phone. Download the app today.",
       "category": "AI",
-      "score": 43.051
+      "score": 43.041
     },
     {
       "id": "put-gemini-to-work-for-you-pfe3ek",
@@ -666,7 +657,7 @@
       "publishedAt": "2026-11-17T17:00:00.000Z",
       "summary": "Tasks in Gemini is now free of charge in six countries, with new features starting in the U.S. and deeper Google Workspace integration to get things done on your behalf.",
       "category": "AI",
-      "score": 43.031
+      "score": 43.025
     },
     {
       "id": "google-search-gets-a-major-upgrade-with-gemini-4-hydrogen-2papnd",
@@ -676,7 +667,7 @@
       "publishedAt": "2026-11-12T18:00:00.000Z",
       "summary": "We are bringing Gemini 4 Hydrogen to Google Search globally to provide you with more helpful, visual, and intuitive responses.",
       "category": "AI",
-      "score": 43.003
+      "score": 43.002
     },
     {
       "id": "gemini-decisions-api-fast-calibrated-multimodal-decisions-cxwlce",
@@ -686,7 +677,7 @@
       "publishedAt": "2026-11-11T18:00:00.000Z",
       "summary": "Meet the Gemini Decisions API, powered by our state-of-the-art model Gemini Decision for fast, calibrated multimodal decisions.",
       "category": "AI",
-      "score": 43.002
+      "score": 43.001
     },
     {
       "id": "gemini-intelligence-new-features-on-more-devices-bmkdf2",
@@ -739,16 +730,6 @@
       "score": 43
     },
     {
-      "id": "claude-code-sabotage-preliminary-benchmarking-sd7buc",
-      "title": "Claude Code sabotage: preliminary benchmarking",
-      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-11-28T10:37:40Z",
-      "summary": "",
-      "category": "Machine Learning",
-      "score": 42.478
-    },
-    {
       "id": "the-kl-divergence-is-never-negative-except-in-pytorch-p86ouw",
       "title": "The KL Divergence Is Never Negative, Except in PyTorch",
       "url": "https://arxiv.org/abs/2611.30835",
@@ -757,16 +738,6 @@
       "summary": "",
       "category": "Machine Learning",
       "score": 41.874
-    },
-    {
-      "id": "data-processing-incidents-on-inference-providers-xkvwc0",
-      "title": "Data Processing Incidents on Inference Providers",
-      "url": "https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-11-22T02:14:14Z",
-      "summary": "",
-      "category": "Machine Learning",
-      "score": 41.547
     },
     {
       "id": "models-can-communicate-via-inference-servers-despite-being-s-yecih1",
@@ -1207,6 +1178,36 @@
       "summary": "Cross-modal place recognition (CMPR) matches natural language descriptions against databases of geo-tagged reference images, enabling localization without visual queries. Despite its potential for language-guided navigat",
       "category": "Research",
       "score": 37.745
+    },
+    {
+      "id": "attention-kmart-shoppers-music-played-over-the-store-pa-8ioh89",
+      "title": "Attention Kmart shoppers – music played over the store PA",
+      "url": "https://www.attentionshoppers.net/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-11-29T02:24:23Z",
+      "summary": "",
+      "category": "Tech",
+      "score": 19.581
+    },
+    {
+      "id": "pocketbase-has-moved-off-github-dqkpnk",
+      "title": "PocketBase has moved off GitHub",
+      "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-11-28T22:12:15Z",
+      "summary": "",
+      "category": "Tech",
+      "score": 19.185
+    },
+    {
+      "id": "the-importance-of-understanding-what-the-fuck-is-going-on-inprdh",
+      "title": "The importance of understanding what the fuck is going on",
+      "url": "https://blog.jsbarretto.com/post/understanding",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-11-28T21:41:36Z",
+      "summary": "",
+      "category": "Tech",
+      "score": 19.109
     }
   ]
 }
