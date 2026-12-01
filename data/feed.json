@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-11-30T07:04:15.404Z",
+  "updatedAt": "2026-12-01T01:27:07.309Z",
   "totalItems": 120,
   "categories": {
-    "AI": 57,
-    "Robotics": 14,
+    "AI": 60,
+    "Robotics": 16,
     "Machine Learning": 4,
-    "Research": 45
+    "Research": 40
   },
   "items": [
     {
@@ -19,6 +19,26 @@
       "score": 55.602
     },
     {
+      "id": "i-built-an-llm-where-gemini-4-wrote-the-initial-weights-as-c-k3ps9t",
+      "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
+      "url": "https://weights-as-code.pages.dev/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-11-30T13:00:19Z",
+      "summary": "",
+      "category": "AI",
+      "score": 54.853
+    },
+    {
+      "id": "initial-assessment-of-anthropic-s-findings-on-lattice-crypto-e9w9pm",
+      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)",
+      "url": "https://cirg.org/statements/1/?dedupe",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-11-30T22:55:32Z",
+      "summary": "",
+      "category": "AI",
+      "score": 53.023
+    },
+    {
       "id": "gemini-refused-to-give-me-the-lyrics-to-twinkle-twinkle-litt-rtebm1",
       "title": "Gemini refused to give me the lyrics to Twinkle Twinkle Little Star",
       "url": "https://www.comentr.com/technology/01M88DWQ0R4NCMYR17AFEWRG1F",
@@ -27,6 +47,16 @@
       "summary": "",
       "category": "AI",
       "score": 52.593
+    },
+    {
+      "id": "crowdgpt-a-collaboratively-trained-ai-wlzioj",
+      "title": "CrowdGPT – A Collaboratively Trained AI",
+      "url": "https://www.crowdgpt.net/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-11-30T19:48:01Z",
+      "summary": "",
+      "category": "AI",
+      "score": 52.58
     },
     {
       "id": "llm-agents-work-for-their-parent-companies-not-for-you-cczmy3",
@@ -47,6 +77,16 @@
       "summary": "",
       "category": "AI",
       "score": 52.25
+    },
+    {
+      "id": "cryptanalytic-result-from-anthropic-paper-title-leaked-kaq0p4",
+      "title": "Cryptanalytic result from Anthropic: paper title leaked",
+      "url": "https://twitter.com/justalexoki/status/2127397764250456277",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-11-30T15:41:36Z",
+      "summary": "",
+      "category": "AI",
+      "score": 52.238
     },
     {
       "id": "kagi-watch-xl4dpj",
@@ -139,26 +179,6 @@
       "score": 51.64
     },
     {
-      "id": "kagi-mail-public-beta-8138ev",
-      "title": "Kagi Mail (public beta)",
-      "url": "https://blog.kagi.com/kagi-mail-public-beta",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-11-23T17:17:01Z",
-      "summary": "",
-      "category": "AI",
-      "score": 51.383
-    },
-    {
-      "id": "latent-introspection-llms-can-detect-prior-concept-injection-2m2616",
-      "title": "Latent Introspection: LLMs Can Detect Prior Concept Injections",
-      "url": "https://arxiv.org/abs/2602.20031",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-11-23T22:29:48Z",
-      "summary": "",
-      "category": "AI",
-      "score": 51.186
-    },
-    {
       "id": "openai-may-be-in-cost-control-mode-6qbyvi",
       "title": "OpenAI may be in cost control mode",
       "url": "https://micjm.com/blog/openai-is-in-cost-control-mode/",
@@ -187,6 +207,66 @@
       "summary": "",
       "category": "AI",
       "score": 50.588
+    },
+    {
+      "id": "china-s-new-export-rules-may-block-us-access-to-robotics-har-yao2zm",
+      "title": "China’s new export rules may block US access to robotics hardware",
+      "url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
+      "sourceName": "Ars Technica",
+      "publishedAt": "2026-11-30T22:07:30.000Z",
+      "summary": "US companies like Tesla still depend heavily on China’s robotics supply chain.",
+      "category": "Robotics",
+      "score": 50.464
+    },
+    {
+      "id": "amazon-takes-another-shot-at-productivity-software-this-time-ox40gi",
+      "title": "Amazon takes another shot at productivity software, this time with AI agents",
+      "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+      "sourceName": "Ars Technica",
+      "publishedAt": "2026-11-30T20:13:36.000Z",
+      "summary": "AI agents can make edits, leave comments on documents, spreadsheets, presentations.",
+      "category": "AI",
+      "score": 50.175
+    },
+    {
+      "id": "anthropic-delays-ai-model-training-to-address-safety-self-im-fg5ugh",
+      "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
+      "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+      "sourceName": "Ars Technica",
+      "publishedAt": "2026-11-30T17:22:08.000Z",
+      "summary": "And a new 14-day waiting period is meant to impose a \"speed limit\" on AI \"self-improvement.\"",
+      "category": "AI",
+      "score": 49.76
+    },
+    {
+      "id": "how-agents-are-reshaping-software-engineering-4dmdkt",
+      "title": "How agents are reshaping software engineering",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+      "sourceName": "Google AI Blog",
+      "publishedAt": "2026-11-30T17:00:00.000Z",
+      "summary": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
+      "category": "AI",
+      "score": 49.708
+    },
+    {
+      "id": "openai-says-apple-is-trying-to-crush-its-hardware-ambitions-fxhdul",
+      "title": "OpenAI says Apple is trying to crush its hardware ambitions",
+      "url": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/",
+      "sourceName": "Ars Technica",
+      "publishedAt": "2026-11-30T14:40:03.000Z",
+      "summary": "The former AI partners are trading accusations as they prepare to compete in hardware.",
+      "category": "AI",
+      "score": 49.39
+    },
+    {
+      "id": "greater-zurich-a-frontier-lab-for-physical-ai-s85f62",
+      "title": "Greater Zurich: A frontier lab for physical AI",
+      "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
+      "sourceName": "MIT Tech Review",
+      "publishedAt": "2026-11-30T13:00:00.000Z",
+      "summary": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense",
+      "category": "Robotics",
+      "score": 49.172
     },
     {
       "id": "porting-rockbox-to-an-undocumented-9-aliexpress-yp3-mp3-play-bafmc8",
@@ -227,16 +307,6 @@
       "summary": "The Cairn AI framework is proving to be a boon for defenders and attackers.",
       "category": "AI",
       "score": 48.365
-    },
-    {
-      "id": "review-the-asus-proart-p16-offers-a-glimpse-of-a-future-powe-k8elqg",
-      "title": "Review: The Asus ProArt P16 offers a glimpse of a future powered by local AI",
-      "url": "https://arstechnica.com/reviews/2026/11/review-the-asus-proart-p16-offers-a-glimpse-of-a-future-powered-by-local-ai/",
-      "sourceName": "Ars Technica",
-      "publishedAt": "2026-11-23T12:00:00.000Z",
-      "summary": "The new Asus ProArt laptop costs up to $7,000, but it can run a gaggle of local AI agents.",
-      "category": "AI",
-      "score": 48.161
     },
     {
       "id": "gpt-6-2-astra-solves-a-historical-mystery-253keu",
@@ -287,16 +357,6 @@
       "summary": "",
       "category": "AI",
       "score": 45.182
-    },
-    {
-      "id": "a-legendary-philosopher-isn-t-buying-anthropic-s-consciousne-31ct2a",
-      "title": "A legendary philosopher isn’t buying Anthropic’s consciousness argument",
-      "url": "https://www.technologyreview.com/2026/11/23/1149569/a-legendary-philosopher-isnt-buying-anthropics-consciousness-argument/",
-      "sourceName": "MIT Tech Review",
-      "publishedAt": "2026-11-23T17:36:08.000Z",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Before going public last week, Anthropic named the possibility that AI could be co",
-      "category": "AI",
-      "score": 44.337
     },
     {
       "id": "half-of-nasa-s-aging-mars-fleet-knocked-offline-by-technical-m26vra",
@@ -409,16 +469,6 @@
       "score": 43.602
     },
     {
-      "id": "how-gemini-is-changing-the-game-for-golden-state-s-organizat-yymaj8",
-      "title": "How Gemini is changing the game for Golden State's organization and fans.",
-      "url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
-      "sourceName": "Google AI Blog",
-      "publishedAt": "2026-11-24T16:00:00.000Z",
-      "summary": "Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries, and Chase Center. See the news.",
-      "category": "AI",
-      "score": 43.48
-    },
-    {
       "id": "which-jobs-will-ai-artificial-intelligence-kill-f8du5g",
       "title": "Which jobs will AI (Artificial Intelligence) kill?",
       "url": "http://www.datasciencecentral.com/profiles/blogs/which-jobs-will-ai-artificial-intelligence-kill?xg_source=activity",
@@ -487,6 +537,16 @@
       "summary": "",
       "category": "Robotics",
       "score": 43.477
+    },
+    {
+      "id": "how-gemini-is-changing-the-game-for-golden-state-s-organizat-yymaj8",
+      "title": "How Gemini is changing the game for Golden State's organization and fans.",
+      "url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
+      "sourceName": "Google AI Blog",
+      "publishedAt": "2026-11-24T16:00:00.000Z",
+      "summary": "Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries, and Chase Center. See the news.",
+      "category": "AI",
+      "score": 43.327
     },
     {
       "id": "the-ai-daily-brief-formerly-the-ai-breakdown-artificial-inte-7k9v29",
@@ -616,7 +676,7 @@
       "publishedAt": "2026-11-23T17:00:00.000Z",
       "summary": "Get more helpful Search responses by securely opting in to connect Google Wallet, Drive, and the Gemini app to Personal Intelligence in AI Mode.",
       "category": "AI",
-      "score": 43.297
+      "score": 43.203
     },
     {
       "id": "introducing-tool-retrieval-in-the-gemini-api-7u9jnb",
@@ -626,7 +686,7 @@
       "publishedAt": "2026-11-19T18:00:00.000Z",
       "summary": "Give your agents access to hundreds of tools while using fewer tokens with Tool Retrieval, now in preview in the Gemini API.",
       "category": "AI",
-      "score": 43.041
+      "score": 43.028
     },
     {
       "id": "the-gemini-app-is-now-available-on-lower-memory-android-devi-f4q034",
@@ -636,7 +696,7 @@
       "publishedAt": "2026-11-18T17:00:00.000Z",
       "summary": "The Google Gemini app now supports lower-memory Android devices. Access Gemini Live and custom image creation on your phone. Download the app today.",
       "category": "AI",
-      "score": 43.024
+      "score": 43.017
     },
     {
       "id": "put-gemini-to-work-for-you-pfe3ek",
@@ -646,7 +706,7 @@
       "publishedAt": "2026-11-17T17:00:00.000Z",
       "summary": "Tasks in Gemini is now free of charge in six countries, with new features starting in the U.S. and deeper Google Workspace integration to get things done on your behalf.",
       "category": "AI",
-      "score": 43.015
+      "score": 43.01
     },
     {
       "id": "google-search-gets-a-major-upgrade-with-gemini-4-hydrogen-2papnd",
@@ -709,16 +769,6 @@
       "score": 43
     },
     {
-      "id": "gemini-4-argon-built-to-solve-your-hardest-problems-x23xmu",
-      "title": "Gemini 4 Argon: Built to solve your hardest problems",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon/",
-      "sourceName": "Google AI Blog",
-      "publishedAt": "2026-10-13T16:00:00.000Z",
-      "summary": "We’re giving developers, enterprises, scientists, and consumers access to Gemini 4 Argon, our latest frontier model.",
-      "category": "AI",
-      "score": 43
-    },
-    {
       "id": "the-kl-divergence-is-never-negative-except-in-pytorch-p86ouw",
       "title": "The KL Divergence Is Never Negative, Except in PyTorch",
       "url": "https://arxiv.org/abs/2611.30835",
@@ -737,16 +787,6 @@
       "summary": "",
       "category": "Machine Learning",
       "score": 41.037
-    },
-    {
-      "id": "glm-5-4-toward-generalized-coding-with-our-first-loop-transf-njcadi",
-      "title": "GLM-5.4: Toward generalized coding with our first loop transformer",
-      "url": "https://z.ai/blog/glm-5.4",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-11-23T10:06:43Z",
-      "summary": "",
-      "category": "Machine Learning",
-      "score": 41.01
     },
     {
       "id": "an-introduction-to-uncertainty-in-machine-learning-1tgxqm",
@@ -879,6 +919,16 @@
       "score": 40.612
     },
     {
+      "id": "trentorch-learn-machine-learning-by-building-it-l0xmbk",
+      "title": "TrenTorch: Learn machine learning by building it",
+      "url": "https://trentorch.com/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-11-30T05:25:11Z",
+      "summary": "",
+      "category": "Machine Learning",
+      "score": 39.748
+    },
+    {
       "id": "multiverse-a-trustworthy-tool-use-benchmark-for-real-world-t-4m2a6e",
       "title": "MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses",
       "url": "http://arxiv.org/abs/2611.37957v1",
@@ -886,7 +936,7 @@
       "publishedAt": "2026-11-27T18:59:57.000Z",
       "summary": "As agents improve, users delegate increasingly complex tasks involving sequences of tool calls across multiple services. These requests are often incomplete or constrained, requiring agents to ask for clarification or fo",
       "category": "Research",
-      "score": 38.289
+      "score": 37.561
     },
     {
       "id": "4ever-efficient-and-exact-rendering-for-volumetric-video-wit-s4dyoj",
@@ -896,7 +946,7 @@
       "publishedAt": "2026-11-27T18:59:54.000Z",
       "summary": "Dynamic scene reconstruction methods based on 4D Gaussians suffer from popping, aliasing, and flickering because they inherit the rasterizer approximations of 3D Gaussian Splatting (3DGS). They project primitives instead",
       "category": "Research",
-      "score": 38.289
+      "score": 37.56
     },
     {
       "id": "grounded-in-imagination-belief-guided-embodied-task-planning-wl4k11",
@@ -906,7 +956,7 @@
       "publishedAt": "2026-11-27T18:59:52.000Z",
       "summary": "A robot in a household faces heterogeneous uncertainty: unknown object locations, unstated arrangement preferences, and a housemate who might move things by unclear habits. Such settings require planning that is grounded",
       "category": "Research",
-      "score": 38.289
+      "score": 37.56
     },
     {
       "id": "trackcast-forecasting-object-motion-as-full-surface-3d-point-yqer2q",
@@ -916,7 +966,7 @@
       "publishedAt": "2026-11-27T18:59:48.000Z",
       "summary": "Anticipating how objects move is a fundamental capability of visual intelligence. Point tracks describe this motion independently of appearance, but most point-track forecasters either predict 2D trajectories of in-view ",
       "category": "Research",
-      "score": 38.288
+      "score": 37.56
     },
     {
       "id": "local-matters-calibration-requirements-in-online-conformal-f-w1mytt",
@@ -926,7 +976,7 @@
       "publishedAt": "2026-11-27T18:59:45.000Z",
       "summary": "This paper emphasizes the significance of the Local Calibration Requirement (LCR) for probabilistic forecasting models used in real-time, risk-aware decision support. We first formalize different granularities of calibra",
       "category": "Research",
-      "score": 38.288
+      "score": 37.56
     },
     {
       "id": "native-position-reindexing-for-sparse-attention-jx9nks",
@@ -936,7 +986,7 @@
       "publishedAt": "2026-11-27T18:59:26.000Z",
       "summary": "Sparse attention typically inherits positional encodings designed for dense attention, despite changing each query's context. Although sparse attention bounds the number of attended keys, these encodings retain large ori",
       "category": "Research",
-      "score": 38.288
+      "score": 37.56
     },
     {
       "id": "cogact2-pretraining-simple-vision-language-action-models-for-gtpfqd",
@@ -946,7 +996,7 @@
       "publishedAt": "2026-11-27T18:59:03.000Z",
       "summary": "Since the emergence of vision-language-action (VLA) models, research in generalist robot manipulation has increasingly focused on more complex models, incorporating diverse priors and broader modeling frameworks. While t",
       "category": "Research",
-      "score": 38.288
+      "score": 37.56
     },
     {
       "id": "agnostic-online-learning-with-reliable-abstention-2kf0r2",
@@ -956,7 +1006,7 @@
       "publishedAt": "2026-11-27T18:59:02.000Z",
       "summary": "We study online learning in the adversarial injection model (Goel, Hanneke, Moran, and Shetty, 2023), where each instance is either drawn i.i.d. from an unknown distribution or is an arbitrary adversarial injection. The ",
       "category": "Research",
-      "score": 38.288
+      "score": 37.56
     },
     {
       "id": "jojo4d-bundle-adjustment-strikes-back-in-dynamic-scenes-o54vvi",
@@ -966,7 +1016,7 @@
       "publishedAt": "2026-11-27T18:59:01.000Z",
       "summary": "Accurate 4D reconstruction from a few cameras offers a flexible way to reconstruct dynamic scenes for spatial measurement and robotic interaction. Cameras may be stationary, moving, or mixed, with unknown calibration, ma",
       "category": "Research",
-      "score": 38.288
+      "score": 37.56
     },
     {
       "id": "bowerbird-evolving-and-internalizing-behavioral-strategies-f-7eyz2c",
@@ -976,7 +1026,7 @@
       "publishedAt": "2026-11-27T18:58:37.000Z",
       "summary": "Multimodal agents can now develop websites from reference screenshots through long-horizon workflows of perception, coding, and verification. Existing methods typically train agents through supervised fine-tuning (SFT) o",
       "category": "Research",
-      "score": 38.288
+      "score": 37.56
     },
     {
       "id": "pocketrl-training-a-7b-language-model-with-reinforcement-lea-40qjz9",
@@ -986,7 +1036,7 @@
       "publishedAt": "2026-11-27T18:58:10.000Z",
       "summary": "It is now common to post-train large language models with reinforcement learning with verifiable rewards (RLVR), but its heavy memory use, and hence high cost, is an important bottleneck for RLVR research and a major exp",
       "category": "Research",
-      "score": 38.287
+      "score": 37.56
     },
     {
       "id": "compass-bridging-agentic-reasoning-and-dexterous-policies-vi-rpmjpg",
@@ -996,7 +1046,7 @@
       "publishedAt": "2026-11-27T18:58:09.000Z",
       "summary": "Everyday manipulation requires both reasoning and dexterity. A robot must interpret vague instructions, distinguish targets from similar distractors, keep track of progress, and plan spatial arrangements, while also perf",
       "category": "Research",
-      "score": 38.287
+      "score": 37.56
     },
     {
       "id": "what-can-a-time-series-of-loss-weight-norm-or-neuron-activat-emt6ya",
@@ -1006,7 +1056,7 @@
       "publishedAt": "2026-11-27T18:57:53.000Z",
       "summary": "It is easy to record the loss or weight norm at each step of neural network training. Can one such time series reveal what is changing inside the network? For a scalar quantity $x$ recorded over time, we form delay vecto",
       "category": "Research",
-      "score": 38.287
+      "score": 37.559
     },
     {
       "id": "bench-the-weights-can-ai-agents-debug-neural-networks-go57n6",
@@ -1016,7 +1066,7 @@
       "publishedAt": "2026-11-27T18:57:10.000Z",
       "summary": "Weight-space programming, the ability to read a network's weights and edit them directly without gradients, is an emerging capability of coding agents. We introduce Bench the Weights, a benchmark that tests whether AI ag",
       "category": "Research",
-      "score": 38.286
+      "score": 37.559
     },
     {
       "id": "a-quantum-duality-for-grokking-transformers-4fnfo3",
@@ -1026,7 +1076,7 @@
       "publishedAt": "2026-11-27T18:56:43.000Z",
       "summary": "We present a quantum duality for Transformers, and use it to study Grokking. This duality originates from the exact correspondence between the kernel formulation of Transformers and coherent-state representation of boson",
       "category": "Research",
-      "score": 38.286
+      "score": 37.559
     },
     {
       "id": "mundo-towards-customizable-world-models-bvkrbz",
@@ -1036,7 +1086,7 @@
       "publishedAt": "2026-11-27T18:56:17.000Z",
       "summary": "World models simulate how environments evolve under actions and physical conditions. Existing video models capture rich appearance and motion priors, but implicit scene states limit direct control over the objects and ph",
       "category": "Research",
-      "score": 38.286
+      "score": 37.559
     },
     {
       "id": "sat3d-bench-benchmarking-large-scale-3d-scene-generation-fro-9esbxn",
@@ -1046,7 +1096,7 @@
       "publishedAt": "2026-11-27T18:56:01.000Z",
       "summary": "Generating a large-scale 3D urban scene from a single satellite image requires preserving scene-wide layout, surface appearance, and relative vertical structure. Visual plausibility alone does not establish fidelity to t",
       "category": "Research",
-      "score": 38.285
+      "score": 37.558
     },
     {
       "id": "training-with-honeypots-reshaping-how-llms-fail-under-advers-atuiaj",
@@ -1056,7 +1106,7 @@
       "publishedAt": "2026-11-27T18:52:43.000Z",
       "summary": "Automated red-teaming of Large Language Models (LLMs) commonly relies on attack success rates (ASR) as a proxy for real-world harm, implicitly assuming that judge-detected violations correspond to actionable risk. In pra",
       "category": "Research",
-      "score": 38.283
+      "score": 37.557
     },
     {
       "id": "sharing-the-spotlight-evaluating-robot-shadow-art-in-a-share-eiu4wo",
@@ -1066,7 +1116,7 @@
       "publishedAt": "2026-11-27T18:52:03.000Z",
       "summary": "Robot performance is often evaluated by task success in a fixed environment, even when robots must adapt their behavior around people. We present UMBRA, a multi-robot shadow-art system that uses staged, image-space-decom",
       "category": "Research",
-      "score": 38.282
+      "score": 37.556
     },
     {
       "id": "pisco-sour-blending-distillation-and-demonstrations-for-end--6pt5n8",
@@ -1076,7 +1126,7 @@
       "publishedAt": "2026-11-27T18:50:21.000Z",
       "summary": "End-to-end driving policies that imitate human driving logs are limited by the state coverage of the recordings, which makes these models prone to compounding errors in closed-loop deployment. Addressing this via closed-",
       "category": "Research",
-      "score": 38.281
+      "score": 37.555
     },
     {
       "id": "a-proactive-longitudinal-clinical-agent-for-icu-monitoring-o9vm82",
@@ -1086,7 +1136,7 @@
       "publishedAt": "2026-11-27T18:48:28.000Z",
       "summary": "Intensive care unit (ICU) monitoring requires continuous integration of evolving patient records, yet conventional alarm systems lack comprehensive contextual explanations and patient-specific adaptability, generating re",
       "category": "Research",
-      "score": 38.28
+      "score": 37.554
     },
     {
       "id": "neurosymbolic-disaster-assessment-from-satellite-imagery-c85oav",
@@ -1096,7 +1146,7 @@
       "publishedAt": "2026-11-27T18:47:03.000Z",
       "summary": "After disasters, responders use satellite imagery to quickly assess damage and guide response at scale. As priorities evolve, they need timely answers about affected areas, such as how many homes were destroyed or the de",
       "category": "Research",
-      "score": 38.278
+      "score": 37.554
     },
     {
       "id": "structure-constrained-optimal-transport-for-pulmonary-vessel-dyczlu",
@@ -1106,7 +1156,7 @@
       "publishedAt": "2026-11-27T18:45:16.000Z",
       "summary": "Deformable registration of longitudinal chest CT is essential for tracking pulmonary nodules and assessing disease progression, where the pulmonary vessels provide a dense, physiologically meaningful set of correspondenc",
       "category": "Research",
-      "score": 38.277
+      "score": 37.553
     },
     {
       "id": "generative-ising-models-on-a-quantum-annealer-dv90bv",
@@ -1116,7 +1166,7 @@
       "publishedAt": "2026-11-27T18:44:42.000Z",
       "summary": "We distill a configuration-dependent generative energy into an Ising model with fixed pairwise couplings for a quantum annealer. The student contains auxiliary spins whose Boltzmann weights can be summed exactly to obtai",
       "category": "Research",
-      "score": 38.277
+      "score": 37.552
     },
     {
       "id": "anystitch-generative-large-parallax-image-stitching-3veenx",
@@ -1126,7 +1176,7 @@
       "publishedAt": "2026-11-27T18:44:38.000Z",
       "summary": "Wide field-of-view panorama stitching is important for computational photography and immersive visual applications, but often faces some challenges like severe geometric disparities. The typical \"warp-and-blend\" stitchin",
       "category": "Research",
-      "score": 38.276
+      "score": 37.552
     },
     {
       "id": "instancerecon-instance-decomposed-scene-reconstruction-from--9xx39r",
@@ -1136,7 +1186,7 @@
       "publishedAt": "2026-11-27T18:40:27.000Z",
       "summary": "We introduce a new approach to instance-decomposed 3D scene reconstruction from sparse multi-view RGB images, producing indoor scenes whose objects are individually complete, editable, and high-fidelity. Rather than reco",
       "category": "Research",
-      "score": 38.273
+      "score": 37.55
     },
     {
       "id": "localization-is-sufficient-for-gps-denied-aerial-navigation-gaabuy",
@@ -1146,7 +1196,7 @@
       "publishedAt": "2026-11-27T18:37:15.000Z",
       "summary": "Zero-shot visual place recognition against georeferenced aerial imagery supports accurate GPS-denied UAV position estimation without task-specific training, but existing results rely on prescribed flight paths, inertial ",
       "category": "Research",
-      "score": 38.271
+      "score": 37.548
     },
     {
       "id": "exploring-the-potential-of-multi-objective-optimization-for--n2zwlq",
@@ -1156,57 +1206,7 @@
       "publishedAt": "2026-11-27T18:35:51.000Z",
       "summary": "Single-task neural networks are often trained on a weighted sum of several criteria. Generative models balance reconstruction against latent regularization, self-supervised segmentation combines spatial and biological co",
       "category": "Research",
-      "score": 38.27
-    },
-    {
-      "id": "spatial-but-not-temporal-reward-sparsity-drives-slow-policy--2f7e1k",
-      "title": "Spatial But Not Temporal Reward Sparsity Drives Slow Policy Learning",
-      "url": "http://arxiv.org/abs/2611.37882v1",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-11-27T18:35:27.000Z",
-      "summary": "A primary difference between reinforcement and supervised learning is that rewards are generally sparse in both space and time: few actions yield high reward (spatial sparsity), and rewards may only be provided after tem",
-      "category": "Research",
-      "score": 38.269
-    },
-    {
-      "id": "puns-lost-in-translation-a-location-based-measure-and-benchm-ajj8ey",
-      "title": "Puns Lost in Translation: A Location-Based Measure and Benchmark for English-French Pun Translation",
-      "url": "http://arxiv.org/abs/2611.37881v1",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-11-27T18:35:21.000Z",
-      "summary": "Existing machine translation measures and LLM-as-a-judge setups focus on global fluency and adequacy, so they fail to assess whether English-French translations preserve a pun or wordplay. Pun translation is a hard testb",
-      "category": "Research",
-      "score": 38.269
-    },
-    {
-      "id": "anycam-anything-can-represent-camera-for-video-generation-81e36",
-      "title": "AnyCam: Anything Can Represent Camera for Video Generation",
-      "url": "http://arxiv.org/abs/2611.34944v1",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-11-25T18:59:59.000Z",
-      "summary": "Camera-controlled video generation re-renders a video along a target camera trajectory, yet moving the camera around an object, the most natural way to change the viewpoint of an object-centric scene, remains difficult. ",
-      "category": "Research",
-      "score": 37.057
-    },
-    {
-      "id": "tracking-any-point-with-agentic-visual-reasoning-aki6a4",
-      "title": "Tracking Any Point with Agentic Visual Reasoning",
-      "url": "http://arxiv.org/abs/2611.34943v1",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-11-25T18:59:58.000Z",
-      "summary": "A general-purpose Vision-Language Model (VLM) has surpassed expert vision models in many domains such as object detection and video recognition. However, point correspondence is known to be challenging for VLMs since it ",
-      "category": "Research",
-      "score": 37.057
-    },
-    {
-      "id": "spectrum-adaptation-of-ai-native-autoencoder-communications--eyxziy",
-      "title": "Spectrum Adaptation of AI-Native Autoencoder Communications with Transfer Learning",
-      "url": "http://arxiv.org/abs/2611.34942v1",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-11-25T18:59:57.000Z",
-      "summary": "End-to-end physical-layer learning replaces separate modulation, coding, and detection operations with an autoencoder (AE) that consists of a jointly trained encoder-decoder pair at the transmitter and the receiver. This",
-      "category": "Research",
-      "score": 37.057
+      "score": 37.547
     }
   ]
 }
