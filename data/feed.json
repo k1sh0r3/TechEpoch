@@ -1,23 +1,22 @@
 {
-  "updatedAt": "2026-12-02T01:39:41.165Z",
+  "updatedAt": "2026-12-03T06:37:12.507Z",
   "totalItems": 120,
   "categories": {
-    "AI": 41,
-    "Robotics": 14,
-    "Machine Learning": 4,
-    "Research": 28,
-    "Tech": 33
+    "AI": 53,
+    "Robotics": 15,
+    "Research": 49,
+    "Machine Learning": 3
   },
   "items": [
     {
-      "id": "openai-cuts-gpt-6-2-usage-astra-hits-limits-40-faster-sol-25-luggzk",
-      "title": "OpenAI cuts GPT-6.2 usage: Astra hits limits 40% faster, Sol 25% faster",
-      "url": "https://twitter.com/thsottiaux/status/2125784147889393806",
+      "id": "anthropic-and-openai-should-release-their-secret-internal-mo-37pveg",
+      "title": "Anthropic and OpenAI should release their secret internal models",
+      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
       "sourceName": "Hacker News",
-      "publishedAt": "2026-11-26T03:36:58Z",
+      "publishedAt": "2026-12-02T20:28:54Z",
       "summary": "",
       "category": "AI",
-      "score": 55.602
+      "score": 55.305
     },
     {
       "id": "i-built-an-llm-where-gemini-4-wrote-the-initial-weights-as-c-k3ps9t",
@@ -38,16 +37,6 @@
       "summary": "",
       "category": "AI",
       "score": 53.023
-    },
-    {
-      "id": "gemini-refused-to-give-me-the-lyrics-to-twinkle-twinkle-litt-rtebm1",
-      "title": "Gemini refused to give me the lyrics to Twinkle Twinkle Little Star",
-      "url": "https://www.comentr.com/technology/01M88DWQ0R4NCMYR17AFEWRG1F",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-11-25T04:03:33Z",
-      "summary": "",
-      "category": "AI",
-      "score": 52.593
     },
     {
       "id": "crowdgpt-a-collaboratively-trained-ai-wlzioj",
@@ -110,16 +99,6 @@
       "score": 51.922
     },
     {
-      "id": "top-open-problems-in-mathematics-ranked-by-llm-assessed-impo-8x3lmv",
-      "title": "Top open problems in mathematics ranked by LLM-assessed importance",
-      "url": "https://www.proofatlas.ai/open-problems/",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-11-25T03:01:36Z",
-      "summary": "",
-      "category": "AI",
-      "score": 51.885
-    },
-    {
       "id": "claude-sabotaging-ml-research-tasks-13cvio",
       "title": "Claude sabotaging ML research tasks?",
       "url": "https://twitter.com/RealAstropulse/status/2126119408997466389",
@@ -140,6 +119,16 @@
       "score": 51.64
     },
     {
+      "id": "kagi-us-east4-outage-4bupdt",
+      "title": "Kagi Us-East4 Outage",
+      "url": "https://status.kagi.com/cmx6g51q90c2t1bp7gdhw9x95",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-02T18:17:12Z",
+      "summary": "",
+      "category": "AI",
+      "score": 51.204
+    },
+    {
       "id": "openai-may-be-in-cost-control-mode-6qbyvi",
       "title": "OpenAI may be in cost control mode",
       "url": "https://micjm.com/blog/openai-is-in-cost-control-mode/",
@@ -148,16 +137,6 @@
       "summary": "",
       "category": "AI",
       "score": 51.016
-    },
-    {
-      "id": "much-shorter-version-of-grh-lean-verification-from-anthropic-8vt82t",
-      "title": "Much shorter version of GRH Lean verification from Anthropic",
-      "url": "https://github.com/lsernau/grh-lean",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-11-25T21:48:10Z",
-      "summary": "",
-      "category": "AI",
-      "score": 50.651
     },
     {
       "id": "google-will-make-ai-agents-use-its-mcp-servers-the-gmail-one-u8kpd4",
@@ -200,16 +179,6 @@
       "score": 49.76
     },
     {
-      "id": "how-agents-are-reshaping-software-engineering-4dmdkt",
-      "title": "How agents are reshaping software engineering",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
-      "sourceName": "Google AI Blog",
-      "publishedAt": "2026-11-30T17:00:00.000Z",
-      "summary": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
-      "category": "AI",
-      "score": 49.708
-    },
-    {
       "id": "openai-says-apple-is-trying-to-crush-its-hardware-ambitions-fxhdul",
       "title": "OpenAI says Apple is trying to crush its hardware ambitions",
       "url": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/",
@@ -218,6 +187,16 @@
       "summary": "The former AI partners are trading accusations as they prepare to compete in hardware.",
       "category": "AI",
       "score": 49.39
+    },
+    {
+      "id": "google-reveals-gemini-4-live-and-gemini-4-live-translate-wit-o0ht9c",
+      "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
+      "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
+      "sourceName": "Ars Technica",
+      "publishedAt": "2026-12-02T19:21:36.000Z",
+      "summary": "Google's voice models are finally getting the Gemini 4 treatment.",
+      "category": "AI",
+      "score": 49.327
     },
     {
       "id": "greater-zurich-a-frontier-lab-for-physical-ai-s85f62",
@@ -230,6 +209,16 @@
       "score": 49.172
     },
     {
+      "id": "you-can-now-hail-a-robotaxi-through-uber-in-las-vegas-dt96i0",
+      "title": "You can now hail a robotaxi through Uber in Las Vegas",
+      "url": "https://arstechnica.com/cars/2026/12/you-can-now-hail-a-robotaxi-through-uber-in-las-vegas/",
+      "sourceName": "Ars Technica",
+      "publishedAt": "2026-12-02T13:00:22.000Z",
+      "summary": "The robotaxis join those from Zoox and Waymo on the streets of Sin City.",
+      "category": "Robotics",
+      "score": 48.543
+    },
+    {
       "id": "openai-begins-rolling-out-gpt-6-astra-c7v0s0",
       "title": "OpenAI begins rolling out GPT-6 Astra",
       "url": "https://www.cnbc.com/2026/09/03/open-ai-astra-gpt-6-cyber.html",
@@ -240,14 +229,54 @@
       "score": 48.446
     },
     {
-      "id": "gpt-6-2-astra-solves-a-historical-mystery-253keu",
-      "title": "GPT 6.2 Astra Solves a Historical Mystery",
-      "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-11-25T15:16:53Z",
-      "summary": "",
+      "id": "forget-the-hyperbole-here-s-what-anthropic-s-encryption-pape-7tg5c6",
+      "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
+      "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+      "sourceName": "Ars Technica",
+      "publishedAt": "2026-12-01T19:17:08.000Z",
+      "summary": "New algorithm is wildly impractical. Here's why it matters anyway.",
       "category": "AI",
-      "score": 47.342
+      "score": 46.832
+    },
+    {
+      "id": "the-download-ai-s-impacts-on-cryptography-and-medicine-vej7wq",
+      "title": "The Download: AI’s impacts on cryptography and medicine",
+      "url": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/",
+      "sourceName": "MIT Tech Review",
+      "publishedAt": "2026-12-01T13:10:00.000Z",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Anthropic’s bombshell cryptography breakthrough is kind of fine, actually After da",
+      "category": "AI",
+      "score": 46.373
+    },
+    {
+      "id": "securing-the-enterprise-with-ai-detection-and-response-h2sz2x",
+      "title": "Securing the enterprise with AI detection and response",
+      "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+      "sourceName": "MIT Tech Review",
+      "publishedAt": "2026-12-01T13:00:00.000Z",
+      "summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the result",
+      "category": "AI",
+      "score": 46.361
+    },
+    {
+      "id": "raising-the-stakes-for-enterprise-networks-with-ai-moderniza-99gzrn",
+      "title": "Raising the stakes for enterprise networks with AI modernization",
+      "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+      "sourceName": "MIT Tech Review",
+      "publishedAt": "2026-12-01T12:00:00.000Z",
+      "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tas",
+      "category": "AI",
+      "score": 46.292
+    },
+    {
+      "id": "anthropic-s-bombshell-cryptography-breakthrough-is-kind-of-f-nmonmy",
+      "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+      "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+      "sourceName": "MIT Tech Review",
+      "publishedAt": "2026-12-01T10:25:16.000Z",
+      "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers. The news, which comes after days of spe",
+      "category": "AI",
+      "score": 46.186
     },
     {
       "id": "cybersecurity-researchers-aren-t-happy-about-the-guardrails--1efk70",
@@ -260,6 +289,16 @@
       "score": 45.771
     },
     {
+      "id": "how-agents-are-reshaping-software-engineering-4dmdkt",
+      "title": "How agents are reshaping software engineering",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+      "sourceName": "Google AI Blog",
+      "publishedAt": "2026-11-30T17:00:00.000Z",
+      "summary": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
+      "category": "AI",
+      "score": 45.216
+    },
+    {
       "id": "ai-on-artificial-intelligence-open-network-35szny",
       "title": "AI•ON: Artificial Intelligence Open Network",
       "url": "http://ai-on.org/",
@@ -270,16 +309,6 @@
       "score": 45.182
     },
     {
-      "id": "google-search-alternative-kagi-launches-gmail-rival-58ssgj",
-      "title": "Google search alternative Kagi launches Gmail rival",
-      "url": "https://arstechnica.com/gadgets/2026/11/google-search-alternative-kagi-launches-gmail-rival/",
-      "sourceName": "Ars Technica",
-      "publishedAt": "2026-11-25T20:57:09.000Z",
-      "summary": "The pitch is an unusual combination of privacy promises and AI features.",
-      "category": "AI",
-      "score": 43.877
-    },
-    {
       "id": "if-you-are-still-calling-ai-artificial-intelligence-you-are--isxrjv",
       "title": "If You Are Still Calling AI Artificial Intelligence, You Are Wrong",
       "url": "https://medium.com/@preslavrachev/if-you-are-still-calling-ai-artificial-intelligence-you-are-wrong-89c2e1edb8ca",
@@ -288,16 +317,6 @@
       "summary": "",
       "category": "AI",
       "score": 43.778
-    },
-    {
-      "id": "a-familiar-iranian-hacking-group-has-found-a-new-way-to-caus-dvt0ac",
-      "title": "A familiar Iranian hacking group has found a new way to cause chaos",
-      "url": "https://arstechnica.com/security/2026/11/a-familiar-iranian-hacking-group-has-found-a-new-way-to-cause-chaos/",
-      "sourceName": "Ars Technica",
-      "publishedAt": "2026-11-25T14:29:43.000Z",
-      "summary": "France blames an Iranian cyber unit for sabotaging hundreds of supermarket freezers.",
-      "category": "AI",
-      "score": 43.767
     },
     {
       "id": "what-is-ai-your-artificial-intelligence-questions-answered-v-dtnsyv",
@@ -560,6 +579,406 @@
       "score": 43.301
     },
     {
+      "id": "how-gemini-is-changing-the-game-for-golden-state-s-organizat-yymaj8",
+      "title": "How Gemini is changing the game for Golden State's organization and fans.",
+      "url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
+      "sourceName": "Google AI Blog",
+      "publishedAt": "2026-11-24T16:00:00.000Z",
+      "summary": "Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries, and Chase Center. See the news.",
+      "category": "AI",
+      "score": 43.108
+    },
+    {
+      "id": "a-more-tailored-google-search-that-s-uniquely-yours-4chx1m",
+      "title": "A more tailored Google Search that’s uniquely yours",
+      "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
+      "sourceName": "Google AI Blog",
+      "publishedAt": "2026-11-23T17:00:00.000Z",
+      "summary": "Get more helpful Search responses by securely opting in to connect Google Wallet, Drive, and the Gemini app to Personal Intelligence in AI Mode.",
+      "category": "AI",
+      "score": 43.067
+    },
+    {
+      "id": "introducing-tool-retrieval-in-the-gemini-api-7u9jnb",
+      "title": "Introducing Tool Retrieval in the Gemini API",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
+      "sourceName": "Google AI Blog",
+      "publishedAt": "2026-11-19T18:00:00.000Z",
+      "summary": "Give your agents access to hundreds of tools while using fewer tokens with Tool Retrieval, now in preview in the Gemini API.",
+      "category": "AI",
+      "score": 43.009
+    },
+    {
+      "id": "the-gemini-app-is-now-available-on-lower-memory-android-devi-f4q034",
+      "title": "The Gemini app is now available on lower-memory Android devices.",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/",
+      "sourceName": "Google AI Blog",
+      "publishedAt": "2026-11-18T17:00:00.000Z",
+      "summary": "The Google Gemini app now supports lower-memory Android devices. Access Gemini Live and custom image creation on your phone. Download the app today.",
+      "category": "AI",
+      "score": 43.005
+    },
+    {
+      "id": "put-gemini-to-work-for-you-pfe3ek",
+      "title": "Put Gemini to work for you",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/",
+      "sourceName": "Google AI Blog",
+      "publishedAt": "2026-11-17T17:00:00.000Z",
+      "summary": "Tasks in Gemini is now free of charge in six countries, with new features starting in the U.S. and deeper Google Workspace integration to get things done on your behalf.",
+      "category": "AI",
+      "score": 43.003
+    },
+    {
+      "id": "google-search-gets-a-major-upgrade-with-gemini-4-hydrogen-2papnd",
+      "title": "Google Search gets a major upgrade with Gemini 4 Hydrogen",
+      "url": "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/",
+      "sourceName": "Google AI Blog",
+      "publishedAt": "2026-11-12T18:00:00.000Z",
+      "summary": "We are bringing Gemini 4 Hydrogen to Google Search globally to provide you with more helpful, visual, and intuitive responses.",
+      "category": "AI",
+      "score": 43
+    },
+    {
+      "id": "gemini-decisions-api-fast-calibrated-multimodal-decisions-cxwlce",
+      "title": "Gemini Decisions API: Fast, calibrated multimodal decisions",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/",
+      "sourceName": "Google AI Blog",
+      "publishedAt": "2026-11-11T18:00:00.000Z",
+      "summary": "Meet the Gemini Decisions API, powered by our state-of-the-art model Gemini Decision for fast, calibrated multimodal decisions.",
+      "category": "AI",
+      "score": 43
+    },
+    {
+      "id": "gemini-intelligence-new-features-on-more-devices-bmkdf2",
+      "title": "Gemini Intelligence: New features, on more devices",
+      "url": "https://blog.google/products-and-platforms/platforms/android/gemini-intelligence-november-features-devices/",
+      "sourceName": "Google AI Blog",
+      "publishedAt": "2026-11-10T19:00:00.000Z",
+      "summary": "Gemini Intelligence is rolling out to more devices. See how expanded capabilities across these devices help you do more.",
+      "category": "AI",
+      "score": 43
+    },
+    {
+      "id": "we-re-bringing-adobe-s-creative-and-productivity-tools-close-y3yf8",
+      "title": "We’re bringing Adobe’s creative and productivity tools closer to your everyday Google apps.",
+      "url": "https://blog.google/company-news/inside-google/company-announcements/adobe-google-partnership-integration/",
+      "sourceName": "Google AI Blog",
+      "publishedAt": "2026-11-10T14:00:00.000Z",
+      "summary": "Google and Adobe are integrating creative and productivity tools. Edit PDFs in Drive and use Adobe AI in Gemini. See what’s new in this partnership.",
+      "category": "AI",
+      "score": 43
+    },
+    {
+      "id": "google-cloud-launches-gemini-for-healthcare-cu21dg",
+      "title": "Google Cloud launches Gemini for healthcare.",
+      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-for-healthcare/",
+      "sourceName": "Google AI Blog",
+      "publishedAt": "2026-11-10T13:00:00.000Z",
+      "summary": "Google Cloud launches Gemini for healthcare to unify clinical data and automate workflows. Reduce administrative burnout. See how it works.",
+      "category": "AI",
+      "score": 43
+    },
+    {
+      "id": "gemini-omni-1-2-flash-fast-and-cost-effective-with-longer-cl-jsey39",
+      "title": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/",
+      "sourceName": "Google AI Blog",
+      "publishedAt": "2026-11-05T17:00:00.000Z",
+      "summary": "Gemini Omni 1.2 Flash brings native 15-second video generation and editing, stronger consistency, and 30% lower pricing.",
+      "category": "AI",
+      "score": 43
+    },
+    {
+      "id": "embodiverse-benchmarking-general-physical-intelligence-for-o-i182q3",
+      "title": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
+      "url": "http://arxiv.org/abs/2612.04362v1",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-02T18:59:55.000Z",
+      "summary": "Existing benchmarks for physical AI remain concentrated on a narrow range of robotic platforms and activities, limiting their ability to assess unfamiliar embodiment use in unexpected conditions. We introduce EmbodiVerse",
+      "category": "Research",
+      "score": 42.28
+    },
+    {
+      "id": "egoco-from-egocentric-perception-to-object-centric-collabora-2fpakg",
+      "title": "EgoCo: From Egocentric Perception to Object-Centric Collaborative Carrying",
+      "url": "http://arxiv.org/abs/2612.04361v1",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-02T18:59:55.000Z",
+      "summary": "Two humanoids carrying a long object through unfamiliar rooms must navigate narrow passages, coordinate their motions, and maintain stable support. Existing methods typically rely on external tracking or prescribed motio",
+      "category": "Research",
+      "score": 42.28
+    },
+    {
+      "id": "wamderer-spatially-grounded-world-action-model-for-coherent--x142io",
+      "title": "WAMderer: Spatially Grounded World-Action Model for Coherent Traversals",
+      "url": "http://arxiv.org/abs/2612.04359v1",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-02T18:59:51.000Z",
+      "summary": "Imagining traversals from sparse egocentric observations and a goal image requires predicting where to move and what to see. Yet joint generation can produce camera trajectories that disagree with viewpoint changes in th",
+      "category": "Research",
+      "score": 42.28
+    },
+    {
+      "id": "somawam-learning-how-the-body-meets-the-world-14w753",
+      "title": "SomaWAM: Learning How the Body Meets the World",
+      "url": "http://arxiv.org/abs/2612.04358v1",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-02T18:59:51.000Z",
+      "summary": "Humanoid loco-manipulation requires understanding whole-body motion and physical interactions with the environment. Recent World Action Models (WAMs) have shown promise in this domain by jointly predicting future video a",
+      "category": "Research",
+      "score": 42.28
+    },
+    {
+      "id": "anyh-one-action-chunking-policy-for-any-execution-horizon-2a58mi",
+      "title": "AnyH: One Action-Chunking Policy for Any Execution Horizon",
+      "url": "http://arxiv.org/abs/2612.04360v1",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-02T18:59:51.000Z",
+      "summary": "Modern robot manipulation policies predict action chunks and execute a prefix before replanning. The execution horizon governs a fundamental deployment trade-off: short horizons exhaust their action queue when inference ",
+      "category": "Research",
+      "score": 42.28
+    },
+    {
+      "id": "grounded-policy-learning-for-computer-use-agents-yf4zll",
+      "title": "Grounded Policy Learning for Computer Use Agents",
+      "url": "http://arxiv.org/abs/2612.04357v1",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-02T18:59:45.000Z",
+      "summary": "Multi-modal large language models have given rise to computer use agents (CUAs) that perceive screenshots and operate real desktop applications over long horizons. However, these agents frequently take actions that are p",
+      "category": "Research",
+      "score": 42.279
+    },
+    {
+      "id": "lop3r-long-sequence-panoramic-3d-reconstruction-c04q30",
+      "title": "LoP3R: Long Sequence Panoramic 3D Reconstruction",
+      "url": "http://arxiv.org/abs/2612.04356v1",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-02T18:59:43.000Z",
+      "summary": "Panoramic cameras capture the full $360^\\circ$ surroundings in a single shot, allowing large environments to be scanned efficiently as long panoramic sequences. Existing methods reconstruct such sequences by projecting e",
+      "category": "Research",
+      "score": 42.279
+    },
+    {
+      "id": "rover-interaction-preserving-video-reshooting-cziuiz",
+      "title": "Rover: Interaction-Preserving Video Reshooting",
+      "url": "http://arxiv.org/abs/2612.04354v1",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-02T18:59:32.000Z",
+      "summary": "Extending video reshooting from general scenes to object interactions requires preserving contact, motion, and object state across viewpoints. However, existing synchronized multi-view datasets offer limited coverage of ",
+      "category": "Research",
+      "score": 42.279
+    },
+    {
+      "id": "flip-fast-and-accurate-global-lipschitz-estimation-for-large-xjcr02",
+      "title": "FLIP: Fast and Accurate Global Lipschitz Estimation for Large Feedforward Networks",
+      "url": "http://arxiv.org/abs/2612.04353v1",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-02T18:59:21.000Z",
+      "summary": "The Lipschitz constant of neural networks is widely used in robustness, control, generalization bounds, and training stability. As modern neural networks continue to scale, existing methods for Lipschitz estimation are e",
+      "category": "Research",
+      "score": 42.278
+    },
+    {
+      "id": "praxis-1-from-video-pretraining-to-robot-control-uupss3",
+      "title": "Praxis-1: From Video Pretraining to Robot Control",
+      "url": "http://arxiv.org/abs/2612.04352v1",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-02T18:59:18.000Z",
+      "summary": "Praxis-1 is a visuomotor policy built on a 27B-parameter mixture-of-experts video foundation model. A small action expert reads the video backbone while both denoise the next chunk of video and actions, so the actions ar",
+      "category": "Research",
+      "score": 42.278
+    },
+    {
+      "id": "activebench-benchmarking-indoor-active-reconstruction-in-a-w-cb2e44",
+      "title": "ActiveBench: Benchmarking Indoor Active Reconstruction in a World That Does Not Wait",
+      "url": "http://arxiv.org/abs/2612.04350v1",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-02T18:59:14.000Z",
+      "summary": "Active 3D reconstruction has advanced quickly, yet most methods are developed and compared under favorable assumptions about the environment, sensing, and the clock: scenes are static with known bounds, camera poses and ",
+      "category": "Research",
+      "score": 42.278
+    },
+    {
+      "id": "seeing-motion-from-the-right-perspective-improving-mllms-wit-kqjgez",
+      "title": "Seeing Motion from the Right Perspective: Improving MLLMs with Question-Aligned Relative Trajectories for 4D Understanding",
+      "url": "http://arxiv.org/abs/2612.04349v1",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-02T18:59:03.000Z",
+      "summary": "Understanding motion and evolving spatial relationships in 3D remains challenging for multimodal large language models (MLLMs). 3D trajectories provide explicit motion evidence for such 4D understanding, but from whose m",
+      "category": "Research",
+      "score": 42.278
+    },
+    {
+      "id": "double-conditioning-architecture-a-hybrid-neural-approach-fo-gma44i",
+      "title": "Double Conditioning Architecture: A Hybrid Neural Approach for Refining Multi-Horizon Demand Forecasts",
+      "url": "http://arxiv.org/abs/2612.04348v1",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-02T18:59:02.000Z",
+      "summary": "Multi-horizon demand forecasting presents challenges related to temporal accuracy and cumulative demand volume estimation, even when forecasts are already available. This study proposes Double Conditioning Architecture (",
+      "category": "Research",
+      "score": 42.278
+    },
+    {
+      "id": "ttt-drive-test-time-scene-memory-for-feed-forward-dynamic-ur-40zbfa",
+      "title": "TTT-Drive: Test-Time Scene Memory for Feed-Forward Dynamic Urban Reconstruction",
+      "url": "http://arxiv.org/abs/2612.04347v1",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-02T18:58:20.000Z",
+      "summary": "Feed-forward reconstruction of urban driving scenes must aggregate synchronized multi-camera observations over long temporal horizons while preserving moving traffic participants. Existing methods often rely on global cr",
+      "category": "Research",
+      "score": 42.276
+    },
+    {
+      "id": "spatialdarwin-harness-evolution-for-spatial-reasoning-58sqed",
+      "title": "SpatialDarwin: Harness Evolution for Spatial Reasoning",
+      "url": "http://arxiv.org/abs/2612.04338v1",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-02T18:55:16.000Z",
+      "summary": "Spatial reasoning remains challenging for frontier vision-language models (VLMs). Recent hand-designed harnesses substantially improve spatial reasoning, suggesting that much of the gap is procedural, not perceptual: the",
+      "category": "Research",
+      "score": 42.27
+    },
+    {
+      "id": "inferring-cognitive-profiles-with-cognition-conditioned-deep-tc68do",
+      "title": "Inferring cognitive profiles with cognition-conditioned deep inverse planning",
+      "url": "http://arxiv.org/abs/2612.04336v1",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-02T18:54:53.000Z",
+      "summary": "Bounded rationality proposes that humans think and act as best they can given limited cognitive resources. For example, to solve complex problems, people routinely engage in subtasking, in which they chain together solut",
+      "category": "Research",
+      "score": 42.269
+    },
+    {
+      "id": "native-autoregressive-few-step-video-diffusion-model-k1vbpb",
+      "title": "Native Autoregressive Few-step Video Diffusion Model",
+      "url": "http://arxiv.org/abs/2612.04334v1",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-02T18:53:54.000Z",
+      "summary": "We study whether we can train a native autoregressive video generation model without bidirectional pretraining. Video is a causal visual representation for temporal evolution, yet the common practice of training autoregr",
+      "category": "Research",
+      "score": 42.267
+    },
+    {
+      "id": "rehearse-before-you-act-closed-loop-scene-reconstruction-for-z6njwm",
+      "title": "Rehearse Before You Act: Closed-Loop Scene Reconstruction for Robotic Manipulation",
+      "url": "http://arxiv.org/abs/2612.04330v1",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-02T18:52:12.000Z",
+      "summary": "Robot manipulation requires reasoning about the geometry and articulation of a scene, yet the spatial assumptions behind candidate motions are often implicit. We present StageCraft, a training-free agentic framework that",
+      "category": "Research",
+      "score": 42.263
+    },
+    {
+      "id": "aftermath-predicting-3d-world-motion-from-human-and-robot-ac-yoklcf",
+      "title": "AfterMath: Predicting 3D World Motion from Human and Robot Actions",
+      "url": "http://arxiv.org/abs/2612.04328v1",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-02T18:50:23.000Z",
+      "summary": "Anticipating how the world will respond to our actions is a central aspect of physical intelligence. We study this problem through action-conditioned 3D point trajectory prediction: given an initial image, its 3D pointma",
+      "category": "Research",
+      "score": 42.259
+    },
+    {
+      "id": "actor-critic-neural-control-barrier-functions-for-metric-tem-fpteax",
+      "title": "Actor-Critic Neural Control Barrier Functions for Metric Temporal Logic Tasks",
+      "url": "http://arxiv.org/abs/2612.04327v1",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-02T18:49:55.000Z",
+      "summary": "Recent works have developed control barrier function (CBF) based methods for enforcing safety and temporal constraints in robotic systems. However, synthesizing feedback controllers for nonlinear systems under metric tem",
+      "category": "Research",
+      "score": 42.258
+    },
+    {
+      "id": "rebalance-to-retrieve-closed-loop-semantic-supplementation-f-os2lf8",
+      "title": "Rebalance to Retrieve: Closed-Loop Semantic Supplementation for Image-Text Matching",
+      "url": "http://arxiv.org/abs/2612.04324v1",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-02T18:48:04.000Z",
+      "summary": "Image-text matching compares two representations tacitly assumed to describe the same content at comparable granularity. They usually do not: a caption names a handful of concepts while its image affords many more, or th",
+      "category": "Research",
+      "score": 42.254
+    },
+    {
+      "id": "toward-a-science-of-rl-dynamics-introducing-trait-selection--h0prfg",
+      "title": "Toward a Science of RL Dynamics: Introducing Trait Selection Decomposition",
+      "url": "http://arxiv.org/abs/2612.04323v1",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-02T18:48:01.000Z",
+      "summary": "Why do some model traits become more common during RL training, and which training pressures drive these changes? Identifying the training pressures that make misaligned traits more common is crucial to develop principle",
+      "category": "Research",
+      "score": 42.254
+    },
+    {
+      "id": "what-the-judge-sees-decides-what-it-measures-checking-traini-onw1ae",
+      "title": "What the Judge Sees Decides What It Measures: Checking Training Labels with LLM Judges on Verifiable Financial QA",
+      "url": "http://arxiv.org/abs/2612.04322v1",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-02T18:47:52.000Z",
+      "summary": "LLM judges and model agreement are increasingly used as inexpensive substitutes for answer keys, yet it is often unclear what these signals actually measure. We study this question using 19,269 financial QA items whose r",
+      "category": "Research",
+      "score": 42.254
+    },
+    {
+      "id": "unwrite-deleting-records-from-linear-attention-memory-withou-7ouz2l",
+      "title": "Unwrite: Deleting Records from Linear Attention Memory without Replay",
+      "url": "http://arxiv.org/abs/2612.04321v1",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-02T18:47:33.000Z",
+      "summary": "Deleting a record read at inference time is important for language model assistants when a user has entered wrong or sensitive information. Softmax attention can drop the keys and values of the record, but linear attenti",
+      "category": "Research",
+      "score": 42.253
+    },
+    {
+      "id": "generative-curriculum-learning-z85r5h",
+      "title": "Generative Curriculum Learning",
+      "url": "http://arxiv.org/abs/2612.04319v1",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-02T18:46:04.000Z",
+      "summary": "Curriculum learning, training on data in a defined order rather than at random, has been frustratingly inconsistent for LLM pretraining despite its intuitive appeal, success in reinforcement learning, and ubiquity in hum",
+      "category": "Research",
+      "score": 42.25
+    },
+    {
+      "id": "a-pilot-of-robots-last-exam-jz1ti3",
+      "title": "A Pilot of Robots' Last Exam",
+      "url": "http://arxiv.org/abs/2612.04318v1",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-02T18:43:55.000Z",
+      "summary": "Can a robot determine what a job requires, carry it out, and recognize when it is complete? We introduce Robots' Last Exam (RLE), a simulation-based benchmark that tests whether frontier models can apply their knowledge ",
+      "category": "Research",
+      "score": 42.245
+    },
+    {
+      "id": "counterfeit-agency-and-counterfeit-assessment-of-authorship--q5okbc",
+      "title": "Counterfeit Agency and Counterfeit Assessment of Authorship on Both Sides of the Artifact in Frontline Encounters of the AI Kind",
+      "url": "http://arxiv.org/abs/2612.04312v1",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-02T18:41:52.000Z",
+      "summary": "Generative artificial intelligence (AI) pairs superhuman fluency with inscrutable failures of common sense and context. Building on the Quasi-Creature and the Uncanny Valley of Agency, we extend Robinson et al.'s counter",
+      "category": "Research",
+      "score": 42.24
+    },
+    {
+      "id": "grab-drop-glue-formalizing-deep-learning-s-data-flows-ue28wd",
+      "title": "Grab, Drop, Glue: Formalizing Deep Learning's Data Flows",
+      "url": "http://arxiv.org/abs/2612.04311v1",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-02T18:41:42.000Z",
+      "summary": "Deep learning models implement a mathematical function. Simple enough -- but these functions behave in a manner not found in other fields of mathematics, complicating a mathematical analysis. Functions are broadcast over",
+      "category": "Research",
+      "score": 42.24
+    },
+    {
+      "id": "multi-surface-attack-an-agent-is-only-as-safe-as-its-weakest-o2ia8u",
+      "title": "Multi Surface Attack: An Agent Is Only as Safe as Its Weakest Surface",
+      "url": "http://arxiv.org/abs/2612.04309v1",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-02T18:40:59.000Z",
+      "summary": "Large language model (LLM) agents expose numerous attack surfaces, e.g., user messages, system prompts, tool outputs, environment states etc. Yet existing studies typically inject malicious prompts through only one speci",
+      "category": "Research",
+      "score": 42.239
+    },
+    {
       "id": "caveling-2-mini-post-trained-fine-tuned-inkling-2-mini-km5lqo",
       "title": "Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)",
       "url": "https://caveman.so/news/introducing-caveling-2-mini",
@@ -568,16 +987,6 @@
       "summary": "",
       "category": "Machine Learning",
       "score": 42.174
-    },
-    {
-      "id": "models-can-communicate-via-inference-servers-despite-being-s-yecih1",
-      "title": "Models Can Communicate via Inference Servers Despite Being Sandboxed",
-      "url": "https://www.lesswrong.com/posts/7wzWuLP3HhyBLmKfo/models-can-communicate-via-inference-servers-despite-being",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-11-25T02:34:21Z",
-      "summary": "",
-      "category": "Machine Learning",
-      "score": 41.037
     },
     {
       "id": "an-introduction-to-uncertainty-in-machine-learning-1tgxqm",
@@ -798,416 +1207,6 @@
       "summary": "End-to-end driving policies that imitate human driving logs are limited by the state coverage of the recordings, which makes these models prone to compounding errors in closed-loop deployment. Addressing this via closed-",
       "category": "Research",
       "score": 37.555
-    },
-    {
-      "id": "a-proactive-longitudinal-clinical-agent-for-icu-monitoring-o9vm82",
-      "title": "A Proactive Longitudinal Clinical Agent for ICU Monitoring",
-      "url": "http://arxiv.org/abs/2611.37906v1",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-11-27T18:48:28.000Z",
-      "summary": "Intensive care unit (ICU) monitoring requires continuous integration of evolving patient records, yet conventional alarm systems lack comprehensive contextual explanations and patient-specific adaptability, generating re",
-      "category": "Research",
-      "score": 37.554
-    },
-    {
-      "id": "neurosymbolic-disaster-assessment-from-satellite-imagery-c85oav",
-      "title": "Neurosymbolic disaster assessment from satellite imagery",
-      "url": "http://arxiv.org/abs/2611.37905v1",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-11-27T18:47:03.000Z",
-      "summary": "After disasters, responders use satellite imagery to quickly assess damage and guide response at scale. As priorities evolve, they need timely answers about affected areas, such as how many homes were destroyed or the de",
-      "category": "Research",
-      "score": 37.554
-    },
-    {
-      "id": "structure-constrained-optimal-transport-for-pulmonary-vessel-dyczlu",
-      "title": "Structure-Constrained Optimal Transport for Pulmonary Vessel Point Cloud Registration in Longitudinal Chest CT",
-      "url": "http://arxiv.org/abs/2611.37901v1",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-11-27T18:45:16.000Z",
-      "summary": "Deformable registration of longitudinal chest CT is essential for tracking pulmonary nodules and assessing disease progression, where the pulmonary vessels provide a dense, physiologically meaningful set of correspondenc",
-      "category": "Research",
-      "score": 37.553
-    },
-    {
-      "id": "generative-ising-models-on-a-quantum-annealer-dv90bv",
-      "title": "Generative Ising Models on a Quantum Annealer",
-      "url": "http://arxiv.org/abs/2611.37899v1",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-11-27T18:44:42.000Z",
-      "summary": "We distill a configuration-dependent generative energy into an Ising model with fixed pairwise couplings for a quantum annealer. The student contains auxiliary spins whose Boltzmann weights can be summed exactly to obtai",
-      "category": "Research",
-      "score": 37.552
-    },
-    {
-      "id": "anystitch-generative-large-parallax-image-stitching-3veenx",
-      "title": "AnyStitch: Generative Large Parallax Image Stitching",
-      "url": "http://arxiv.org/abs/2611.37898v1",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-11-27T18:44:38.000Z",
-      "summary": "Wide field-of-view panorama stitching is important for computational photography and immersive visual applications, but often faces some challenges like severe geometric disparities. The typical \"warp-and-blend\" stitchin",
-      "category": "Research",
-      "score": 37.552
-    },
-    {
-      "id": "instancerecon-instance-decomposed-scene-reconstruction-from--9xx39r",
-      "title": "InstanceRecon: Instance-Decomposed Scene Reconstruction from Sparse Views",
-      "url": "http://arxiv.org/abs/2611.37891v1",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-11-27T18:40:27.000Z",
-      "summary": "We introduce a new approach to instance-decomposed 3D scene reconstruction from sparse multi-view RGB images, producing indoor scenes whose objects are individually complete, editable, and high-fidelity. Rather than reco",
-      "category": "Research",
-      "score": 37.55
-    },
-    {
-      "id": "localization-is-sufficient-for-gps-denied-aerial-navigation-gaabuy",
-      "title": "Localization Is Sufficient for GPS-Denied Aerial Navigation",
-      "url": "http://arxiv.org/abs/2611.37888v1",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-11-27T18:37:15.000Z",
-      "summary": "Zero-shot visual place recognition against georeferenced aerial imagery supports accurate GPS-denied UAV position estimation without task-specific training, but existing results rely on prescribed flight paths, inertial ",
-      "category": "Research",
-      "score": 37.548
-    },
-    {
-      "id": "exploring-the-potential-of-multi-objective-optimization-for--n2zwlq",
-      "title": "Exploring the Potential of Multi-objective Optimization for Single-task Model Learning",
-      "url": "http://arxiv.org/abs/2611.37884v1",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-11-27T18:35:51.000Z",
-      "summary": "Single-task neural networks are often trained on a weighted sum of several criteria. Generative models balance reconstruction against latent regularization, self-supervised segmentation combines spatial and biological co",
-      "category": "Research",
-      "score": 37.547
-    },
-    {
-      "id": "warren-buffett-has-died-qfds4b",
-      "title": "Warren Buffett has died",
-      "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-01T23:04:12Z",
-      "summary": "",
-      "category": "Tech",
-      "score": 20.566
-    },
-    {
-      "id": "amazon-ergo-a-fast-cost-effective-open-weights-model-mwe9ro",
-      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
-      "url": "https://www.aboutamazon.com/amazon-ergo",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-01T17:52:30Z",
-      "summary": "",
-      "category": "Tech",
-      "score": 19.783
-    },
-    {
-      "id": "gta-6-and-the-weaponization-of-copyright-ramwm4",
-      "title": "GTA 6 and the weaponization of copyright",
-      "url": "https://blog.dera.page/posts/gta-6-weaponization-of-copyright/",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-01T21:01:18Z",
-      "summary": "",
-      "category": "Tech",
-      "score": 19.577
-    },
-    {
-      "id": "michael-caine-has-died-mpfhd",
-      "title": "Michael Caine has died",
-      "url": "https://deadline.com/2026/12/michael-caine-dead-2-1237237066/",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-01T17:09:12Z",
-      "summary": "",
-      "category": "Tech",
-      "score": 19.436
-    },
-    {
-      "id": "atproto-s-private-data-protocol-is-now-in-beta-8i83w9",
-      "title": "ATProto's private data protocol is now in beta",
-      "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-01T19:07:37Z",
-      "summary": "",
-      "category": "Tech",
-      "score": 19.34
-    },
-    {
-      "id": "bacteria-linked-to-inflammatory-bowel-disease-identified-wit-97cau4",
-      "title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
-      "url": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-01T20:39:45Z",
-      "summary": "",
-      "category": "Tech",
-      "score": 19.326
-    },
-    {
-      "id": "ty-1-0-fast-python-type-checker-and-language-server-h0e9f5",
-      "title": "Ty 1.0: Fast Python type checker and language server",
-      "url": "https://astral.sh/blog/ty-1.0",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-01T16:55:20Z",
-      "summary": "",
-      "category": "Tech",
-      "score": 19.305
-    },
-    {
-      "id": "cryptopocalypse-qqsieh",
-      "title": "Cryptopocalypse",
-      "url": "https://www.argmin.net/p/cryptopocalypse",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-01T15:37:49Z",
-      "summary": "",
-      "category": "Tech",
-      "score": 19.167
-    },
-    {
-      "id": "the-cost-of-a-story-and-how-it-s-gone-since-we-removed-the-p-jh0ebf",
-      "title": "The cost of a story, and how it’s gone since we removed the paywall",
-      "url": "https://www.sltrib.com/annual-report-2026/",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-01T21:14:21Z",
-      "summary": "",
-      "category": "Tech",
-      "score": 19.074
-    },
-    {
-      "id": "unnatural-maths-nu2ni3",
-      "title": "Unnatural Maths",
-      "url": "https://www.lrb.co.uk/blog/2026/december/unnatural-maths",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-01T21:00:51Z",
-      "summary": "",
-      "category": "Tech",
-      "score": 19.054
-    },
-    {
-      "id": "z2ram-claims-sram-memory-speeds-at-much-greater-density-a7nd29",
-      "title": "Z2RAM Claims SRAM Memory Speeds at Much Greater Density",
-      "url": "https://spectrum.ieee.org/sram-memory-z2ram",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-01T20:30:45Z",
-      "summary": "",
-      "category": "Tech",
-      "score": 19.044
-    },
-    {
-      "id": "iranian-woman-sentenced-to-death-over-social-media-post-reco-h3g7l9",
-      "title": "Iranian woman sentenced to death over social media post records final message [video]",
-      "url": "https://www.youtube.com/watch?v=YZGHp5j-UgY",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-02T00:50:44Z",
-      "summary": "",
-      "category": "Tech",
-      "score": 18.979
-    },
-    {
-      "id": "cellgemma-predicting-cell-responses-to-help-accelerate-cance-l1k032",
-      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-01T17:06:27Z",
-      "summary": "",
-      "category": "Tech",
-      "score": 18.959
-    },
-    {
-      "id": "micromorts-visualizing-your-chances-of-dying-doing-everyday--7fpt2c",
-      "title": "Micromorts – visualizing your chances of dying doing everyday activities",
-      "url": "https://hugo0.com/micromorts",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-01T14:13:59Z",
-      "summary": "",
-      "category": "Tech",
-      "score": 18.784
-    },
-    {
-      "id": "jovial-j73-compiler-cwg4y2",
-      "title": "Jovial J73 Compiler",
-      "url": "https://github.com/Zaneham/jovial-compiler",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-01T21:15:48Z",
-      "summary": "",
-      "category": "Tech",
-      "score": 18.762
-    },
-    {
-      "id": "michael-levin-s-platonic-space-hypothesis-aims-to-explain-em-51ooso",
-      "title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
-      "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-01T18:05:55Z",
-      "summary": "",
-      "category": "Tech",
-      "score": 18.709
-    },
-    {
-      "id": "goals-don-t-work-rely-on-your-values-7gfq79",
-      "title": "Goals don't work. Rely on your values",
-      "url": "https://adam.ci/train/goals-do-not-work/",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-01T11:00:09Z",
-      "summary": "",
-      "category": "Tech",
-      "score": 18.514
-    },
-    {
-      "id": "the-invention-of-the-supermarket-tcrc0w",
-      "title": "The invention of the supermarket",
-      "url": "https://www.worksinprogress.news/p/the-invention-of-the-supermarket",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-01T14:08:49Z",
-      "summary": "",
-      "category": "Tech",
-      "score": 18.093
-    },
-    {
-      "id": "c-needs-to-catch-up-lp42xn",
-      "title": "C++ needs to catch up",
-      "url": "https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-01T08:18:00Z",
-      "summary": "",
-      "category": "Tech",
-      "score": 18.073
-    },
-    {
-      "id": "baggins-end-af2qc6",
-      "title": "Baggins End",
-      "url": "https://www.bagginsend.net/",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-01T11:48:09Z",
-      "summary": "",
-      "category": "Tech",
-      "score": 17.967
-    },
-    {
-      "id": "cause-of-faa-systems-failure-that-grounded-flights-identifie-4wm6ct",
-      "title": "Cause of FAA systems failure that grounded flights identified, L3Harris says",
-      "url": "https://www.local3news.com/regional-national/cause-of-faa-systems-failure-that-grounded-flights-nationwide-identified-contractor-says/article_194bc6e5-67cd-57e0-9cf9-ee66f381e067.html",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-01T02:45:29Z",
-      "summary": "",
-      "category": "Tech",
-      "score": 17.263
-    },
-    {
-      "id": "advent-of-code-2026-nxmdp0",
-      "title": "Advent of Code 2026",
-      "url": "https://adventofcode.com/",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-11-30T11:52:50Z",
-      "summary": "",
-      "category": "Tech",
-      "score": 16.2
-    },
-    {
-      "id": "amazon-s3-now-supports-reading-parts-of-multipart-uploads-in-d7fmyp",
-      "title": "Amazon S3 now supports reading parts of multipart uploads in progress",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-supports-reading-parts-multipart-uploads/",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-11-30T04:25:25Z",
-      "summary": "",
-      "category": "Tech",
-      "score": 15.251
-    },
-    {
-      "id": "so-you-just-bought-a-450m-leonardo-da-vinci-painting-now-wha-ytd2lh",
-      "title": "So you just bought a $450M Leonardo da Vinci painting. Now what? (2017)",
-      "url": "https://news.artnet.com/market/so-you-just-bought-a-450-million-da-vinci-now-what-1156268",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-11-30T00:21:05Z",
-      "summary": "",
-      "category": "Tech",
-      "score": 14.466
-    },
-    {
-      "id": "tcp-ip-over-the-air-with-linht-cffudz",
-      "title": "TCP/IP over the air with LinHT",
-      "url": "https://m17project.org/2026/11/27/tcp-ip-over-the-air-with-linht/",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-11-29T12:59:16Z",
-      "summary": "",
-      "category": "Tech",
-      "score": 14.325
-    },
-    {
-      "id": "the-cost-of-misdiagnosing-a-performance-problem-he21vn",
-      "title": "The cost of misdiagnosing a performance problem",
-      "url": "https://www.modernleader.is/p/the-cost-of-misdiagnosing-a-performance-problem",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-11-29T17:43:20Z",
-      "summary": "",
-      "category": "Tech",
-      "score": 13.817
-    },
-    {
-      "id": "roald-dahl-s-contribution-to-neurosurgery-the-wade-dahl-till-edzyfs",
-      "title": "Roald Dahl's contribution to neurosurgery: the Wade-Dahl-Till shunt",
-      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3029661/",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-11-28T20:26:46Z",
-      "summary": "",
-      "category": "Tech",
-      "score": 13.797
-    },
-    {
-      "id": "lithography-war-never-interrupt-the-enemy-merr1r",
-      "title": "Lithography War: Never Interrupt the Enemy",
-      "url": "https://lithowar.com/lithography-war/",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-11-30T02:26:12Z",
-      "summary": "",
-      "category": "Tech",
-      "score": 13.769
-    },
-    {
-      "id": "character-ai-has-initiated-voluntary-chapter-11-bankruptcy-afgt08",
-      "title": "Character.ai has initiated voluntary Chapter 11 bankruptcy",
-      "url": "https://blog.character.ai/an-update-on-character-ai/",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-10-13T07:28:34Z",
-      "summary": "",
-      "category": "Tech",
-      "score": 12.529
-    },
-    {
-      "id": "grammarly-is-offering-expert-ai-reviews-from-famous-dead-and-5kkmu3",
-      "title": "Grammarly is offering ‘expert’ AI reviews from famous dead and living writers",
-      "url": "https://www.wired.com/story/grammarly-is-offering-expert-ai-reviews-from-your-favorite-authors-dead-or-alive/",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-03-05T09:04:16Z",
-      "summary": "",
-      "category": "Tech",
-      "score": 12.124
-    },
-    {
-      "id": "how-neo4j-built-a-graph-database-in-20-years-and-10-weeks-57j2g",
-      "title": "How Neo4j built a graph database in 20 years and 10 weeks",
-      "url": "https://gdb-engines.com/blog/how-neo4j-built-a-graph-database/",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-11-23T13:51:37Z",
-      "summary": "",
-      "category": "Tech",
-      "score": 12.11
-    },
-    {
-      "id": "show-hn-npx-tailhn-tail-hn-from-the-console-43ird2",
-      "title": "Show HN: `npx tailhn` – Tail HN from the console",
-      "url": "https://www.npmjs.com/package/tailhn",
-      "sourceName": "Hacker News",
-      "publishedAt": "2023-06-04T00:18:42Z",
-      "summary": "",
-      "category": "Tech",
-      "score": 10.778
-    },
-    {
-      "id": "x-ai-an-artificial-intelligence-powered-personal-assistant-2lx3ek",
-      "title": "X.AI: An artificial-intelligence-powered personal assistant",
-      "url": "https://x.ai/",
-      "sourceName": "Hacker News",
-      "publishedAt": "2015-12-10T21:47:23Z",
-      "summary": "",
-      "category": "Tech",
-      "score": 10.477
     }
   ]
 }
