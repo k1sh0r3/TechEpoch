@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-03T06:37:12.507Z",
+  "updatedAt": "2026-12-04T07:37:25.418Z",
   "totalItems": 120,
   "categories": {
-    "AI": 53,
-    "Robotics": 15,
-    "Research": 49,
-    "Machine Learning": 3
+    "AI": 55,
+    "Robotics": 16,
+    "Research": 47,
+    "Machine Learning": 2
   },
   "items": [
     {
@@ -39,6 +39,16 @@
       "score": 53.023
     },
     {
+      "id": "openai-is-struggling-to-raise-capital-air-has-come-out-of-th-aeu99d",
+      "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+      "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-04T04:14:12Z",
+      "summary": "",
+      "category": "AI",
+      "score": 52.592
+    },
+    {
       "id": "crowdgpt-a-collaboratively-trained-ai-wlzioj",
       "title": "CrowdGPT – A Collaboratively Trained AI",
       "url": "https://www.crowdgpt.net/",
@@ -67,16 +77,6 @@
       "summary": "",
       "category": "AI",
       "score": 52.128
-    },
-    {
-      "id": "kagi-watch-xl4dpj",
-      "title": "Kagi Watch",
-      "url": "https://kagi.com/watch",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-11-26T16:28:54Z",
-      "summary": "",
-      "category": "AI",
-      "score": 52.113
     },
     {
       "id": "gguf-llm-models-with-hidden-malware-on-hugging-face-reached--eu7j0t",
@@ -129,26 +129,6 @@
       "score": 51.204
     },
     {
-      "id": "openai-may-be-in-cost-control-mode-6qbyvi",
-      "title": "OpenAI may be in cost control mode",
-      "url": "https://micjm.com/blog/openai-is-in-cost-control-mode/",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-11-26T07:33:12Z",
-      "summary": "",
-      "category": "AI",
-      "score": 51.016
-    },
-    {
-      "id": "google-will-make-ai-agents-use-its-mcp-servers-the-gmail-one-u8kpd4",
-      "title": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
-      "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp/",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-11-26T09:44:23Z",
-      "summary": "",
-      "category": "AI",
-      "score": 50.588
-    },
-    {
       "id": "china-s-new-export-rules-may-block-us-access-to-robotics-har-yao2zm",
       "title": "China’s new export rules may block US access to robotics hardware",
       "url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
@@ -179,6 +159,16 @@
       "score": 49.76
     },
     {
+      "id": "amazon-tightens-safety-rules-after-ai-toys-teach-kids-about--7pa28w",
+      "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+      "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+      "sourceName": "Ars Technica",
+      "publishedAt": "2026-12-03T21:38:30.000Z",
+      "summary": "Chatbot-powered toys need \"pre-approval,\" content filtering before being sold.",
+      "category": "AI",
+      "score": 49.498
+    },
+    {
       "id": "openai-says-apple-is-trying-to-crush-its-hardware-ambitions-fxhdul",
       "title": "OpenAI says Apple is trying to crush its hardware ambitions",
       "url": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/",
@@ -189,14 +179,24 @@
       "score": 49.39
     },
     {
-      "id": "google-reveals-gemini-4-live-and-gemini-4-live-translate-wit-o0ht9c",
-      "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
-      "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
+      "id": "ukraine-s-robot-missions-and-russian-war-casualties-both-rea-xjitj6",
+      "title": "Ukraine’s robot missions and Russian war casualties both reach record highs",
+      "url": "https://arstechnica.com/gadgets/2026/12/ukraines-robot-missions-and-russian-war-casualties-both-reach-record-highs/",
       "sourceName": "Ars Technica",
-      "publishedAt": "2026-12-02T19:21:36.000Z",
-      "summary": "Google's voice models are finally getting the Gemini 4 treatment.",
+      "publishedAt": "2026-12-03T19:50:34.000Z",
+      "summary": "Ukraine quadruples-down on robots as Russia commits more human soldiers.",
+      "category": "Robotics",
+      "score": 49.259
+    },
+    {
+      "id": "man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-rue0sm",
+      "title": "Man hooks up his 1994 Jeep Cherokee to ChatGPT",
+      "url": "https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-02T21:04:24Z",
+      "summary": "",
       "category": "AI",
-      "score": 49.327
+      "score": 49.219
     },
     {
       "id": "greater-zurich-a-frontier-lab-for-physical-ai-s85f62",
@@ -209,6 +209,16 @@
       "score": 49.172
     },
     {
+      "id": "introducing-mid-conversation-instructions-in-the-gemini-api-qiat1q",
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "sourceName": "Google AI Blog",
+      "publishedAt": "2026-12-03T18:00:00.000Z",
+      "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
+      "category": "AI",
+      "score": 49.023
+    },
+    {
       "id": "you-can-now-hail-a-robotaxi-through-uber-in-las-vegas-dt96i0",
       "title": "You can now hail a robotaxi through Uber in Las Vegas",
       "url": "https://arstechnica.com/cars/2026/12/you-can-now-hail-a-robotaxi-through-uber-in-las-vegas/",
@@ -217,6 +227,16 @@
       "summary": "The robotaxis join those from Zoox and Waymo on the streets of Sin City.",
       "category": "Robotics",
       "score": 48.543
+    },
+    {
+      "id": "3-gemini-holiday-trends-and-prompts-to-try-81vk9s",
+      "title": "3 Gemini holiday trends — and prompts to try",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+      "sourceName": "Google AI Blog",
+      "publishedAt": "2026-12-03T14:00:00.000Z",
+      "summary": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
+      "category": "AI",
+      "score": 48.542
     },
     {
       "id": "openai-begins-rolling-out-gpt-6-astra-c7v0s0",
@@ -239,34 +259,14 @@
       "score": 46.832
     },
     {
-      "id": "the-download-ai-s-impacts-on-cryptography-and-medicine-vej7wq",
-      "title": "The Download: AI’s impacts on cryptography and medicine",
-      "url": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/",
-      "sourceName": "MIT Tech Review",
-      "publishedAt": "2026-12-01T13:10:00.000Z",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Anthropic’s bombshell cryptography breakthrough is kind of fine, actually After da",
+      "id": "google-reveals-gemini-4-live-and-gemini-4-live-translate-wit-o0ht9c",
+      "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
+      "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
+      "sourceName": "Ars Technica",
+      "publishedAt": "2026-12-02T19:21:36.000Z",
+      "summary": "Google's voice models are finally getting the Gemini 4 treatment.",
       "category": "AI",
-      "score": 46.373
-    },
-    {
-      "id": "securing-the-enterprise-with-ai-detection-and-response-h2sz2x",
-      "title": "Securing the enterprise with AI detection and response",
-      "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
-      "sourceName": "MIT Tech Review",
-      "publishedAt": "2026-12-01T13:00:00.000Z",
-      "summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the result",
-      "category": "AI",
-      "score": 46.361
-    },
-    {
-      "id": "raising-the-stakes-for-enterprise-networks-with-ai-moderniza-99gzrn",
-      "title": "Raising the stakes for enterprise networks with AI modernization",
-      "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
-      "sourceName": "MIT Tech Review",
-      "publishedAt": "2026-12-01T12:00:00.000Z",
-      "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tas",
-      "category": "AI",
-      "score": 46.292
+      "score": 46.758
     },
     {
       "id": "anthropic-s-bombshell-cryptography-breakthrough-is-kind-of-f-nmonmy",
@@ -289,16 +289,6 @@
       "score": 45.771
     },
     {
-      "id": "how-agents-are-reshaping-software-engineering-4dmdkt",
-      "title": "How agents are reshaping software engineering",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
-      "sourceName": "Google AI Blog",
-      "publishedAt": "2026-11-30T17:00:00.000Z",
-      "summary": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
-      "category": "AI",
-      "score": 45.216
-    },
-    {
       "id": "ai-on-artificial-intelligence-open-network-35szny",
       "title": "AI•ON: Artificial Intelligence Open Network",
       "url": "http://ai-on.org/",
@@ -307,6 +297,46 @@
       "summary": "",
       "category": "AI",
       "score": 45.182
+    },
+    {
+      "id": "the-download-ai-s-impacts-on-cryptography-and-medicine-vej7wq",
+      "title": "The Download: AI’s impacts on cryptography and medicine",
+      "url": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/",
+      "sourceName": "MIT Tech Review",
+      "publishedAt": "2026-12-01T13:10:00.000Z",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Anthropic’s bombshell cryptography breakthrough is kind of fine, actually After da",
+      "category": "AI",
+      "score": 45.004
+    },
+    {
+      "id": "securing-the-enterprise-with-ai-detection-and-response-h2sz2x",
+      "title": "Securing the enterprise with AI detection and response",
+      "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+      "sourceName": "MIT Tech Review",
+      "publishedAt": "2026-12-01T13:00:00.000Z",
+      "summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the result",
+      "category": "AI",
+      "score": 44.997
+    },
+    {
+      "id": "raising-the-stakes-for-enterprise-networks-with-ai-moderniza-99gzrn",
+      "title": "Raising the stakes for enterprise networks with AI modernization",
+      "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+      "sourceName": "MIT Tech Review",
+      "publishedAt": "2026-12-01T12:00:00.000Z",
+      "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tas",
+      "category": "AI",
+      "score": 44.955
+    },
+    {
+      "id": "how-agents-are-reshaping-software-engineering-4dmdkt",
+      "title": "How agents are reshaping software engineering",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+      "sourceName": "Google AI Blog",
+      "publishedAt": "2026-11-30T17:00:00.000Z",
+      "summary": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
+      "category": "AI",
+      "score": 44.316
     },
     {
       "id": "if-you-are-still-calling-ai-artificial-intelligence-you-are--isxrjv",
@@ -586,7 +616,7 @@
       "publishedAt": "2026-11-24T16:00:00.000Z",
       "summary": "Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries, and Chase Center. See the news.",
       "category": "AI",
-      "score": 43.108
+      "score": 43.064
     },
     {
       "id": "a-more-tailored-google-search-that-s-uniquely-yours-4chx1m",
@@ -596,7 +626,7 @@
       "publishedAt": "2026-11-23T17:00:00.000Z",
       "summary": "Get more helpful Search responses by securely opting in to connect Google Wallet, Drive, and the Gemini app to Personal Intelligence in AI Mode.",
       "category": "AI",
-      "score": 43.067
+      "score": 43.04
     },
     {
       "id": "introducing-tool-retrieval-in-the-gemini-api-7u9jnb",
@@ -606,7 +636,7 @@
       "publishedAt": "2026-11-19T18:00:00.000Z",
       "summary": "Give your agents access to hundreds of tools while using fewer tokens with Tool Retrieval, now in preview in the Gemini API.",
       "category": "AI",
-      "score": 43.009
+      "score": 43.005
     },
     {
       "id": "the-gemini-app-is-now-available-on-lower-memory-android-devi-f4q034",
@@ -616,7 +646,7 @@
       "publishedAt": "2026-11-18T17:00:00.000Z",
       "summary": "The Google Gemini app now supports lower-memory Android devices. Access Gemini Live and custom image creation on your phone. Download the app today.",
       "category": "AI",
-      "score": 43.005
+      "score": 43.003
     },
     {
       "id": "put-gemini-to-work-for-you-pfe3ek",
@@ -626,7 +656,7 @@
       "publishedAt": "2026-11-17T17:00:00.000Z",
       "summary": "Tasks in Gemini is now free of charge in six countries, with new features starting in the U.S. and deeper Google Workspace integration to get things done on your behalf.",
       "category": "AI",
-      "score": 43.003
+      "score": 43.002
     },
     {
       "id": "google-search-gets-a-major-upgrade-with-gemini-4-hydrogen-2papnd",
@@ -989,16 +1019,6 @@
       "score": 42.174
     },
     {
-      "id": "an-introduction-to-uncertainty-in-machine-learning-1tgxqm",
-      "title": "An introduction to uncertainty in machine learning",
-      "url": "https://chrhenning.com/blog/2026/introduction-to-uncertainty/",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-11-26T19:04:50Z",
-      "summary": "",
-      "category": "Machine Learning",
-      "score": 40.951
-    },
-    {
       "id": "trentorch-learn-machine-learning-by-building-it-l0xmbk",
       "title": "TrenTorch: Learn machine learning by building it",
       "url": "https://trentorch.com/",
@@ -1187,26 +1207,6 @@
       "summary": "Automated red-teaming of Large Language Models (LLMs) commonly relies on attack success rates (ASR) as a proxy for real-world harm, implicitly assuming that judge-detected violations correspond to actionable risk. In pra",
       "category": "Research",
       "score": 37.557
-    },
-    {
-      "id": "sharing-the-spotlight-evaluating-robot-shadow-art-in-a-share-eiu4wo",
-      "title": "Sharing the Spotlight: Evaluating Robot Shadow Art in a Shared Human-Robot Environment",
-      "url": "http://arxiv.org/abs/2611.37915v1",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-11-27T18:52:03.000Z",
-      "summary": "Robot performance is often evaluated by task success in a fixed environment, even when robots must adapt their behavior around people. We present UMBRA, a multi-robot shadow-art system that uses staged, image-space-decom",
-      "category": "Research",
-      "score": 37.556
-    },
-    {
-      "id": "pisco-sour-blending-distillation-and-demonstrations-for-end--6pt5n8",
-      "title": "Pisco Sour: Blending Distillation and Demonstrations for End-to-End Driving",
-      "url": "http://arxiv.org/abs/2611.37909v1",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-11-27T18:50:21.000Z",
-      "summary": "End-to-end driving policies that imitate human driving logs are limited by the state coverage of the recordings, which makes these models prone to compounding errors in closed-loop deployment. Addressing this via closed-",
-      "category": "Research",
-      "score": 37.555
     }
   ]
 }
