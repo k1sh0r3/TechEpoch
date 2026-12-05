@@ -1,13 +1,23 @@
 {
-  "updatedAt": "2026-12-05T06:46:17.243Z",
+  "updatedAt": "2026-12-05T20:03:50.718Z",
   "totalItems": 120,
   "categories": {
-    "AI": 62,
+    "AI": 64,
     "Robotics": 17,
-    "Research": 39,
-    "Machine Learning": 2
+    "Research": 36,
+    "Machine Learning": 3
   },
   "items": [
+    {
+      "id": "joint-statement-from-anthropic-and-openai-on-recent-advances-t5l6v2",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-05T17:22:31Z",
+      "summary": "",
+      "category": "AI",
+      "score": 56.206
+    },
     {
       "id": "anthropic-and-openai-should-release-their-secret-internal-mo-37pveg",
       "title": "Anthropic and OpenAI should release their secret internal models",
@@ -69,6 +79,16 @@
       "score": 52.58
     },
     {
+      "id": "congress-could-put-encrypted-messaging-at-risk-in-next-week--oykzs4",
+      "title": "Congress Could Put Encrypted Messaging at Risk in Next Week's Defense Vote",
+      "url": "https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-05T17:09:04Z",
+      "summary": "",
+      "category": "AI",
+      "score": 52.538
+    },
+    {
       "id": "openai-smooth-four-dimensional-poincar-conjecture-disproved--pf5bbz",
       "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
       "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
@@ -119,26 +139,6 @@
       "score": 52.128
     },
     {
-      "id": "gguf-llm-models-with-hidden-malware-on-hugging-face-reached--eu7j0t",
-      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-11-28T11:57:04Z",
-      "summary": "",
-      "category": "AI",
-      "score": 52.087
-    },
-    {
-      "id": "robot-dogs-and-drones-win-darpa-s-disaster-triage-challenge-irgmfv",
-      "title": "Robot dogs and drones win DARPA's disaster triage challenge",
-      "url": "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/",
-      "sourceName": "Ars Technica",
-      "publishedAt": "2026-12-04T17:37:42.000Z",
-      "summary": "How a university team mixed people and tech to decide who needs treatment fast.",
-      "category": "Robotics",
-      "score": 52.084
-    },
-    {
       "id": "anthropic-has-made-a-major-breakthrough-in-theoretical-crypt-m6cmvu",
       "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
       "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
@@ -147,6 +147,16 @@
       "summary": "",
       "category": "AI",
       "score": 51.922
+    },
+    {
+      "id": "openai-mcpfs-mcp-filesystem-tools-af6khh",
+      "title": "OpenAI mcpfs: MCP Filesystem Tools",
+      "url": "https://github.com/openai/mcpfs",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-05T13:06:08Z",
+      "summary": "",
+      "category": "AI",
+      "score": 51.869
     },
     {
       "id": "openai-s-matrix-multiplication-paper-solved-a-harder-problem-x8kfpi",
@@ -189,6 +199,16 @@
       "score": 50.655
     },
     {
+      "id": "robot-dogs-and-drones-win-darpa-s-disaster-triage-challenge-irgmfv",
+      "title": "Robot dogs and drones win DARPA's disaster triage challenge",
+      "url": "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/",
+      "sourceName": "Ars Technica",
+      "publishedAt": "2026-12-04T17:37:42.000Z",
+      "summary": "How a university team mixed people and tech to decide who needs treatment fast.",
+      "category": "Robotics",
+      "score": 50.612
+    },
+    {
       "id": "china-s-new-export-rules-may-block-us-access-to-robotics-har-yao2zm",
       "title": "China’s new export rules may block US access to robotics hardware",
       "url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
@@ -207,16 +227,6 @@
       "summary": "AI agents can make edits, leave comments on documents, spreadsheets, presentations.",
       "category": "AI",
       "score": 50.175
-    },
-    {
-      "id": "california-to-chatbot-weary-customers-starting-in-2027-you-c-fq5ngb",
-      "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
-      "url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
-      "sourceName": "Ars Technica",
-      "publishedAt": "2026-12-04T22:52:03.000Z",
-      "summary": "Large companies must offer a real person within 15 minutes or schedule a call.",
-      "category": "AI",
-      "score": 49.785
     },
     {
       "id": "anthropic-delays-ai-model-training-to-address-safety-self-im-fg5ugh",
@@ -279,6 +289,16 @@
       "score": 48.446
     },
     {
+      "id": "california-to-chatbot-weary-customers-starting-in-2027-you-c-fq5ngb",
+      "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
+      "url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
+      "sourceName": "Ars Technica",
+      "publishedAt": "2026-12-04T22:52:03.000Z",
+      "summary": "Large companies must offer a real person within 15 minutes or schedule a call.",
+      "category": "AI",
+      "score": 48.144
+    },
+    {
       "id": "here-s-how-ai-is-hijacking-the-drug-industry-from-the-inside-pnotqm",
       "title": "Here’s how AI is hijacking the drug industry from the inside",
       "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
@@ -286,17 +306,7 @@
       "publishedAt": "2026-12-04T10:00:00.000Z",
       "summary": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab that went public in ",
       "category": "AI",
-      "score": 48.19
-    },
-    {
-      "id": "amazon-tightens-safety-rules-after-ai-toys-teach-kids-about--7pa28w",
-      "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
-      "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
-      "sourceName": "Ars Technica",
-      "publishedAt": "2026-12-03T21:38:30.000Z",
-      "summary": "Chatbot-powered toys need \"pre-approval,\" content filtering before being sold.",
-      "category": "AI",
-      "score": 47.012
+      "score": 46.934
     },
     {
       "id": "ukraine-s-robot-missions-and-russian-war-casualties-both-rea-xjitj6",
@@ -329,26 +339,6 @@
       "score": 46.758
     },
     {
-      "id": "introducing-mid-conversation-instructions-in-the-gemini-api-qiat1q",
-      "title": "Introducing mid-conversation instructions in the Gemini API",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-      "sourceName": "Google AI Blog",
-      "publishedAt": "2026-12-03T18:00:00.000Z",
-      "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
-      "category": "AI",
-      "score": 46.719
-    },
-    {
-      "id": "3-gemini-holiday-trends-and-prompts-to-try-81vk9s",
-      "title": "3 Gemini holiday trends — and prompts to try",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
-      "sourceName": "Google AI Blog",
-      "publishedAt": "2026-12-03T14:00:00.000Z",
-      "summary": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
-      "category": "AI",
-      "score": 46.421
-    },
-    {
       "id": "anthropic-s-bombshell-cryptography-breakthrough-is-kind-of-f-nmonmy",
       "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
       "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
@@ -359,6 +349,26 @@
       "score": 46.186
     },
     {
+      "id": "amazon-tightens-safety-rules-after-ai-toys-teach-kids-about--7pa28w",
+      "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+      "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+      "sourceName": "Ars Technica",
+      "publishedAt": "2026-12-03T21:38:30.000Z",
+      "summary": "Chatbot-powered toys need \"pre-approval,\" content filtering before being sold.",
+      "category": "AI",
+      "score": 46.041
+    },
+    {
+      "id": "introducing-mid-conversation-instructions-in-the-gemini-api-qiat1q",
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "sourceName": "Google AI Blog",
+      "publishedAt": "2026-12-03T18:00:00.000Z",
+      "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
+      "category": "AI",
+      "score": 45.819
+    },
+    {
       "id": "cybersecurity-researchers-aren-t-happy-about-the-guardrails--1efk70",
       "title": "Cybersecurity researchers aren't happy about the guardrails on Anthropic's Fable",
       "url": "https://techcrunch.com/2026/06/10/cybersecurity-researchers-arent-happy-about-the-guardrails-on-anthropics-fable/",
@@ -367,6 +377,16 @@
       "summary": "",
       "category": "AI",
       "score": 45.771
+    },
+    {
+      "id": "3-gemini-holiday-trends-and-prompts-to-try-81vk9s",
+      "title": "3 Gemini holiday trends — and prompts to try",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+      "sourceName": "Google AI Blog",
+      "publishedAt": "2026-12-03T14:00:00.000Z",
+      "summary": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
+      "category": "AI",
+      "score": 45.594
     },
     {
       "id": "ai-on-artificial-intelligence-open-network-35szny",
@@ -407,16 +427,6 @@
       "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tas",
       "category": "AI",
       "score": 44.955
-    },
-    {
-      "id": "how-agents-are-reshaping-software-engineering-4dmdkt",
-      "title": "How agents are reshaping software engineering",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
-      "sourceName": "Google AI Blog",
-      "publishedAt": "2026-11-30T17:00:00.000Z",
-      "summary": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
-      "category": "AI",
-      "score": 43.813
     },
     {
       "id": "if-you-are-still-calling-ai-artificial-intelligence-you-are--isxrjv",
@@ -467,6 +477,16 @@
       "summary": "",
       "category": "Robotics",
       "score": 43.699
+    },
+    {
+      "id": "how-agents-are-reshaping-software-engineering-4dmdkt",
+      "title": "How agents are reshaping software engineering",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+      "sourceName": "Google AI Blog",
+      "publishedAt": "2026-11-30T17:00:00.000Z",
+      "summary": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
+      "category": "AI",
+      "score": 43.616
     },
     {
       "id": "quartz-has-acquired-intelligentsia-ai-an-artificial-intellig-gfmk84",
@@ -696,7 +716,7 @@
       "publishedAt": "2026-11-24T16:00:00.000Z",
       "summary": "Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries, and Chase Center. See the news.",
       "category": "AI",
-      "score": 43.04
+      "score": 43.03
     },
     {
       "id": "a-more-tailored-google-search-that-s-uniquely-yours-4chx1m",
@@ -706,7 +726,7 @@
       "publishedAt": "2026-11-23T17:00:00.000Z",
       "summary": "Get more helpful Search responses by securely opting in to connect Google Wallet, Drive, and the Gemini app to Personal Intelligence in AI Mode.",
       "category": "AI",
-      "score": 43.025
+      "score": 43.019
     },
     {
       "id": "introducing-tool-retrieval-in-the-gemini-api-7u9jnb",
@@ -1109,6 +1129,16 @@
       "score": 41.886
     },
     {
+      "id": "just-know-stuff-or-how-to-achieve-success-in-a-machine-learn-4r7fru",
+      "title": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
+      "url": "https://kidger.site/thoughts/just-know-stuff/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-05T13:36:57Z",
+      "summary": "",
+      "category": "Machine Learning",
+      "score": 41.727
+    },
+    {
       "id": "agentic-geometric-perception-9akvmj",
       "title": "Agentic Geometric Perception",
       "url": "http://arxiv.org/abs/2612.06322v1",
@@ -1116,7 +1146,7 @@
       "publishedAt": "2026-12-03T18:59:57.000Z",
       "summary": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in ",
       "category": "Research",
-      "score": 39.797
+      "score": 38.878
     },
     {
       "id": "linear-representation-hypothesis-t0vp9t",
@@ -1126,7 +1156,7 @@
       "publishedAt": "2026-12-03T18:59:56.000Z",
       "summary": "Uses of the linear representation hypothesis (LRH) combine different, often implicit assumptions about what \"linear\" and \"representation\" mean, yielding hypotheses with distinct empirical claims. Building on prior work, ",
       "category": "Research",
-      "score": 39.797
+      "score": 38.878
     },
     {
       "id": "evegoimu-event-based-egocentric-inertial-3d-human-motion-cap-t42gfp",
@@ -1136,7 +1166,7 @@
       "publishedAt": "2026-12-03T18:59:56.000Z",
       "summary": "Egocentric 3D human motion capture is a fundamental and challenging problem. While RGB-based methods achieve high accuracy under favorable conditions, they degrade during fast movements, low-light conditions and severe o",
       "category": "Research",
-      "score": 39.797
+      "score": 38.878
     },
     {
       "id": "learning-to-learn-experiential-knowledge-a1syjp",
@@ -1146,7 +1176,7 @@
       "publishedAt": "2026-12-03T18:59:55.000Z",
       "summary": "Language models remain limited at improving across a stream of tasks by learning from experience. We study experiential knowledge accumulation: converting earlier task trajectories into reusable knowledge in free-form te",
       "category": "Research",
-      "score": 39.797
+      "score": 38.878
     },
     {
       "id": "liteca-memory-efficient-feature-caching-for-diffusion-accele-vai25m",
@@ -1156,7 +1186,7 @@
       "publishedAt": "2026-12-03T18:59:52.000Z",
       "summary": "Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably across timesteps, enabli",
       "category": "Research",
-      "score": 39.797
+      "score": 38.878
     },
     {
       "id": "loopdrive-compact-end-to-end-autonomous-driving-with-selecti-mtv1t9",
@@ -1166,7 +1196,7 @@
       "publishedAt": "2026-12-03T18:59:47.000Z",
       "summary": "End-to-end autonomous driving increasingly relies on Transformer architectures, yet their growing parameter count and inference cost remain major obstacles to real-time deployment. We investigate whether looped Transform",
       "category": "Research",
-      "score": 39.797
+      "score": 38.878
     },
     {
       "id": "controlearth-controllable-ultra-high-resolution-image-genera-rw5ky2",
@@ -1176,37 +1206,7 @@
       "publishedAt": "2026-12-03T18:59:46.000Z",
       "summary": "Training models to interpret Earth observation (EO) imagery requires diverse images paired with reliable annotations, motivating controllable synthesis as a scalable source of supervision. Useful synthetic EO scenes requ",
       "category": "Research",
-      "score": 39.797
-    },
-    {
-      "id": "scaletok-how-should-latent-token-budgets-scale-for-diffusion-gksr33",
-      "title": "ScaleTok: How Should Latent Token Budgets Scale for Diffusion Transformers?",
-      "url": "http://arxiv.org/abs/2612.06314v1",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-03T18:59:45.000Z",
-      "summary": "Training generative vision models natively across multiple resolutions and aspect ratios is costly with standard patch-based tokenizers. The visual token count grows linearly with image area, while the cost of computing ",
-      "category": "Research",
-      "score": 39.797
-    },
-    {
-      "id": "training-expressive-video-diffusion-world-models-from-scratc-pncvh",
-      "title": "Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours",
-      "url": "http://arxiv.org/abs/2612.06312v1",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-03T18:59:23.000Z",
-      "summary": "Autoregressive video diffusion has emerged as a promising approach for training expressive world models which can simulate complex interactions in dynamic environments. However, existing video diffusion models are typica",
-      "category": "Research",
-      "score": 39.796
-    },
-    {
-      "id": "sphere-encoders-for-one-step-text-to-image-generation-2s9u0h",
-      "title": "Sphere Encoders for One-Step Text-to-Image Generation",
-      "url": "http://arxiv.org/abs/2612.06311v1",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-03T18:59:22.000Z",
-      "summary": "One-step text-to-image generators are typically distilled or fine-tuned from pretrained multi-step diffusion models, as training them from scratch remains challenging. Sphere encoders are an emerging alternative to diffu",
-      "category": "Research",
-      "score": 39.796
+      "score": 38.878
     }
   ]
 }
