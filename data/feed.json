@@ -1,23 +1,13 @@
 {
-  "updatedAt": "2026-12-05T20:03:50.718Z",
+  "updatedAt": "2026-12-06T06:34:14.170Z",
   "totalItems": 120,
   "categories": {
-    "AI": 64,
-    "Robotics": 17,
-    "Research": 36,
+    "AI": 66,
+    "Robotics": 18,
+    "Research": 33,
     "Machine Learning": 3
   },
   "items": [
-    {
-      "id": "joint-statement-from-anthropic-and-openai-on-recent-advances-t5l6v2",
-      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-05T17:22:31Z",
-      "summary": "",
-      "category": "AI",
-      "score": 56.206
-    },
     {
       "id": "anthropic-and-openai-should-release-their-secret-internal-mo-37pveg",
       "title": "Anthropic and OpenAI should release their secret internal models",
@@ -27,6 +17,16 @@
       "summary": "",
       "category": "AI",
       "score": 55.305
+    },
+    {
+      "id": "joint-statement-from-anthropic-and-openai-on-recent-advances-t5l6v2",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-05T17:22:31Z",
+      "summary": "",
+      "category": "AI",
+      "score": 55.095
     },
     {
       "id": "i-built-an-llm-where-gemini-4-wrote-the-initial-weights-as-c-k3ps9t",
@@ -139,6 +139,26 @@
       "score": 52.128
     },
     {
+      "id": "plato-s-key-a-rotation-and-a-global-scale-let-an-llm-use-oth-lw6y6q",
+      "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+      "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-06T02:30:00Z",
+      "summary": "",
+      "category": "AI",
+      "score": 52.04
+    },
+    {
+      "id": "i-gave-claude-a-100-drone-and-some-instructions-jmygxe",
+      "title": "I gave Claude a $100 drone and some instructions",
+      "url": "https://oleksgorpynich.com/blog/claude-drone",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-05T23:13:03Z",
+      "summary": "",
+      "category": "Robotics",
+      "score": 51.988
+    },
+    {
       "id": "anthropic-has-made-a-major-breakthrough-in-theoretical-crypt-m6cmvu",
       "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
       "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
@@ -179,6 +199,16 @@
       "score": 51.64
     },
     {
+      "id": "google-antigravity-hits-5m-weekly-users-and-resets-gemini-qu-yqclk7",
+      "title": "Google Antigravity hits 5M weekly users and resets Gemini quotas",
+      "url": "https://koody.co.uk/us-markets/google-antigravity-gemini-quota-reset",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-06T03:58:14Z",
+      "summary": "",
+      "category": "AI",
+      "score": 51.578
+    },
+    {
       "id": "kagi-us-east4-outage-4bupdt",
       "title": "Kagi Us-East4 Outage",
       "url": "https://status.kagi.com/cmx6g51q90c2t1bp7gdhw9x95",
@@ -197,16 +227,6 @@
       "summary": "",
       "category": "AI",
       "score": 50.655
-    },
-    {
-      "id": "robot-dogs-and-drones-win-darpa-s-disaster-triage-challenge-irgmfv",
-      "title": "Robot dogs and drones win DARPA's disaster triage challenge",
-      "url": "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/",
-      "sourceName": "Ars Technica",
-      "publishedAt": "2026-12-04T17:37:42.000Z",
-      "summary": "How a university team mixed people and tech to decide who needs treatment fast.",
-      "category": "Robotics",
-      "score": 50.612
     },
     {
       "id": "china-s-new-export-rules-may-block-us-access-to-robotics-har-yao2zm",
@@ -237,6 +257,16 @@
       "summary": "And a new 14-day waiting period is meant to impose a \"speed limit\" on AI \"self-improvement.\"",
       "category": "AI",
       "score": 49.76
+    },
+    {
+      "id": "robot-dogs-and-drones-win-darpa-s-disaster-triage-challenge-irgmfv",
+      "title": "Robot dogs and drones win DARPA's disaster triage challenge",
+      "url": "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/",
+      "sourceName": "Ars Technica",
+      "publishedAt": "2026-12-04T17:37:42.000Z",
+      "summary": "How a university team mixed people and tech to decide who needs treatment fast.",
+      "category": "Robotics",
+      "score": 49.705
     },
     {
       "id": "openai-says-apple-is-trying-to-crush-its-hardware-ambitions-fxhdul",
@@ -296,17 +326,7 @@
       "publishedAt": "2026-12-04T22:52:03.000Z",
       "summary": "Large companies must offer a real person within 15 minutes or schedule a call.",
       "category": "AI",
-      "score": 48.144
-    },
-    {
-      "id": "here-s-how-ai-is-hijacking-the-drug-industry-from-the-inside-pnotqm",
-      "title": "Here’s how AI is hijacking the drug industry from the inside",
-      "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
-      "sourceName": "MIT Tech Review",
-      "publishedAt": "2026-12-04T10:00:00.000Z",
-      "summary": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab that went public in ",
-      "category": "AI",
-      "score": 46.934
+      "score": 47.133
     },
     {
       "id": "ukraine-s-robot-missions-and-russian-war-casualties-both-rea-xjitj6",
@@ -349,24 +369,14 @@
       "score": 46.186
     },
     {
-      "id": "amazon-tightens-safety-rules-after-ai-toys-teach-kids-about--7pa28w",
-      "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
-      "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
-      "sourceName": "Ars Technica",
-      "publishedAt": "2026-12-03T21:38:30.000Z",
-      "summary": "Chatbot-powered toys need \"pre-approval,\" content filtering before being sold.",
+      "id": "here-s-how-ai-is-hijacking-the-drug-industry-from-the-inside-pnotqm",
+      "title": "Here’s how AI is hijacking the drug industry from the inside",
+      "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
+      "sourceName": "MIT Tech Review",
+      "publishedAt": "2026-12-04T10:00:00.000Z",
+      "summary": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab that went public in ",
       "category": "AI",
-      "score": 46.041
-    },
-    {
-      "id": "introducing-mid-conversation-instructions-in-the-gemini-api-qiat1q",
-      "title": "Introducing mid-conversation instructions in the Gemini API",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-      "sourceName": "Google AI Blog",
-      "publishedAt": "2026-12-03T18:00:00.000Z",
-      "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
-      "category": "AI",
-      "score": 45.819
+      "score": 46.161
     },
     {
       "id": "cybersecurity-researchers-aren-t-happy-about-the-guardrails--1efk70",
@@ -379,14 +389,24 @@
       "score": 45.771
     },
     {
-      "id": "3-gemini-holiday-trends-and-prompts-to-try-81vk9s",
-      "title": "3 Gemini holiday trends — and prompts to try",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
-      "sourceName": "Google AI Blog",
-      "publishedAt": "2026-12-03T14:00:00.000Z",
-      "summary": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
+      "id": "amazon-tightens-safety-rules-after-ai-toys-teach-kids-about--7pa28w",
+      "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+      "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+      "sourceName": "Ars Technica",
+      "publishedAt": "2026-12-03T21:38:30.000Z",
+      "summary": "Chatbot-powered toys need \"pre-approval,\" content filtering before being sold.",
       "category": "AI",
-      "score": 45.594
+      "score": 45.443
+    },
+    {
+      "id": "introducing-mid-conversation-instructions-in-the-gemini-api-qiat1q",
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "sourceName": "Google AI Blog",
+      "publishedAt": "2026-12-03T18:00:00.000Z",
+      "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
+      "category": "AI",
+      "score": 45.265
     },
     {
       "id": "ai-on-artificial-intelligence-open-network-35szny",
@@ -397,6 +417,16 @@
       "summary": "",
       "category": "AI",
       "score": 45.182
+    },
+    {
+      "id": "3-gemini-holiday-trends-and-prompts-to-try-81vk9s",
+      "title": "3 Gemini holiday trends — and prompts to try",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+      "sourceName": "Google AI Blog",
+      "publishedAt": "2026-12-03T14:00:00.000Z",
+      "summary": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
+      "category": "AI",
+      "score": 45.084
     },
     {
       "id": "the-download-ai-s-impacts-on-cryptography-and-medicine-vej7wq",
@@ -479,16 +509,6 @@
       "score": 43.699
     },
     {
-      "id": "how-agents-are-reshaping-software-engineering-4dmdkt",
-      "title": "How agents are reshaping software engineering",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
-      "sourceName": "Google AI Blog",
-      "publishedAt": "2026-11-30T17:00:00.000Z",
-      "summary": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
-      "category": "AI",
-      "score": 43.616
-    },
-    {
       "id": "quartz-has-acquired-intelligentsia-ai-an-artificial-intellig-gfmk84",
       "title": "Quartz has acquired Intelligentsia.ai, an artificial intelligence research firm",
       "url": "https://qz.com/887545/quartz-has-acquired-intelligentsia-ai-an-artificial-intelligence-research-firm/",
@@ -517,6 +537,16 @@
       "summary": "",
       "category": "Robotics",
       "score": 43.602
+    },
+    {
+      "id": "how-agents-are-reshaping-software-engineering-4dmdkt",
+      "title": "How agents are reshaping software engineering",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+      "sourceName": "Google AI Blog",
+      "publishedAt": "2026-11-30T17:00:00.000Z",
+      "summary": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
+      "category": "AI",
+      "score": 43.495
     },
     {
       "id": "which-jobs-will-ai-artificial-intelligence-kill-f8du5g",
@@ -716,7 +746,7 @@
       "publishedAt": "2026-11-24T16:00:00.000Z",
       "summary": "Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries, and Chase Center. See the news.",
       "category": "AI",
-      "score": 43.03
+      "score": 43.024
     },
     {
       "id": "a-more-tailored-google-search-that-s-uniquely-yours-4chx1m",
@@ -726,7 +756,7 @@
       "publishedAt": "2026-11-23T17:00:00.000Z",
       "summary": "Get more helpful Search responses by securely opting in to connect Google Wallet, Drive, and the Gemini app to Personal Intelligence in AI Mode.",
       "category": "AI",
-      "score": 43.019
+      "score": 43.015
     },
     {
       "id": "introducing-tool-retrieval-in-the-gemini-api-7u9jnb",
@@ -736,7 +766,7 @@
       "publishedAt": "2026-11-19T18:00:00.000Z",
       "summary": "Give your agents access to hundreds of tools while using fewer tokens with Tool Retrieval, now in preview in the Gemini API.",
       "category": "AI",
-      "score": 43.003
+      "score": 43.002
     },
     {
       "id": "the-gemini-app-is-now-available-on-lower-memory-android-devi-f4q034",
@@ -746,7 +776,7 @@
       "publishedAt": "2026-11-18T17:00:00.000Z",
       "summary": "The Google Gemini app now supports lower-memory Android devices. Access Gemini Live and custom image creation on your phone. Download the app today.",
       "category": "AI",
-      "score": 43.002
+      "score": 43.001
     },
     {
       "id": "put-gemini-to-work-for-you-pfe3ek",
@@ -1146,7 +1176,7 @@
       "publishedAt": "2026-12-03T18:59:57.000Z",
       "summary": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in ",
       "category": "Research",
-      "score": 38.878
+      "score": 38.313
     },
     {
       "id": "linear-representation-hypothesis-t0vp9t",
@@ -1156,7 +1186,7 @@
       "publishedAt": "2026-12-03T18:59:56.000Z",
       "summary": "Uses of the linear representation hypothesis (LRH) combine different, often implicit assumptions about what \"linear\" and \"representation\" mean, yielding hypotheses with distinct empirical claims. Building on prior work, ",
       "category": "Research",
-      "score": 38.878
+      "score": 38.313
     },
     {
       "id": "evegoimu-event-based-egocentric-inertial-3d-human-motion-cap-t42gfp",
@@ -1166,7 +1196,7 @@
       "publishedAt": "2026-12-03T18:59:56.000Z",
       "summary": "Egocentric 3D human motion capture is a fundamental and challenging problem. While RGB-based methods achieve high accuracy under favorable conditions, they degrade during fast movements, low-light conditions and severe o",
       "category": "Research",
-      "score": 38.878
+      "score": 38.313
     },
     {
       "id": "learning-to-learn-experiential-knowledge-a1syjp",
@@ -1176,37 +1206,7 @@
       "publishedAt": "2026-12-03T18:59:55.000Z",
       "summary": "Language models remain limited at improving across a stream of tasks by learning from experience. We study experiential knowledge accumulation: converting earlier task trajectories into reusable knowledge in free-form te",
       "category": "Research",
-      "score": 38.878
-    },
-    {
-      "id": "liteca-memory-efficient-feature-caching-for-diffusion-accele-vai25m",
-      "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
-      "url": "http://arxiv.org/abs/2612.06318v1",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-03T18:59:52.000Z",
-      "summary": "Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably across timesteps, enabli",
-      "category": "Research",
-      "score": 38.878
-    },
-    {
-      "id": "loopdrive-compact-end-to-end-autonomous-driving-with-selecti-mtv1t9",
-      "title": "LoopDrive: Compact End-to-End Autonomous Driving with Selectively Looped Transformers",
-      "url": "http://arxiv.org/abs/2612.06316v1",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-03T18:59:47.000Z",
-      "summary": "End-to-end autonomous driving increasingly relies on Transformer architectures, yet their growing parameter count and inference cost remain major obstacles to real-time deployment. We investigate whether looped Transform",
-      "category": "Research",
-      "score": 38.878
-    },
-    {
-      "id": "controlearth-controllable-ultra-high-resolution-image-genera-rw5ky2",
-      "title": "ControlEarth: Controllable Ultra-High-Resolution Image Generation for Earth Observation",
-      "url": "http://arxiv.org/abs/2612.06315v1",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-03T18:59:46.000Z",
-      "summary": "Training models to interpret Earth observation (EO) imagery requires diverse images paired with reliable annotations, motivating controllable synthesis as a scalable source of supervision. Useful synthetic EO scenes requ",
-      "category": "Research",
-      "score": 38.878
+      "score": 38.313
     }
   ]
 }
