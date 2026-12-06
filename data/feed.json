@@ -1,11 +1,12 @@
 {
-  "updatedAt": "2026-12-06T06:34:14.170Z",
+  "updatedAt": "2026-12-06T20:03:33.859Z",
   "totalItems": 120,
   "categories": {
-    "AI": 66,
-    "Robotics": 18,
+    "AI": 55,
+    "Robotics": 19,
     "Research": 33,
-    "Machine Learning": 3
+    "Machine Learning": 3,
+    "Tech": 10
   },
   "items": [
     {
@@ -59,6 +60,26 @@
       "score": 52.673
     },
     {
+      "id": "llm-ui-smells-and-how-to-avoid-them-e4f6vg",
+      "title": "LLM UI Smells and How to Avoid Them",
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-06T13:36:11Z",
+      "summary": "",
+      "category": "AI",
+      "score": 52.632
+    },
+    {
+      "id": "openai-s-cfo-reveals-3b-ad-run-rate-was-annualized-off-one-d-6r9qso",
+      "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
+      "url": "https://twitter.com/ns123abc/status/2128911006709457268",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-06T14:46:23Z",
+      "summary": "",
+      "category": "AI",
+      "score": 52.599
+    },
+    {
       "id": "openai-is-struggling-to-raise-capital-air-has-come-out-of-th-aeu99d",
       "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
       "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
@@ -107,6 +128,16 @@
       "summary": "",
       "category": "AI",
       "score": 52.306
+    },
+    {
+      "id": "mid-conversation-system-instructions-in-the-gemini-api-dq25av",
+      "title": "Mid-conversation system instructions in the Gemini API",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-06T17:08:35Z",
+      "summary": "",
+      "category": "AI",
+      "score": 52.244
     },
     {
       "id": "cryptanalytic-result-from-anthropic-paper-title-leaked-kaq0p4",
@@ -159,14 +190,14 @@
       "score": 51.988
     },
     {
-      "id": "anthropic-has-made-a-major-breakthrough-in-theoretical-crypt-m6cmvu",
-      "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
-      "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+      "id": "robotic-dog-designed-to-scare-off-bears-research-team-in-aki-zbfmm7",
+      "title": "Robotic Dog Designed to Scare Off Bears, Research Team in Akita, Japan",
+      "url": "https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/",
       "sourceName": "Hacker News",
-      "publishedAt": "2026-11-29T19:54:02Z",
+      "publishedAt": "2026-12-06T18:38:33Z",
       "summary": "",
-      "category": "AI",
-      "score": 51.922
+      "category": "Robotics",
+      "score": 51.913
     },
     {
       "id": "openai-mcpfs-mcp-filesystem-tools-af6khh",
@@ -187,16 +218,6 @@
       "summary": "",
       "category": "AI",
       "score": 51.84
-    },
-    {
-      "id": "spectral-imaging-through-time-elad-orbach-u3ibms",
-      "title": "Spectral imaging through time – Elad Orbach",
-      "url": "https://eladorbach.com/writing/rolling-shutter-multispectral/",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-11-29T16:37:15Z",
-      "summary": "",
-      "category": "AI",
-      "score": 51.64
     },
     {
       "id": "google-antigravity-hits-5m-weekly-users-and-resets-gemini-qu-yqclk7",
@@ -397,16 +418,6 @@
       "summary": "Chatbot-powered toys need \"pre-approval,\" content filtering before being sold.",
       "category": "AI",
       "score": 45.443
-    },
-    {
-      "id": "introducing-mid-conversation-instructions-in-the-gemini-api-qiat1q",
-      "title": "Introducing mid-conversation instructions in the Gemini API",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-      "sourceName": "Google AI Blog",
-      "publishedAt": "2026-12-03T18:00:00.000Z",
-      "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
-      "category": "AI",
-      "score": 45.265
     },
     {
       "id": "ai-on-artificial-intelligence-open-network-35szny",
@@ -737,116 +748,6 @@
       "summary": "",
       "category": "Robotics",
       "score": 43.301
-    },
-    {
-      "id": "how-gemini-is-changing-the-game-for-golden-state-s-organizat-yymaj8",
-      "title": "How Gemini is changing the game for Golden State's organization and fans.",
-      "url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
-      "sourceName": "Google AI Blog",
-      "publishedAt": "2026-11-24T16:00:00.000Z",
-      "summary": "Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries, and Chase Center. See the news.",
-      "category": "AI",
-      "score": 43.024
-    },
-    {
-      "id": "a-more-tailored-google-search-that-s-uniquely-yours-4chx1m",
-      "title": "A more tailored Google Search that’s uniquely yours",
-      "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
-      "sourceName": "Google AI Blog",
-      "publishedAt": "2026-11-23T17:00:00.000Z",
-      "summary": "Get more helpful Search responses by securely opting in to connect Google Wallet, Drive, and the Gemini app to Personal Intelligence in AI Mode.",
-      "category": "AI",
-      "score": 43.015
-    },
-    {
-      "id": "introducing-tool-retrieval-in-the-gemini-api-7u9jnb",
-      "title": "Introducing Tool Retrieval in the Gemini API",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
-      "sourceName": "Google AI Blog",
-      "publishedAt": "2026-11-19T18:00:00.000Z",
-      "summary": "Give your agents access to hundreds of tools while using fewer tokens with Tool Retrieval, now in preview in the Gemini API.",
-      "category": "AI",
-      "score": 43.002
-    },
-    {
-      "id": "the-gemini-app-is-now-available-on-lower-memory-android-devi-f4q034",
-      "title": "The Gemini app is now available on lower-memory Android devices.",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/",
-      "sourceName": "Google AI Blog",
-      "publishedAt": "2026-11-18T17:00:00.000Z",
-      "summary": "The Google Gemini app now supports lower-memory Android devices. Access Gemini Live and custom image creation on your phone. Download the app today.",
-      "category": "AI",
-      "score": 43.001
-    },
-    {
-      "id": "put-gemini-to-work-for-you-pfe3ek",
-      "title": "Put Gemini to work for you",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/",
-      "sourceName": "Google AI Blog",
-      "publishedAt": "2026-11-17T17:00:00.000Z",
-      "summary": "Tasks in Gemini is now free of charge in six countries, with new features starting in the U.S. and deeper Google Workspace integration to get things done on your behalf.",
-      "category": "AI",
-      "score": 43.001
-    },
-    {
-      "id": "google-search-gets-a-major-upgrade-with-gemini-4-hydrogen-2papnd",
-      "title": "Google Search gets a major upgrade with Gemini 4 Hydrogen",
-      "url": "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/",
-      "sourceName": "Google AI Blog",
-      "publishedAt": "2026-11-12T18:00:00.000Z",
-      "summary": "We are bringing Gemini 4 Hydrogen to Google Search globally to provide you with more helpful, visual, and intuitive responses.",
-      "category": "AI",
-      "score": 43
-    },
-    {
-      "id": "gemini-decisions-api-fast-calibrated-multimodal-decisions-cxwlce",
-      "title": "Gemini Decisions API: Fast, calibrated multimodal decisions",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/",
-      "sourceName": "Google AI Blog",
-      "publishedAt": "2026-11-11T18:00:00.000Z",
-      "summary": "Meet the Gemini Decisions API, powered by our state-of-the-art model Gemini Decision for fast, calibrated multimodal decisions.",
-      "category": "AI",
-      "score": 43
-    },
-    {
-      "id": "gemini-intelligence-new-features-on-more-devices-bmkdf2",
-      "title": "Gemini Intelligence: New features, on more devices",
-      "url": "https://blog.google/products-and-platforms/platforms/android/gemini-intelligence-november-features-devices/",
-      "sourceName": "Google AI Blog",
-      "publishedAt": "2026-11-10T19:00:00.000Z",
-      "summary": "Gemini Intelligence is rolling out to more devices. See how expanded capabilities across these devices help you do more.",
-      "category": "AI",
-      "score": 43
-    },
-    {
-      "id": "we-re-bringing-adobe-s-creative-and-productivity-tools-close-y3yf8",
-      "title": "We’re bringing Adobe’s creative and productivity tools closer to your everyday Google apps.",
-      "url": "https://blog.google/company-news/inside-google/company-announcements/adobe-google-partnership-integration/",
-      "sourceName": "Google AI Blog",
-      "publishedAt": "2026-11-10T14:00:00.000Z",
-      "summary": "Google and Adobe are integrating creative and productivity tools. Edit PDFs in Drive and use Adobe AI in Gemini. See what’s new in this partnership.",
-      "category": "AI",
-      "score": 43
-    },
-    {
-      "id": "google-cloud-launches-gemini-for-healthcare-cu21dg",
-      "title": "Google Cloud launches Gemini for healthcare.",
-      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-for-healthcare/",
-      "sourceName": "Google AI Blog",
-      "publishedAt": "2026-11-10T13:00:00.000Z",
-      "summary": "Google Cloud launches Gemini for healthcare to unify clinical data and automate workflows. Reduce administrative burnout. See how it works.",
-      "category": "AI",
-      "score": 43
-    },
-    {
-      "id": "gemini-omni-1-2-flash-fast-and-cost-effective-with-longer-cl-jsey39",
-      "title": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/",
-      "sourceName": "Google AI Blog",
-      "publishedAt": "2026-11-05T17:00:00.000Z",
-      "summary": "Gemini Omni 1.2 Flash brings native 15-second video generation and editing, stronger consistency, and 30% lower pricing.",
-      "category": "AI",
-      "score": 43
     },
     {
       "id": "embodiverse-benchmarking-general-physical-intelligence-for-o-i182q3",
@@ -1207,6 +1108,106 @@
       "summary": "Language models remain limited at improving across a stream of tasks by learning from experience. We study experiential knowledge accumulation: converting earlier task trajectories into reusable knowledge in free-form te",
       "category": "Research",
       "score": 38.313
+    },
+    {
+      "id": "making-open-source-models-reliable-research-assistants-for-m-az4f76",
+      "title": "Making Open-Source Models Reliable Research Assistants for Mathematicians",
+      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-06T16:04:41Z",
+      "summary": "",
+      "category": "Tech",
+      "score": 20.12
+    },
+    {
+      "id": "cracking-the-cryptogram-in-a-z-rich-law-firm-s-window-yxvi01",
+      "title": "Cracking the cryptogram in a Zürich law firm's window",
+      "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-06T16:20:37Z",
+      "summary": "",
+      "category": "Tech",
+      "score": 19.771
+    },
+    {
+      "id": "how-fast-can-you-break-an-elliptic-curve-q9m481",
+      "title": "How fast can you break an elliptic curve?",
+      "url": "https://ecdlp.live/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-06T17:44:04Z",
+      "summary": "",
+      "category": "Tech",
+      "score": 19.655
+    },
+    {
+      "id": "local-models-are-good-enough-now-23lf6s",
+      "title": "Local models are good enough now",
+      "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-06T12:32:50Z",
+      "summary": "",
+      "category": "Tech",
+      "score": 19.455
+    },
+    {
+      "id": "project-gutenberg-stuck-offline-after-vandal-turns-book-page-8dg6ae",
+      "title": "Project Gutenberg stuck offline after vandal turns book pages into link farm",
+      "url": "https://www.theregister.com/security/2026/12/04/project-gutenberg-stuck-offline-after-vandal-turns-book-pages-into-smut-link-farm/5314326",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-06T16:32:32Z",
+      "summary": "",
+      "category": "Tech",
+      "score": 19.31
+    },
+    {
+      "id": "mt-gox-still-hasn-t-finished-paying-creditors-12-years-on-xsi2tv",
+      "title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
+      "url": "https://blog.everstrike.io/mt-gox-repayment-timeline/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-06T14:28:54Z",
+      "summary": "",
+      "category": "Tech",
+      "score": 19.304
+    },
+    {
+      "id": "using-kindle-paperwhite-first-gen-5th-gen-in-2026-glzsqx",
+      "title": "Using Kindle Paperwhite first gen (5th gen) in 2026",
+      "url": "https://issei.space/blog/kindle-paperwhite-5th-gen-2026/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-06T16:38:31Z",
+      "summary": "",
+      "category": "Tech",
+      "score": 19.131
+    },
+    {
+      "id": "mirage-vlm-and-ocr-and-detection-and-segment-and-decide-in-2-6wpnos",
+      "title": "Mirage: VLM and OCR and Detection and Segment and Decide in 22 MB",
+      "url": "https://cactuscompute.com/blog/mirage",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-06T16:35:19Z",
+      "summary": "",
+      "category": "Tech",
+      "score": 18.998
+    },
+    {
+      "id": "show-hn-opsh-a-terminal-ai-assistant-for-linux-servers-over--eh2tpw",
+      "title": "Show HN: Opsh – A terminal AI assistant for Linux servers over SSH",
+      "url": "https://opsh.dev/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-06T17:20:26Z",
+      "summary": "",
+      "category": "Tech",
+      "score": 18.79
+    },
+    {
+      "id": "an-antikythera-field-trip-vc8g1a",
+      "title": "An Antikythera Field Trip",
+      "url": "https://analogue.press/p/an-antikythera-field-trip",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-06T12:57:20Z",
+      "summary": "",
+      "category": "Tech",
+      "score": 18.64
     }
   ]
 }
