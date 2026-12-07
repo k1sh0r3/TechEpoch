@@ -1,12 +1,11 @@
 {
-  "updatedAt": "2026-12-06T20:03:33.859Z",
+  "updatedAt": "2026-12-07T07:03:19.295Z",
   "totalItems": 120,
   "categories": {
-    "AI": 55,
+    "AI": 68,
     "Robotics": 19,
-    "Research": 33,
-    "Machine Learning": 3,
-    "Tech": 10
+    "Research": 30,
+    "Machine Learning": 3
   },
   "items": [
     {
@@ -58,16 +57,6 @@
       "summary": "",
       "category": "AI",
       "score": 52.673
-    },
-    {
-      "id": "llm-ui-smells-and-how-to-avoid-them-e4f6vg",
-      "title": "LLM UI Smells and How to Avoid Them",
-      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-06T13:36:11Z",
-      "summary": "",
-      "category": "AI",
-      "score": 52.632
     },
     {
       "id": "openai-s-cfo-reveals-3b-ad-run-rate-was-annualized-off-one-d-6r9qso",
@@ -130,14 +119,14 @@
       "score": 52.306
     },
     {
-      "id": "mid-conversation-system-instructions-in-the-gemini-api-dq25av",
-      "title": "Mid-conversation system instructions in the Gemini API",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "id": "claude-now-burns-your-own-tokens-preparing-bug-reports-for-a-2qufhh",
+      "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+      "url": "https://twitter.com/game00dev/status/2129709935953076495",
       "sourceName": "Hacker News",
-      "publishedAt": "2026-12-06T17:08:35Z",
+      "publishedAt": "2026-12-06T22:53:09Z",
       "summary": "",
       "category": "AI",
-      "score": 52.244
+      "score": 52.248
     },
     {
       "id": "cryptanalytic-result-from-anthropic-paper-title-leaked-kaq0p4",
@@ -230,6 +219,26 @@
       "score": 51.578
     },
     {
+      "id": "llm-ui-smells-and-how-to-avoid-them-xxmjf0",
+      "title": "LLM UI smells and how to avoid them",
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-06T13:36:11Z",
+      "summary": "",
+      "category": "AI",
+      "score": 51.513
+    },
+    {
+      "id": "learnings-from-running-an-llm-honeypot-network-1estoe",
+      "title": "Learnings from running an LLM honeypot network",
+      "url": "https://vectoral.com/blog/llm-honeypot-network",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-06T20:02:17Z",
+      "summary": "",
+      "category": "AI",
+      "score": 51.342
+    },
+    {
       "id": "kagi-us-east4-outage-4bupdt",
       "title": "Kagi Us-East4 Outage",
       "url": "https://status.kagi.com/cmx6g51q90c2t1bp7gdhw9x95",
@@ -278,16 +287,6 @@
       "summary": "And a new 14-day waiting period is meant to impose a \"speed limit\" on AI \"self-improvement.\"",
       "category": "AI",
       "score": 49.76
-    },
-    {
-      "id": "robot-dogs-and-drones-win-darpa-s-disaster-triage-challenge-irgmfv",
-      "title": "Robot dogs and drones win DARPA's disaster triage challenge",
-      "url": "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/",
-      "sourceName": "Ars Technica",
-      "publishedAt": "2026-12-04T17:37:42.000Z",
-      "summary": "How a university team mixed people and tech to decide who needs treatment fast.",
-      "category": "Robotics",
-      "score": 49.705
     },
     {
       "id": "openai-says-apple-is-trying-to-crush-its-hardware-ambitions-fxhdul",
@@ -340,14 +339,14 @@
       "score": 48.446
     },
     {
-      "id": "california-to-chatbot-weary-customers-starting-in-2027-you-c-fq5ngb",
-      "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
-      "url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
+      "id": "robot-dogs-and-drones-win-darpa-s-disaster-triage-challenge-irgmfv",
+      "title": "Robot dogs and drones win DARPA's disaster triage challenge",
+      "url": "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/",
       "sourceName": "Ars Technica",
-      "publishedAt": "2026-12-04T22:52:03.000Z",
-      "summary": "Large companies must offer a real person within 15 minutes or schedule a call.",
-      "category": "AI",
-      "score": 47.133
+      "publishedAt": "2026-12-04T17:37:42.000Z",
+      "summary": "How a university team mixed people and tech to decide who needs treatment fast.",
+      "category": "Robotics",
+      "score": 48.225
     },
     {
       "id": "ukraine-s-robot-missions-and-russian-war-casualties-both-rea-xjitj6",
@@ -390,16 +389,6 @@
       "score": 46.186
     },
     {
-      "id": "here-s-how-ai-is-hijacking-the-drug-industry-from-the-inside-pnotqm",
-      "title": "Here’s how AI is hijacking the drug industry from the inside",
-      "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
-      "sourceName": "MIT Tech Review",
-      "publishedAt": "2026-12-04T10:00:00.000Z",
-      "summary": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab that went public in ",
-      "category": "AI",
-      "score": 46.161
-    },
-    {
       "id": "cybersecurity-researchers-aren-t-happy-about-the-guardrails--1efk70",
       "title": "Cybersecurity researchers aren't happy about the guardrails on Anthropic's Fable",
       "url": "https://techcrunch.com/2026/06/10/cybersecurity-researchers-arent-happy-about-the-guardrails-on-anthropics-fable/",
@@ -410,14 +399,14 @@
       "score": 45.771
     },
     {
-      "id": "amazon-tightens-safety-rules-after-ai-toys-teach-kids-about--7pa28w",
-      "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
-      "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+      "id": "california-to-chatbot-weary-customers-starting-in-2027-you-c-fq5ngb",
+      "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
+      "url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
       "sourceName": "Ars Technica",
-      "publishedAt": "2026-12-03T21:38:30.000Z",
-      "summary": "Chatbot-powered toys need \"pre-approval,\" content filtering before being sold.",
+      "publishedAt": "2026-12-04T22:52:03.000Z",
+      "summary": "Large companies must offer a real person within 15 minutes or schedule a call.",
       "category": "AI",
-      "score": 45.443
+      "score": 45.481
     },
     {
       "id": "ai-on-artificial-intelligence-open-network-35szny",
@@ -428,16 +417,6 @@
       "summary": "",
       "category": "AI",
       "score": 45.182
-    },
-    {
-      "id": "3-gemini-holiday-trends-and-prompts-to-try-81vk9s",
-      "title": "3 Gemini holiday trends — and prompts to try",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
-      "sourceName": "Google AI Blog",
-      "publishedAt": "2026-12-03T14:00:00.000Z",
-      "summary": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
-      "category": "AI",
-      "score": 45.084
     },
     {
       "id": "the-download-ai-s-impacts-on-cryptography-and-medicine-vej7wq",
@@ -468,6 +447,46 @@
       "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tas",
       "category": "AI",
       "score": 44.955
+    },
+    {
+      "id": "here-s-how-ai-is-hijacking-the-drug-industry-from-the-inside-pnotqm",
+      "title": "Here’s how AI is hijacking the drug industry from the inside",
+      "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
+      "sourceName": "MIT Tech Review",
+      "publishedAt": "2026-12-04T10:00:00.000Z",
+      "summary": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab that went public in ",
+      "category": "AI",
+      "score": 44.898
+    },
+    {
+      "id": "amazon-tightens-safety-rules-after-ai-toys-teach-kids-about--7pa28w",
+      "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+      "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+      "sourceName": "Ars Technica",
+      "publishedAt": "2026-12-03T21:38:30.000Z",
+      "summary": "Chatbot-powered toys need \"pre-approval,\" content filtering before being sold.",
+      "category": "AI",
+      "score": 44.467
+    },
+    {
+      "id": "introducing-mid-conversation-instructions-in-the-gemini-api-qiat1q",
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "sourceName": "Google AI Blog",
+      "publishedAt": "2026-12-03T18:00:00.000Z",
+      "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
+      "category": "AI",
+      "score": 44.36
+    },
+    {
+      "id": "3-gemini-holiday-trends-and-prompts-to-try-81vk9s",
+      "title": "3 Gemini holiday trends — and prompts to try",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+      "sourceName": "Google AI Blog",
+      "publishedAt": "2026-12-03T14:00:00.000Z",
+      "summary": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
+      "category": "AI",
+      "score": 44.251
     },
     {
       "id": "if-you-are-still-calling-ai-artificial-intelligence-you-are--isxrjv",
@@ -548,16 +567,6 @@
       "summary": "",
       "category": "Robotics",
       "score": 43.602
-    },
-    {
-      "id": "how-agents-are-reshaping-software-engineering-4dmdkt",
-      "title": "How agents are reshaping software engineering",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
-      "sourceName": "Google AI Blog",
-      "publishedAt": "2026-11-30T17:00:00.000Z",
-      "summary": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
-      "category": "AI",
-      "score": 43.495
     },
     {
       "id": "which-jobs-will-ai-artificial-intelligence-kill-f8du5g",
@@ -748,6 +757,126 @@
       "summary": "",
       "category": "Robotics",
       "score": 43.301
+    },
+    {
+      "id": "how-agents-are-reshaping-software-engineering-4dmdkt",
+      "title": "How agents are reshaping software engineering",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+      "sourceName": "Google AI Blog",
+      "publishedAt": "2026-11-30T17:00:00.000Z",
+      "summary": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
+      "category": "AI",
+      "score": 43.297
+    },
+    {
+      "id": "how-gemini-is-changing-the-game-for-golden-state-s-organizat-yymaj8",
+      "title": "How Gemini is changing the game for Golden State's organization and fans.",
+      "url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
+      "sourceName": "Google AI Blog",
+      "publishedAt": "2026-11-24T16:00:00.000Z",
+      "summary": "Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries, and Chase Center. See the news.",
+      "category": "AI",
+      "score": 43.014
+    },
+    {
+      "id": "a-more-tailored-google-search-that-s-uniquely-yours-4chx1m",
+      "title": "A more tailored Google Search that’s uniquely yours",
+      "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
+      "sourceName": "Google AI Blog",
+      "publishedAt": "2026-11-23T17:00:00.000Z",
+      "summary": "Get more helpful Search responses by securely opting in to connect Google Wallet, Drive, and the Gemini app to Personal Intelligence in AI Mode.",
+      "category": "AI",
+      "score": 43.009
+    },
+    {
+      "id": "introducing-tool-retrieval-in-the-gemini-api-7u9jnb",
+      "title": "Introducing Tool Retrieval in the Gemini API",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
+      "sourceName": "Google AI Blog",
+      "publishedAt": "2026-11-19T18:00:00.000Z",
+      "summary": "Give your agents access to hundreds of tools while using fewer tokens with Tool Retrieval, now in preview in the Gemini API.",
+      "category": "AI",
+      "score": 43.001
+    },
+    {
+      "id": "the-gemini-app-is-now-available-on-lower-memory-android-devi-f4q034",
+      "title": "The Gemini app is now available on lower-memory Android devices.",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/",
+      "sourceName": "Google AI Blog",
+      "publishedAt": "2026-11-18T17:00:00.000Z",
+      "summary": "The Google Gemini app now supports lower-memory Android devices. Access Gemini Live and custom image creation on your phone. Download the app today.",
+      "category": "AI",
+      "score": 43.001
+    },
+    {
+      "id": "put-gemini-to-work-for-you-pfe3ek",
+      "title": "Put Gemini to work for you",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/",
+      "sourceName": "Google AI Blog",
+      "publishedAt": "2026-11-17T17:00:00.000Z",
+      "summary": "Tasks in Gemini is now free of charge in six countries, with new features starting in the U.S. and deeper Google Workspace integration to get things done on your behalf.",
+      "category": "AI",
+      "score": 43
+    },
+    {
+      "id": "google-search-gets-a-major-upgrade-with-gemini-4-hydrogen-2papnd",
+      "title": "Google Search gets a major upgrade with Gemini 4 Hydrogen",
+      "url": "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/",
+      "sourceName": "Google AI Blog",
+      "publishedAt": "2026-11-12T18:00:00.000Z",
+      "summary": "We are bringing Gemini 4 Hydrogen to Google Search globally to provide you with more helpful, visual, and intuitive responses.",
+      "category": "AI",
+      "score": 43
+    },
+    {
+      "id": "gemini-decisions-api-fast-calibrated-multimodal-decisions-cxwlce",
+      "title": "Gemini Decisions API: Fast, calibrated multimodal decisions",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/",
+      "sourceName": "Google AI Blog",
+      "publishedAt": "2026-11-11T18:00:00.000Z",
+      "summary": "Meet the Gemini Decisions API, powered by our state-of-the-art model Gemini Decision for fast, calibrated multimodal decisions.",
+      "category": "AI",
+      "score": 43
+    },
+    {
+      "id": "gemini-intelligence-new-features-on-more-devices-bmkdf2",
+      "title": "Gemini Intelligence: New features, on more devices",
+      "url": "https://blog.google/products-and-platforms/platforms/android/gemini-intelligence-november-features-devices/",
+      "sourceName": "Google AI Blog",
+      "publishedAt": "2026-11-10T19:00:00.000Z",
+      "summary": "Gemini Intelligence is rolling out to more devices. See how expanded capabilities across these devices help you do more.",
+      "category": "AI",
+      "score": 43
+    },
+    {
+      "id": "we-re-bringing-adobe-s-creative-and-productivity-tools-close-y3yf8",
+      "title": "We’re bringing Adobe’s creative and productivity tools closer to your everyday Google apps.",
+      "url": "https://blog.google/company-news/inside-google/company-announcements/adobe-google-partnership-integration/",
+      "sourceName": "Google AI Blog",
+      "publishedAt": "2026-11-10T14:00:00.000Z",
+      "summary": "Google and Adobe are integrating creative and productivity tools. Edit PDFs in Drive and use Adobe AI in Gemini. See what’s new in this partnership.",
+      "category": "AI",
+      "score": 43
+    },
+    {
+      "id": "google-cloud-launches-gemini-for-healthcare-cu21dg",
+      "title": "Google Cloud launches Gemini for healthcare.",
+      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-for-healthcare/",
+      "sourceName": "Google AI Blog",
+      "publishedAt": "2026-11-10T13:00:00.000Z",
+      "summary": "Google Cloud launches Gemini for healthcare to unify clinical data and automate workflows. Reduce administrative burnout. See how it works.",
+      "category": "AI",
+      "score": 43
+    },
+    {
+      "id": "gemini-omni-1-2-flash-fast-and-cost-effective-with-longer-cl-jsey39",
+      "title": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/",
+      "sourceName": "Google AI Blog",
+      "publishedAt": "2026-11-05T17:00:00.000Z",
+      "summary": "Gemini Omni 1.2 Flash brings native 15-second video generation and editing, stronger consistency, and 30% lower pricing.",
+      "category": "AI",
+      "score": 43
     },
     {
       "id": "embodiverse-benchmarking-general-physical-intelligence-for-o-i182q3",
@@ -1078,136 +1207,6 @@
       "summary": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in ",
       "category": "Research",
       "score": 38.313
-    },
-    {
-      "id": "linear-representation-hypothesis-t0vp9t",
-      "title": "Linear? Representation? Hypothesis?",
-      "url": "http://arxiv.org/abs/2612.06321v1",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-03T18:59:56.000Z",
-      "summary": "Uses of the linear representation hypothesis (LRH) combine different, often implicit assumptions about what \"linear\" and \"representation\" mean, yielding hypotheses with distinct empirical claims. Building on prior work, ",
-      "category": "Research",
-      "score": 38.313
-    },
-    {
-      "id": "evegoimu-event-based-egocentric-inertial-3d-human-motion-cap-t42gfp",
-      "title": "EvEgoIMU: Event-based Egocentric-Inertial 3D Human Motion Capture",
-      "url": "http://arxiv.org/abs/2612.06320v1",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-03T18:59:56.000Z",
-      "summary": "Egocentric 3D human motion capture is a fundamental and challenging problem. While RGB-based methods achieve high accuracy under favorable conditions, they degrade during fast movements, low-light conditions and severe o",
-      "category": "Research",
-      "score": 38.313
-    },
-    {
-      "id": "learning-to-learn-experiential-knowledge-a1syjp",
-      "title": "Learning to Learn Experiential Knowledge",
-      "url": "http://arxiv.org/abs/2612.06319v1",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-03T18:59:55.000Z",
-      "summary": "Language models remain limited at improving across a stream of tasks by learning from experience. We study experiential knowledge accumulation: converting earlier task trajectories into reusable knowledge in free-form te",
-      "category": "Research",
-      "score": 38.313
-    },
-    {
-      "id": "making-open-source-models-reliable-research-assistants-for-m-az4f76",
-      "title": "Making Open-Source Models Reliable Research Assistants for Mathematicians",
-      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-06T16:04:41Z",
-      "summary": "",
-      "category": "Tech",
-      "score": 20.12
-    },
-    {
-      "id": "cracking-the-cryptogram-in-a-z-rich-law-firm-s-window-yxvi01",
-      "title": "Cracking the cryptogram in a Zürich law firm's window",
-      "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-06T16:20:37Z",
-      "summary": "",
-      "category": "Tech",
-      "score": 19.771
-    },
-    {
-      "id": "how-fast-can-you-break-an-elliptic-curve-q9m481",
-      "title": "How fast can you break an elliptic curve?",
-      "url": "https://ecdlp.live/",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-06T17:44:04Z",
-      "summary": "",
-      "category": "Tech",
-      "score": 19.655
-    },
-    {
-      "id": "local-models-are-good-enough-now-23lf6s",
-      "title": "Local models are good enough now",
-      "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-06T12:32:50Z",
-      "summary": "",
-      "category": "Tech",
-      "score": 19.455
-    },
-    {
-      "id": "project-gutenberg-stuck-offline-after-vandal-turns-book-page-8dg6ae",
-      "title": "Project Gutenberg stuck offline after vandal turns book pages into link farm",
-      "url": "https://www.theregister.com/security/2026/12/04/project-gutenberg-stuck-offline-after-vandal-turns-book-pages-into-smut-link-farm/5314326",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-06T16:32:32Z",
-      "summary": "",
-      "category": "Tech",
-      "score": 19.31
-    },
-    {
-      "id": "mt-gox-still-hasn-t-finished-paying-creditors-12-years-on-xsi2tv",
-      "title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
-      "url": "https://blog.everstrike.io/mt-gox-repayment-timeline/",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-06T14:28:54Z",
-      "summary": "",
-      "category": "Tech",
-      "score": 19.304
-    },
-    {
-      "id": "using-kindle-paperwhite-first-gen-5th-gen-in-2026-glzsqx",
-      "title": "Using Kindle Paperwhite first gen (5th gen) in 2026",
-      "url": "https://issei.space/blog/kindle-paperwhite-5th-gen-2026/",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-06T16:38:31Z",
-      "summary": "",
-      "category": "Tech",
-      "score": 19.131
-    },
-    {
-      "id": "mirage-vlm-and-ocr-and-detection-and-segment-and-decide-in-2-6wpnos",
-      "title": "Mirage: VLM and OCR and Detection and Segment and Decide in 22 MB",
-      "url": "https://cactuscompute.com/blog/mirage",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-06T16:35:19Z",
-      "summary": "",
-      "category": "Tech",
-      "score": 18.998
-    },
-    {
-      "id": "show-hn-opsh-a-terminal-ai-assistant-for-linux-servers-over--eh2tpw",
-      "title": "Show HN: Opsh – A terminal AI assistant for Linux servers over SSH",
-      "url": "https://opsh.dev/",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-06T17:20:26Z",
-      "summary": "",
-      "category": "Tech",
-      "score": 18.79
-    },
-    {
-      "id": "an-antikythera-field-trip-vc8g1a",
-      "title": "An Antikythera Field Trip",
-      "url": "https://analogue.press/p/an-antikythera-field-trip",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-06T12:57:20Z",
-      "summary": "",
-      "category": "Tech",
-      "score": 18.64
     }
   ]
 }
