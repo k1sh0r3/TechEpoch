@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-08T17:52:44.073Z",
+  "updatedAt": "2026-12-09T03:27:01.407Z",
   "totalItems": 120,
   "categories": {
-    "AI": 60,
-    "Robotics": 18,
-    "Research": 39,
-    "Machine Learning": 3
+    "AI": 62,
+    "Robotics": 19,
+    "Research": 37,
+    "Machine Learning": 2
   },
   "items": [
     {
@@ -27,6 +27,16 @@
       "summary": "",
       "category": "AI",
       "score": 55.095
+    },
+    {
+      "id": "amazon-rolls-out-delivery-robots-again-for-deliveries-to-tex-jsk08z",
+      "title": "Amazon rolls out delivery robots again for deliveries to Texas customers",
+      "url": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/",
+      "sourceName": "Ars Technica",
+      "publishedAt": "2026-12-08T19:53:50.000Z",
+      "summary": "Amazon’s new delivery robots are part of a broader push into robotics, drones.",
+      "category": "Robotics",
+      "score": 52.835
     },
     {
       "id": "my-openai-dot-made-a-discovery-without-me-asking-c807yo",
@@ -109,6 +119,16 @@
       "score": 52.248
     },
     {
+      "id": "un-cri-de-c-ur-chiffr-restricting-llm-usage-for-cryptography-iwok71",
+      "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-08T19:57:30Z",
+      "summary": "",
+      "category": "AI",
+      "score": 52.23
+    },
+    {
       "id": "c64-3d-first-person-game-written-in-assembly-by-an-llm-iavghk",
       "title": "C64 3D first person game written in assembly by an LLM",
       "url": "https://github.com/needlestack/lest-c64",
@@ -169,6 +189,16 @@
       "score": 51.84
     },
     {
+      "id": "copilot-fusion-yo2jvc",
+      "title": "Copilot Fusion",
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-08T17:50:55Z",
+      "summary": "",
+      "category": "AI",
+      "score": 51.775
+    },
+    {
       "id": "google-antigravity-hits-5m-weekly-users-and-resets-gemini-qu-yqclk7",
       "title": "Google Antigravity hits 5M weekly users and resets Gemini quotas",
       "url": "https://koody.co.uk/us-markets/google-antigravity-gemini-quota-reset",
@@ -209,6 +239,16 @@
       "score": 51.204
     },
     {
+      "id": "local-llm-development-is-here-x6sda2",
+      "title": "Local LLM development is here?",
+      "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-08T11:43:29Z",
+      "summary": "",
+      "category": "AI",
+      "score": 51.196
+    },
+    {
       "id": "google-unveils-nano-banana-3-image-model-supporting-transpar-c7xqn7",
       "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
       "url": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
@@ -217,16 +257,6 @@
       "summary": "The new model rolls out across Google's Gemini ecosystem today.",
       "category": "AI",
       "score": 50.893
-    },
-    {
-      "id": "see-what-worked-in-2026-before-you-plan-2027-with-ask-adviso-v7likl",
-      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
-      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
-      "sourceName": "Google AI Blog",
-      "publishedAt": "2026-12-08T17:00:00.000Z",
-      "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
-      "category": "AI",
-      "score": 50.855
     },
     {
       "id": "intellectual-debt-after-generative-ai-wcufbj",
@@ -239,14 +269,14 @@
       "score": 50.655
     },
     {
-      "id": "the-download-the-retro-tech-revival-and-ai-s-communication-p-2ja31b",
-      "title": "The Download: The retro tech revival and AI’s communication problem",
-      "url": "https://www.technologyreview.com/2026/12/08/1151583/the-download-the-download-retro-tech-ai-cryptography-communication/",
-      "sourceName": "MIT Tech Review",
-      "publishedAt": "2026-12-08T13:10:00.000Z",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Why nostalgia and retro tech went mainstream this year Engaging with throwback tec",
+      "id": "see-what-worked-in-2026-before-you-plan-2027-with-ask-adviso-v7likl",
+      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+      "sourceName": "Google AI Blog",
+      "publishedAt": "2026-12-08T17:00:00.000Z",
+      "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
       "category": "AI",
-      "score": 50.252
+      "score": 49.435
     },
     {
       "id": "man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-rue0sm",
@@ -257,6 +287,16 @@
       "summary": "",
       "category": "AI",
       "score": 49.219
+    },
+    {
+      "id": "the-download-the-retro-tech-revival-and-ai-s-communication-p-2ja31b",
+      "title": "The Download: The retro tech revival and AI’s communication problem",
+      "url": "https://www.technologyreview.com/2026/12/08/1151583/the-download-the-download-retro-tech-ai-cryptography-communication/",
+      "sourceName": "MIT Tech Review",
+      "publishedAt": "2026-12-08T13:10:00.000Z",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Why nostalgia and retro tech went mainstream this year Engaging with throwback tec",
+      "category": "AI",
+      "score": 48.941
     },
     {
       "id": "you-can-now-hail-a-robotaxi-through-uber-in-las-vegas-dt96i0",
@@ -309,26 +349,6 @@
       "score": 47.882
     },
     {
-      "id": "the-download-openai-s-chief-scientist-has-an-ai-slowdown-pla-no6eox",
-      "title": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
-      "url": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/",
-      "sourceName": "MIT Tech Review",
-      "publishedAt": "2026-12-07T13:10:00.000Z",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. OpenAI’s chief scientist: “We must establish a stopping point” —Will Douglas Heave",
-      "category": "AI",
-      "score": 47.399
-    },
-    {
-      "id": "openai-s-chief-scientist-we-must-establish-a-stopping-point-svby01",
-      "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
-      "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
-      "sourceName": "MIT Tech Review",
-      "publishedAt": "2026-12-07T11:21:08.000Z",
-      "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he to",
-      "category": "AI",
-      "score": 47.235
-    },
-    {
       "id": "ukraine-s-robot-missions-and-russian-war-casualties-both-rea-xjitj6",
       "title": "Ukraine’s robot missions and Russian war casualties both reach record highs",
       "url": "https://arstechnica.com/gadgets/2026/12/ukraines-robot-missions-and-russian-war-casualties-both-reach-record-highs/",
@@ -339,16 +359,6 @@
       "score": 46.864
     },
     {
-      "id": "forget-the-hyperbole-here-s-what-anthropic-s-encryption-pape-7tg5c6",
-      "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
-      "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
-      "sourceName": "Ars Technica",
-      "publishedAt": "2026-12-01T19:17:08.000Z",
-      "summary": "New algorithm is wildly impractical. Here's why it matters anyway.",
-      "category": "AI",
-      "score": 46.832
-    },
-    {
       "id": "google-reveals-gemini-4-live-and-gemini-4-live-translate-wit-o0ht9c",
       "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
       "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
@@ -357,6 +367,26 @@
       "summary": "Google's voice models are finally getting the Gemini 4 treatment.",
       "category": "AI",
       "score": 46.758
+    },
+    {
+      "id": "the-download-openai-s-chief-scientist-has-an-ai-slowdown-pla-no6eox",
+      "title": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
+      "url": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/",
+      "sourceName": "MIT Tech Review",
+      "publishedAt": "2026-12-07T13:10:00.000Z",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. OpenAI’s chief scientist: “We must establish a stopping point” —Will Douglas Heave",
+      "category": "AI",
+      "score": 46.603
+    },
+    {
+      "id": "openai-s-chief-scientist-we-must-establish-a-stopping-point-svby01",
+      "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+      "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+      "sourceName": "MIT Tech Review",
+      "publishedAt": "2026-12-07T11:21:08.000Z",
+      "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he to",
+      "category": "AI",
+      "score": 46.47
     },
     {
       "id": "cybersecurity-researchers-aren-t-happy-about-the-guardrails--1efk70",
@@ -399,16 +429,6 @@
       "score": 44.467
     },
     {
-      "id": "here-s-how-ai-is-hijacking-the-drug-industry-from-the-inside-pnotqm",
-      "title": "Here’s how AI is hijacking the drug industry from the inside",
-      "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
-      "sourceName": "MIT Tech Review",
-      "publishedAt": "2026-12-04T10:00:00.000Z",
-      "summary": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab that went public in ",
-      "category": "AI",
-      "score": 43.919
-    },
-    {
       "id": "if-you-are-still-calling-ai-artificial-intelligence-you-are--isxrjv",
       "title": "If You Are Still Calling AI Artificial Intelligence, You Are Wrong",
       "url": "https://medium.com/@preslavrachev/if-you-are-still-calling-ai-artificial-intelligence-you-are-wrong-89c2e1edb8ca",
@@ -417,6 +437,16 @@
       "summary": "",
       "category": "AI",
       "score": 43.778
+    },
+    {
+      "id": "here-s-how-ai-is-hijacking-the-drug-industry-from-the-inside-pnotqm",
+      "title": "Here’s how AI is hijacking the drug industry from the inside",
+      "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
+      "sourceName": "MIT Tech Review",
+      "publishedAt": "2026-12-04T10:00:00.000Z",
+      "summary": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab that went public in ",
+      "category": "AI",
+      "score": 43.753
     },
     {
       "id": "what-is-ai-your-artificial-intelligence-questions-answered-v-dtnsyv",
@@ -459,26 +489,6 @@
       "score": 43.699
     },
     {
-      "id": "introducing-mid-conversation-instructions-in-the-gemini-api-qiat1q",
-      "title": "Introducing mid-conversation instructions in the Gemini API",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-      "sourceName": "Google AI Blog",
-      "publishedAt": "2026-12-03T18:00:00.000Z",
-      "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
-      "category": "AI",
-      "score": 43.658
-    },
-    {
-      "id": "3-gemini-holiday-trends-and-prompts-to-try-81vk9s",
-      "title": "3 Gemini holiday trends — and prompts to try",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
-      "sourceName": "Google AI Blog",
-      "publishedAt": "2026-12-03T14:00:00.000Z",
-      "summary": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
-      "category": "AI",
-      "score": 43.606
-    },
-    {
       "id": "quartz-has-acquired-intelligentsia-ai-an-artificial-intellig-gfmk84",
       "title": "Quartz has acquired Intelligentsia.ai, an artificial intelligence research firm",
       "url": "https://qz.com/887545/quartz-has-acquired-intelligentsia-ai-an-artificial-intelligence-research-firm/",
@@ -507,6 +517,26 @@
       "summary": "",
       "category": "Robotics",
       "score": 43.602
+    },
+    {
+      "id": "introducing-mid-conversation-instructions-in-the-gemini-api-qiat1q",
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "sourceName": "Google AI Blog",
+      "publishedAt": "2026-12-03T18:00:00.000Z",
+      "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
+      "category": "AI",
+      "score": 43.539
+    },
+    {
+      "id": "3-gemini-holiday-trends-and-prompts-to-try-81vk9s",
+      "title": "3 Gemini holiday trends — and prompts to try",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+      "sourceName": "Google AI Blog",
+      "publishedAt": "2026-12-03T14:00:00.000Z",
+      "summary": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
+      "category": "AI",
+      "score": 43.496
     },
     {
       "id": "which-jobs-will-ai-artificial-intelligence-kill-f8du5g",
@@ -706,7 +736,7 @@
       "publishedAt": "2026-11-30T17:00:00.000Z",
       "summary": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
       "category": "AI",
-      "score": 43.144
+      "score": 43.118
     },
     {
       "id": "how-gemini-is-changing-the-game-for-golden-state-s-organizat-yymaj8",
@@ -716,7 +746,7 @@
       "publishedAt": "2026-11-24T16:00:00.000Z",
       "summary": "Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries, and Chase Center. See the news.",
       "category": "AI",
-      "score": 43.007
+      "score": 43.006
     },
     {
       "id": "a-more-tailored-google-search-that-s-uniquely-yours-4chx1m",
@@ -736,7 +766,7 @@
       "publishedAt": "2026-11-19T18:00:00.000Z",
       "summary": "Give your agents access to hundreds of tools while using fewer tokens with Tool Retrieval, now in preview in the Gemini API.",
       "category": "AI",
-      "score": 43.001
+      "score": 43
     },
     {
       "id": "the-gemini-app-is-now-available-on-lower-memory-android-devi-f4q034",
@@ -1079,16 +1109,6 @@
       "score": 42.239
     },
     {
-      "id": "caveling-2-mini-post-trained-fine-tuned-inkling-2-mini-km5lqo",
-      "title": "Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)",
-      "url": "https://caveman.so/news/introducing-caveling-2-mini",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-01T21:20:01Z",
-      "summary": "",
-      "category": "Machine Learning",
-      "score": 42.174
-    },
-    {
       "id": "make-me-a-million-bench-a-benchmark-where-ais-build-companie-cxru0j",
       "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
       "url": "https://andonlabs.com/evals/mmm-bench",
@@ -1109,104 +1129,84 @@
       "score": 41.727
     },
     {
-      "id": "evatalk-accurate-and-diverse-speech-driven-3d-facial-animati-jiy45",
-      "title": "EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders",
-      "url": "http://arxiv.org/abs/2612.11716v1",
+      "id": "soru-decoupled-subtraction-unlearning-for-text-sequences-in--clvfxm",
+      "title": "SORU: Decoupled-Subtraction Unlearning for Text Sequences in Post-Activation Space",
+      "url": "http://arxiv.org/abs/2612.12945v1",
       "sourceName": "arXiv",
-      "publishedAt": "2026-12-07T18:59:56.000Z",
-      "summary": "Speech-driven 3D facial animation is a one-to-many problem. Speech largely determines the lip motion, whereas upper-face expressions and head pose vary freely. Deterministic methods cannot model this one-to-many mapping.",
+      "publishedAt": "2026-12-08T11:07:58.000Z",
+      "summary": "Machine unlearning aims to reduce the influence of specified training data on a trained model without retraining it from scratch. In text-sequence unlearning, directly optimizing the forget objective can degrade performa",
       "category": "Research",
-      "score": 40.967
+      "score": 41.694
     },
     {
-      "id": "pointsplatv2-query-based-feed-forward-4d-gaussian-reconstruc-wxe91f",
-      "title": "PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction",
-      "url": "http://arxiv.org/abs/2612.11717v1",
+      "id": "seas-sequential-evidence-accumulation-with-anytime-valid-sto-kjq4b0",
+      "title": "SEAS: Sequential Evidence Accumulation with Anytime-Valid Stopping for Microscopic Waterfowl Down and Feather Classification",
+      "url": "http://arxiv.org/abs/2612.12943v1",
       "sourceName": "arXiv",
-      "publishedAt": "2026-12-07T18:59:56.000Z",
-      "summary": "On-the-fly dynamic reconstruction is crucial for real-time spatial computing and immersive applications, requiring 4D representations that render stably from free viewpoints. Existing feed-forward methods rapidly reconst",
+      "publishedAt": "2026-12-08T11:07:19.000Z",
+      "summary": "Quality grading in the down and feather industry depends on classifying waterfowl samples under the microscope. Classifying these microscopy images with a standard deep learning pipeline runs into two coupled challenges.",
       "category": "Research",
-      "score": 40.967
+      "score": 41.693
     },
     {
-      "id": "loopvim-looped-visual-memory-transformer-xwof09",
-      "title": "LoopViM: Looped Visual Memory Transformer",
-      "url": "http://arxiv.org/abs/2612.11715v1",
+      "id": "advancing-broad-learning-through-structured-feature-generati-h6jr6b",
+      "title": "Advancing broad learning through structured feature generation",
+      "url": "http://arxiv.org/abs/2612.12941v1",
       "sourceName": "arXiv",
-      "publishedAt": "2026-12-07T18:59:47.000Z",
-      "summary": "Looped transformers reuse parameters for iterative reasoning, but full attention incurs costs linear in recurrent depth and quadratic in input token count. We introduce LoopViM, a looped visual memory transformer that su",
+      "publishedAt": "2026-12-08T11:06:41.000Z",
+      "summary": "Deep neural networks achieve strong performance in big data scenarios, while requiring extensive iterative parameter optimization, making them inefficient and suboptimal in scarce data scenarios. Broad Learning System (B",
       "category": "Research",
-      "score": 40.967
+      "score": 41.692
     },
     {
-      "id": "code-any-shape-feedforward-3d-program-generation-from-a-sing-2fd1b6",
-      "title": "Code Any Shape: Feedforward 3D Program Generation from a Single Image",
-      "url": "http://arxiv.org/abs/2612.11712v1",
+      "id": "beyond-the-calibration-window-memory-length-aware-state-prun-lgrbfv",
+      "title": "Beyond the Calibration Window: Memory-Length-Aware State Pruning for Linear Attention",
+      "url": "http://arxiv.org/abs/2612.12939v1",
       "sourceName": "arXiv",
-      "publishedAt": "2026-12-07T18:59:32.000Z",
-      "summary": "Most 3D shapes are represented as meshes or other dense formats, which are unstructured and difficult to edit. Code offers a compelling alternative: programs express shapes as structured, editable compositions of paramet",
+      "publishedAt": "2026-12-08T11:06:17.000Z",
+      "summary": "In linear attention, pruning channels from recurrent states reduces memory and decoding costs, but uniform pruning can severely degrade retrieval performance. We show that per-head capacity allocation substantially affec",
       "category": "Research",
-      "score": 40.966
+      "score": 41.691
     },
     {
-      "id": "action-decision-models-for-computer-use-e1q6gl",
-      "title": "Action Decision Models for Computer Use",
-      "url": "http://arxiv.org/abs/2612.11711v1",
+      "id": "sharp-minimax-regret-for-general-classes-with-unbounded-weig-1hqdvs",
+      "title": "Sharp Minimax Regret for General Classes with Unbounded Weights",
+      "url": "http://arxiv.org/abs/2612.12938v1",
       "sourceName": "arXiv",
-      "publishedAt": "2026-12-07T18:59:22.000Z",
-      "summary": "Choosing a plausible action does not guarantee progress toward a computer-use task. We introduce Action Decision Models (ADMs), which learn action preferences reusable for both test-time scaling and actor improvement. A ",
+      "publishedAt": "2026-12-08T11:05:54.000Z",
+      "summary": "In online learning, a learner sequentially predicts labels over $T$ rounds, incurring loss at each step. The \\emph{regret} measures the learner's total loss over $T$ rounds relative to the best expert from a given class.",
       "category": "Research",
-      "score": 40.966
+      "score": 41.69
     },
     {
-      "id": "how-should-we-scale-visual-generation-at-test-time-depth-bre-dpysm7",
-      "title": "How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies",
-      "url": "http://arxiv.org/abs/2612.11710v1",
+      "id": "syllable-based-tokenization-improves-robustness-for-atypical-4pqjle",
+      "title": "Syllable-based Tokenization Improves Robustness for Atypical Speech",
+      "url": "http://arxiv.org/abs/2612.12935v1",
       "sourceName": "arXiv",
-      "publishedAt": "2026-12-07T18:59:22.000Z",
-      "summary": "Test-time scaling is increasingly used to improve visual generation, yet it remains unclear how best to select and combine scaling strategies given their tradeoffs in accuracy, latency, throughput, compute cost, and visu",
+      "publishedAt": "2026-12-08T11:04:25.000Z",
+      "summary": "Subword tokenizers for end-to-end speech recognition are commonly orthographic (i.e., byte-pair- or character-based) and reused across encoder/decoder sizes, while the use of phonologically-grounded (e.g., syllable-based",
       "category": "Research",
-      "score": 40.966
+      "score": 41.687
     },
     {
-      "id": "worldground3d-any-prompt-monocular-3d-grounding-in-the-wild-sqbdnn",
-      "title": "WorldGround3D: Any-Prompt Monocular 3D Grounding in the Wild",
-      "url": "http://arxiv.org/abs/2612.11709v1",
+      "id": "poisson-kernel-attention-initialization-for-sparse-moe-pretr-vzwjsm",
+      "title": "Poisson-Kernel Attention Initialization for Sparse MoE Pretraining",
+      "url": "http://arxiv.org/abs/2612.12933v1",
       "sourceName": "arXiv",
-      "publishedAt": "2026-12-07T18:59:18.000Z",
-      "summary": "Driven by large-scale, multi-domain 3D data, recent monocular 3D detectors generalize across novel categories, scenes, and cameras. However, most only support simple, direct prompts (e.g., category names, points, boxes) ",
+      "publishedAt": "2026-12-08T11:03:15.000Z",
+      "summary": "Sparse Mixture-of-Experts (MoE) architectures substantially improve language model scaling, but routed experts in shallow layers are observed to stop updating and shrink early in pretraining as expert sparsity grows unde",
       "category": "Research",
-      "score": 40.966
+      "score": 41.685
     },
     {
-      "id": "physics-first-aesthetics-later-efficient-inference-time-rewa-3ylufu",
-      "title": "Physics First, Aesthetics Later: Efficient Inference-Time Reward Alignment for Video Generation",
-      "url": "http://arxiv.org/abs/2612.11706v1",
+      "id": "valley-saddle-free-quasi-newton-search-for-gravitational-wav-5qupbc",
+      "title": "VALLEY: Saddle-Free Quasi-Newton Search for Gravitational-Wave Detector Design",
+      "url": "http://arxiv.org/abs/2612.12932v1",
       "sourceName": "arXiv",
-      "publishedAt": "2026-12-07T18:58:55.000Z",
-      "summary": "Generating visually appealing videos with plausible physical dynamics requires aligning distinct objectives under a limited inference budget. For conventional Best-of-N selection, one must fully generate every candidate,",
+      "publishedAt": "2026-12-08T11:03:10.000Z",
+      "summary": "We present VALLEY, an efficient saddle-free quasi-Newton trust-region method for stiff, non-convex, differentiable objectives. VALLEY keeps a curvature model in eigendecomposed form, refines it with symmetric rank-one (S",
       "category": "Research",
-      "score": 40.965
-    },
-    {
-      "id": "contactforge-amortizing-dexterous-skill-learning-via-a-share-opdfsn",
-      "title": "ContactForge: Amortizing Dexterous Skill Learning via a Shared Contact-Centric World Model",
-      "url": "http://arxiv.org/abs/2612.11705v1",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-07T18:58:35.000Z",
-      "summary": "Learning from human demonstrations is a promising approach to acquiring dexterous robotic skills. However, conventional model-free approaches implicitly encode physical interaction knowledge within policy parameters, lim",
-      "category": "Research",
-      "score": 40.964
-    },
-    {
-      "id": "data-aware-inductive-miner-extended-version-wgzyhn",
-      "title": "Data-Aware Inductive Miner (Extended Version)",
-      "url": "http://arxiv.org/abs/2612.11704v1",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-07T18:58:19.000Z",
-      "summary": "Modeling and analyzing data-dependent dynamic systems is a fundamental problem in AI, with applications spanning planning, verification, business process management, and process mining. A central task in this setting is ",
-      "category": "Research",
-      "score": 40.964
+      "score": 41.685
     }
   ]
 }
