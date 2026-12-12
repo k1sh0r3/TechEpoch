@@ -1,24 +1,14 @@
 {
-  "updatedAt": "2026-12-12T05:28:16.985Z",
+  "updatedAt": "2026-12-12T21:47:47.865Z",
   "totalItems": 120,
   "categories": {
-    "AI": 55,
+    "AI": 52,
     "Robotics": 19,
-    "Machine Learning": 5,
+    "Machine Learning": 4,
     "Research": 39,
-    "Tech": 2
+    "Tech": 6
   },
   "items": [
-    {
-      "id": "joint-statement-from-anthropic-and-openai-on-recent-advances-t5l6v2",
-      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-05T17:22:31Z",
-      "summary": "",
-      "category": "AI",
-      "score": 55.095
-    },
     {
       "id": "anthropic-tries-to-block-claude-from-being-used-to-crack-sec-hdhbnm",
       "title": "Anthropic tries to block Claude from being used to crack security systems",
@@ -48,16 +38,6 @@
       "summary": "",
       "category": "AI",
       "score": 52.554
-    },
-    {
-      "id": "congress-could-put-encrypted-messaging-at-risk-in-next-week--oykzs4",
-      "title": "Congress Could Put Encrypted Messaging at Risk in Next Week's Defense Vote",
-      "url": "https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-05T17:09:04Z",
-      "summary": "",
-      "category": "AI",
-      "score": 52.538
     },
     {
       "id": "gpt-6-3-astra-45geay",
@@ -128,16 +108,6 @@
       "summary": "",
       "category": "AI",
       "score": 51.882
-    },
-    {
-      "id": "openai-mcpfs-mcp-filesystem-tools-af6khh",
-      "title": "OpenAI mcpfs: MCP Filesystem Tools",
-      "url": "https://github.com/openai/mcpfs",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-05T13:06:08Z",
-      "summary": "",
-      "category": "AI",
-      "score": 51.869
     },
     {
       "id": "copilot-fusion-yo2jvc",
@@ -250,16 +220,6 @@
       "score": 49.751
     },
     {
-      "id": "noise-complaints-soar-as-delivery-drones-reach-more-us-citie-pe7v7j",
-      "title": "Noise complaints soar as delivery drones reach more US cities, FAA data shows",
-      "url": "https://arstechnica.com/gadgets/2026/12/rise-of-us-delivery-drones-spurs-record-noise-complaints-diy-flight-trackers/",
-      "sourceName": "Ars Technica",
-      "publishedAt": "2026-12-11T19:25:36.000Z",
-      "summary": "See where delivery drone noise is becoming a problem and how you can track it.",
-      "category": "Robotics",
-      "score": 49.489
-    },
-    {
       "id": "amazon-rolls-out-delivery-robots-again-for-deliveries-to-tex-jsk08z",
       "title": "Amazon rolls out delivery robots again for deliveries to Texas customers",
       "url": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/",
@@ -268,16 +228,6 @@
       "summary": "Amazon’s new delivery robots are part of a broader push into robotics, drones.",
       "category": "Robotics",
       "score": 49.347
-    },
-    {
-      "id": "ai-is-infiltrating-ivf-we-don-t-know-if-it-s-actually-helpin-ihdda5",
-      "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
-      "url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
-      "sourceName": "MIT Tech Review",
-      "publishedAt": "2026-12-11T10:00:00.000Z",
-      "summary": "Artificial intelligence is rapidly infiltrating medicine. AI tools are being used to transcribe doctor appointments, triage patients, and analyze scans. And they might even be able to help people have babies. That’s the ",
-      "category": "AI",
-      "score": 48.332
     },
     {
       "id": "iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilo-3djhwz",
@@ -300,14 +250,24 @@
       "score": 47.882
     },
     {
-      "id": "nih-director-says-havana-syndrome-research-was-manipulated-u-rpz222",
-      "title": "NIH director says \"Havana syndrome\" research was manipulated, unethical",
-      "url": "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/",
+      "id": "noise-complaints-soar-as-delivery-drones-reach-more-us-citie-pe7v7j",
+      "title": "Noise complaints soar as delivery drones reach more US cities, FAA data shows",
+      "url": "https://arstechnica.com/gadgets/2026/12/rise-of-us-delivery-drones-spurs-record-noise-complaints-diy-flight-trackers/",
       "sourceName": "Ars Technica",
-      "publishedAt": "2026-12-10T22:31:22.000Z",
-      "summary": "Jay Bhattacharya says another investigation will be conducted outside NIH.",
+      "publishedAt": "2026-12-11T19:25:36.000Z",
+      "summary": "See where delivery drone noise is becoming a problem and how you can track it.",
       "category": "Robotics",
-      "score": 47.198
+      "score": 47.618
+    },
+    {
+      "id": "ai-is-infiltrating-ivf-we-don-t-know-if-it-s-actually-helpin-ihdda5",
+      "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
+      "url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
+      "sourceName": "MIT Tech Review",
+      "publishedAt": "2026-12-11T10:00:00.000Z",
+      "summary": "Artificial intelligence is rapidly infiltrating medicine. AI tools are being used to transcribe doctor appointments, triage patients, and analyze scans. And they might even be able to help people have babies. That’s the ",
+      "category": "AI",
+      "score": 46.795
     },
     {
       "id": "gemini-notebook-upgrade-promises-93-fewer-hallucinations-pxm4m4",
@@ -320,14 +280,14 @@
       "score": 46.776
     },
     {
-      "id": "the-ev-transition-is-coming-what-happens-to-gas-stations-e0jpoh",
-      "title": "The EV transition is coming. What happens to gas stations?",
-      "url": "https://www.technologyreview.com/2026/12/10/1152063/gas-stations-closing/",
-      "sourceName": "MIT Tech Review",
-      "publishedAt": "2026-12-10T11:00:00.000Z",
-      "summary": "Imagine a future where most drivers have switched to EVs and there are just a handful of gas-powered stragglers driving around your city. Those holdouts will still need to fuel up, but they certainly won’t need all the g",
-      "category": "AI",
-      "score": 46.302
+      "id": "nih-director-says-havana-syndrome-research-was-manipulated-u-rpz222",
+      "title": "NIH director says \"Havana syndrome\" research was manipulated, unethical",
+      "url": "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/",
+      "sourceName": "Ars Technica",
+      "publishedAt": "2026-12-10T22:31:22.000Z",
+      "summary": "Jay Bhattacharya says another investigation will be conducted outside NIH.",
+      "category": "Robotics",
+      "score": 45.988
     },
     {
       "id": "cybersecurity-researchers-aren-t-happy-about-the-guardrails--1efk70",
@@ -338,16 +298,6 @@
       "summary": "",
       "category": "AI",
       "score": 45.771
-    },
-    {
-      "id": "try-your-google-ai-ultra-plan-in-eligible-coding-agents-mit698",
-      "title": "Try your Google AI Ultra plan in eligible coding agents",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-      "sourceName": "Google AI Blog",
-      "publishedAt": "2026-12-09T22:30:00.000Z",
-      "summary": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
-      "category": "AI",
-      "score": 45.545
     },
     {
       "id": "the-download-openai-s-chief-scientist-has-an-ai-slowdown-pla-no6eox",
@@ -370,6 +320,16 @@
       "score": 45.445
     },
     {
+      "id": "the-ev-transition-is-coming-what-happens-to-gas-stations-e0jpoh",
+      "title": "The EV transition is coming. What happens to gas stations?",
+      "url": "https://www.technologyreview.com/2026/12/10/1152063/gas-stations-closing/",
+      "sourceName": "MIT Tech Review",
+      "publishedAt": "2026-12-10T11:00:00.000Z",
+      "summary": "Imagine a future where most drivers have switched to EVs and there are just a handful of gas-powered stragglers driving around your city. Those holdouts will still need to fuel up, but they certainly won’t need all the g",
+      "category": "AI",
+      "score": 45.35
+    },
+    {
       "id": "ai-on-artificial-intelligence-open-network-35szny",
       "title": "AI•ON: Artificial Intelligence Open Network",
       "url": "http://ai-on.org/",
@@ -390,6 +350,16 @@
       "score": 44.947
     },
     {
+      "id": "try-your-google-ai-ultra-plan-in-eligible-coding-agents-mit698",
+      "title": "Try your Google AI Ultra plan in eligible coding agents",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "sourceName": "Google AI Blog",
+      "publishedAt": "2026-12-09T22:30:00.000Z",
+      "summary": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+      "category": "AI",
+      "score": 44.811
+    },
+    {
       "id": "see-what-worked-in-2026-before-you-plan-2027-with-ask-adviso-v7likl",
       "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
       "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
@@ -397,7 +367,7 @@
       "publishedAt": "2026-12-08T17:00:00.000Z",
       "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
       "category": "AI",
-      "score": 44.377
+      "score": 43.98
     },
     {
       "id": "if-you-are-still-calling-ai-artificial-intelligence-you-are--isxrjv",
@@ -687,7 +657,7 @@
       "publishedAt": "2026-12-03T18:00:00.000Z",
       "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
       "category": "AI",
-      "score": 43.115
+      "score": 43.082
     },
     {
       "id": "3-gemini-holiday-trends-and-prompts-to-try-81vk9s",
@@ -697,7 +667,7 @@
       "publishedAt": "2026-12-03T14:00:00.000Z",
       "summary": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
       "category": "AI",
-      "score": 43.106
+      "score": 43.076
     },
     {
       "id": "how-agents-are-reshaping-software-engineering-4dmdkt",
@@ -707,7 +677,7 @@
       "publishedAt": "2026-11-30T17:00:00.000Z",
       "summary": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
       "category": "AI",
-      "score": 43.025
+      "score": 43.018
     },
     {
       "id": "how-gemini-is-changing-the-game-for-golden-state-s-organizat-yymaj8",
@@ -778,16 +748,6 @@
       "summary": "",
       "category": "Machine Learning",
       "score": 41.803
-    },
-    {
-      "id": "just-know-stuff-or-how-to-achieve-success-in-a-machine-learn-4r7fru",
-      "title": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
-      "url": "https://kidger.site/thoughts/just-know-stuff/",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-05T13:36:57Z",
-      "summary": "",
-      "category": "Machine Learning",
-      "score": 41.727
     },
     {
       "id": "soru-decoupled-subtraction-unlearning-for-text-sequences-in--clvfxm",
@@ -897,7 +857,7 @@
       "publishedAt": "2026-12-10T18:59:59.000Z",
       "summary": "Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow multimodal reasoning. C",
       "category": "Research",
-      "score": 39.901
+      "score": 38.776
     },
     {
       "id": "code-as-pixels-language-model-programs-for-better-image-diff-jdu3vd",
@@ -907,7 +867,7 @@
       "publishedAt": "2026-12-10T18:59:58.000Z",
       "summary": "Traditional computer graphics separates building a scene's layout and geometry from rendering it into pixels. By contrast, diffusion and flow-matching models dominate image generation and editing, yet struggle with text,",
       "category": "Research",
-      "score": 39.901
+      "score": 38.776
     },
     {
       "id": "vitro-extracting-objects-sealed-in-refractive-containers-wit-dpg6c0",
@@ -917,7 +877,7 @@
       "publishedAt": "2026-12-10T18:59:56.000Z",
       "summary": "Museum specimens sealed in jars of preserving fluid or embedded in resin can only be photographed through their containers, where straight-ray methods bake the refraction into the object. Implicit methods trace refracted",
       "category": "Research",
-      "score": 39.901
+      "score": 38.776
     },
     {
       "id": "sophy-physically-plausible-video-generation-via-self-distill-odp1sq",
@@ -927,7 +887,7 @@
       "publishedAt": "2026-12-10T18:59:55.000Z",
       "summary": "Video diffusion models can synthesize visually realistic scenes but often struggle to generate physically plausible motion and interactions. Recent approaches address this limitation by transferring knowledge from separa",
       "category": "Research",
-      "score": 39.901
+      "score": 38.776
     },
     {
       "id": "mage-metric-agentic-geometry-estimation-using-accidental-rul-skv7ev",
@@ -937,7 +897,7 @@
       "publishedAt": "2026-12-10T18:59:54.000Z",
       "summary": "Modern geometry estimation models can reliably recover relative scene geometry from an image or video, but often struggle to accurately estimate its metric scale. Learning to estimate scale accurately requires large amou",
       "category": "Research",
-      "score": 39.901
+      "score": 38.776
     },
     {
       "id": "soundingboxes-what-when-and-where-sounds-occur-in-videos-ibl4a1",
@@ -947,7 +907,7 @@
       "publishedAt": "2026-12-10T18:59:54.000Z",
       "summary": "Understanding the sounds in a video requires knowing what each sound is, when it occurs, and where it is coming from. Existing works address these questions through separate tasks, such as sound source localization, diar",
       "category": "Research",
-      "score": 39.901
+      "score": 38.776
     },
     {
       "id": "learning-electron-densities-for-quantum-informed-modeling-of-3304io",
@@ -957,7 +917,7 @@
       "publishedAt": "2026-12-10T18:59:51.000Z",
       "summary": "All ground-state properties of a molecular system are encoded in its electron density. However, accurately predicting these properties requires computationally expensive ab initio methods to calculate the density, restri",
       "category": "Research",
-      "score": 39.901
+      "score": 38.776
     },
     {
       "id": "agentic-video-motion-editing-with-point-tracks-4bf6u",
@@ -967,7 +927,7 @@
       "publishedAt": "2026-12-10T18:59:33.000Z",
       "summary": "Many video edits change what happens rather than how things look: a pass should reach another player, or a ball should knock down all ten pins. Such motion edits must change the actions and the events they cause while ke",
       "category": "Research",
-      "score": 39.901
+      "score": 38.776
     },
     {
       "id": "generative-action-synthesis-inferring-robot-actions-from-kin-53uwdu",
@@ -977,7 +937,7 @@
       "publishedAt": "2026-12-10T18:59:32.000Z",
       "summary": "For dexterous hands, kinematic demonstrations from motion-capture gloves and DexUMI-style exoskeletons are easier and faster to collect than demonstrations collected via robot teleoperation, but they record only observed",
       "category": "Research",
-      "score": 39.901
+      "score": 38.776
     },
     {
       "id": "feed-forward-long-sequence-streaming-3d-gaussian-splatting-w-bq1ir",
@@ -987,7 +947,7 @@
       "publishedAt": "2026-12-10T18:59:32.000Z",
       "summary": "Streaming feed-forward 3D Gaussian Splatting (3DGS) processes a stream of input images, enabling scalable reconstruction of long sequences and scene updates as new observations arrive. However, existing methods predict p",
       "category": "Research",
-      "score": 39.901
+      "score": 38.776
     },
     {
       "id": "mini-frontier-lab-can-agents-automate-ai-research-and-train--quowss",
@@ -997,7 +957,7 @@
       "publishedAt": "2026-12-10T18:59:30.000Z",
       "summary": "AI systems are becoming increasingly capable of building their successors, turning recursive self-improvement (RSI) from an idea into a measurable capability. However, most existing benchmarks on RSI cover only limited s",
       "category": "Research",
-      "score": 39.901
+      "score": 38.776
     },
     {
       "id": "dexreach-gpu-accelerated-task-driven-whole-body-grasp-and-co-imyl1u",
@@ -1007,7 +967,7 @@
       "publishedAt": "2026-12-10T18:59:12.000Z",
       "summary": "Task-driven multifingered manipulation requires contacts sustaining prescribed task wrenches within friction cones and effort bounds at the reached posture, alongside collision-free acquisition, waypoint transport, recep",
       "category": "Research",
-      "score": 39.9
+      "score": 38.776
     },
     {
       "id": "cognitive-zeitgeist-interactive-framework-to-map-how-tools-i-vzczo8",
@@ -1017,7 +977,7 @@
       "publishedAt": "2026-12-10T18:58:48.000Z",
       "summary": "Humans are fragile species, we evolved to survive in societies, working together, relying closely on how we model other humans' performance and behaviors, ultimately making information our survival currency. Cognitively,",
       "category": "Research",
-      "score": 39.9
+      "score": 38.775
     },
     {
       "id": "physhow-grounding-procedural-knowledge-into-physical-experie-t7bgun",
@@ -1027,7 +987,7 @@
       "publishedAt": "2026-12-10T18:58:45.000Z",
       "summary": "Coding agents improve quickly because every software task can be checked by running its tests. Physical procedures, however, have no such check. Over 200,000 online guides tell a person to \"rinse the test tube,\" but not ",
       "category": "Research",
-      "score": 39.9
+      "score": 38.775
     },
     {
       "id": "thinking-with-spatial-evidence-3d-grounded-evidence-learning-99p7e6",
@@ -1037,7 +997,7 @@
       "publishedAt": "2026-12-10T18:58:24.000Z",
       "summary": "Video spatial reasoning requires models to integrate visual information across frames to understand spatial relationships. Models trained with final-answer-only supervision can exploit biases in the training distribution",
       "category": "Research",
-      "score": 39.899
+      "score": 38.775
     },
     {
       "id": "multi-objective-layout-optimization-for-multi-robot-coordina-yy4724",
@@ -1047,7 +1007,7 @@
       "publishedAt": "2026-12-10T18:58:23.000Z",
       "summary": "We study the problem of multi-objective layout optimization for automated warehouses, where hundreds to thousands of robots are coordinated to transport packages from one location to another. Previous works have attempte",
       "category": "Research",
-      "score": 39.899
+      "score": 38.775
     },
     {
       "id": "a-reliable-ai-powered-kaplan-meier-estimator-xfxv0a",
@@ -1057,7 +1017,7 @@
       "publishedAt": "2026-12-10T18:58:07.000Z",
       "summary": "A major failure mode for clinical trials is enrolling too few patients to draw meaningful conclusions, particularly when the outcome of interest is an event time---the duration of time until some adverse event, such as a",
       "category": "Research",
-      "score": 39.899
+      "score": 38.775
     },
     {
       "id": "on-policy-self-distillation-as-automatisation-when-and-why-t-mvxxrk",
@@ -1067,7 +1027,7 @@
       "publishedAt": "2026-12-10T18:57:36.000Z",
       "summary": "On-policy self-distillation (OPSD) is a post-training technique in which a model teaches itself by distilling from a copy which is granted privileged context, such as the ground-truth answer to the task. It has been repo",
       "category": "Research",
-      "score": 39.898
+      "score": 38.774
     },
     {
       "id": "canonmimic-a-canonical-interface-for-zero-shot-motion-tracki-f7jtxc",
@@ -1077,7 +1037,7 @@
       "publishedAt": "2026-12-10T18:57:20.000Z",
       "summary": "Whole-body motion tracking serves as a core foundation for humanoid motor skills and control. Yet as humanoid hardware diversifies rapidly, existing trackers still require per-robot training, motivating a single policy t",
       "category": "Research",
-      "score": 39.898
+      "score": 38.774
     },
     {
       "id": "volt-3d-medical-foundation-model-for-volumetric-latent-token-zbsjl7",
@@ -1087,7 +1047,7 @@
       "publishedAt": "2026-12-10T18:57:09.000Z",
       "summary": "Medical foundation model (FM) development faces a critical trade-off between semantically aligned multimodal models constrained by paired data and scalable scan-only models with weaker clinical grounding, compounded by v",
       "category": "Research",
-      "score": 39.897
+      "score": 38.774
     },
     {
       "id": "scaling-backward-differentiable-beam-dynamics-simulations-wi-3bc7ja",
@@ -1097,7 +1057,7 @@
       "publishedAt": "2026-12-10T18:56:30.000Z",
       "summary": "Backward-differentiable beam dynamics simulations compute gradients with respect to many beam and lattice parameters at a computational cost that does not grow with the number of parameters, which makes them attractive f",
       "category": "Research",
-      "score": 39.896
+      "score": 38.773
     },
     {
       "id": "learning-without-looking-back-spherical-prototype-routing-an-8i361g",
@@ -1107,7 +1067,7 @@
       "publishedAt": "2026-12-10T18:56:02.000Z",
       "summary": "Domain-incremental learning (DIL) requires adapting to sequential domains without catastrophic forgetting or access to domain identities at inference. We propose ScePA, a rehearsal-free framework that integrates spherica",
       "category": "Research",
-      "score": 39.896
+      "score": 38.773
     },
     {
       "id": "know-where-photos-don-t-a-place-knowledge-prior-for-image-ge-75znnc",
@@ -1117,7 +1077,7 @@
       "publishedAt": "2026-12-10T18:55:02.000Z",
       "summary": "Worldwide image geolocators learn from geotagged images, yet these images cover the world unevenly. In MP-16, the standard training set, 28% of inhabited 71 km cells contain no photos and 59% have at most five photograph",
       "category": "Research",
-      "score": 39.894
+      "score": 38.772
     },
     {
       "id": "smoke-on-the-ai-waters-benevolent-intentions-unintended-cons-uwo8t3",
@@ -1127,7 +1087,7 @@
       "publishedAt": "2026-12-10T18:54:48.000Z",
       "summary": "AI alignment involves both making systems follow intended objectives and deciding whose intentions and values should guide them. Technical control and independent safety evaluation do not, by themselves, establish the le",
       "category": "Research",
-      "score": 39.894
+      "score": 38.771
     },
     {
       "id": "random-splits-overstate-knowledge-tracing-4h0h03",
@@ -1137,7 +1097,7 @@
       "publishedAt": "2026-12-10T18:53:47.000Z",
       "summary": "Knowledge tracing (KT) models predict whether a learner will answer the next question correctly. Public KT benchmarks, including the widely used pyKT protocol, assign whole learners at random to training and test sets, s",
       "category": "Research",
-      "score": 39.893
+      "score": 38.77
     },
     {
       "id": "in-silico-analysis-of-visual-property-representations-across-iyw2w1",
@@ -1147,7 +1107,7 @@
       "publishedAt": "2026-12-10T18:48:41.000Z",
       "summary": "Visual neuroscience often faces a tradeoff between experimental control and stimulus richness: tightly controlled studies typically probe a small number of properties, whereas natural-image datasets provide scale and rea",
       "category": "Research",
-      "score": 39.886
+      "score": 38.766
     },
     {
       "id": "atlas-agentic-asr-tuning-for-research-labor-scaling-b2br0i",
@@ -1157,7 +1117,7 @@
       "publishedAt": "2026-12-10T18:47:10.000Z",
       "summary": "Multilingual automatic speech recognition (ASR) models now cover a wide range of languages, but adapting them to a specific low-resource language still requires substantial research labor. This labor does not scale easil",
       "category": "Research",
-      "score": 39.884
+      "score": 38.764
     },
     {
       "id": "do-generators-think-in-pixels-locating-reasoning-in-image-an-tkgjaj",
@@ -1167,7 +1127,7 @@
       "publishedAt": "2026-12-10T18:46:30.000Z",
       "summary": "Image and video generators are increasingly tested as visual reasoners: given a problem as an image, they must generate the answer. When they succeed, it is unclear whether the reasoning happened in pixels or in words, a",
       "category": "Research",
-      "score": 39.883
+      "score": 38.763
     },
     {
       "id": "video-and-world-models-should-understand-the-arrow-of-time-b-ddkoit",
@@ -1177,7 +1137,7 @@
       "publishedAt": "2026-12-10T18:46:25.000Z",
       "summary": "Telling whether a video plays forward or backward, the Arrow of Time (AoT), is a natural test of temporal understanding in video and world models. We revisit evaluations of AoT and reveal that asymmetric video codec arti",
       "category": "Research",
-      "score": 39.883
+      "score": 38.763
     },
     {
       "id": "doctwin-a-paired-factorized-dataset-for-generative-document--ahtm0",
@@ -1187,7 +1147,47 @@
       "publishedAt": "2026-12-10T18:44:12.000Z",
       "summary": "Generative AI has turned document forgery from a craft into a commodity: an amount, a date or a name can be rewritten in the page's own font while every other pixel stays untouched. We argue that measuring forensics in t",
       "category": "Research",
-      "score": 39.88
+      "score": 38.761
+    },
+    {
+      "id": "the-abc-conjecture-pdf-yg5q43",
+      "title": "The abc conjecture [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-12T18:11:14Z",
+      "summary": "",
+      "category": "Tech",
+      "score": 19.991
+    },
+    {
+      "id": "mediatek-ap-driver-wpa2-wpa3-auth-bypass-sae-key-recovery-pr-vljq7v",
+      "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-12T17:42:47Z",
+      "summary": "",
+      "category": "Tech",
+      "score": 19.631
+    },
+    {
+      "id": "tabletop-beamer-atmospheric-projection-mapping-for-tabletop--kr3gub",
+      "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+      "url": "https://github.com/McFredward/TableTop-Beamer",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-12T17:02:50Z",
+      "summary": "",
+      "category": "Tech",
+      "score": 19.53
+    },
+    {
+      "id": "qemu-is-wasting-your-time-t94g3l",
+      "title": "QEMU is wasting your time",
+      "url": "https://fzakaria.com/2026/12/11/qemu-is-wasting-your-time",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-12T17:52:08Z",
+      "summary": "",
+      "category": "Tech",
+      "score": 19.335
     },
     {
       "id": "cosmopolitan-v5-0-y0mpjv",
@@ -1200,14 +1200,14 @@
       "score": 19.324
     },
     {
-      "id": "how-diplomats-see-the-world-po9knb",
-      "title": "How Diplomats See the World",
-      "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+      "id": "is-your-son-giving-his-computer-an-allowance-ldu3tc",
+      "title": "Is your son giving his computer an allowance?",
+      "url": "https://dennis.text-incubation.com/",
       "sourceName": "Hacker News",
-      "publishedAt": "2026-12-12T01:09:04Z",
+      "publishedAt": "2026-12-12T20:15:32Z",
       "summary": "",
       "category": "Tech",
-      "score": 19.289
+      "score": 19.316
     }
   ]
 }
