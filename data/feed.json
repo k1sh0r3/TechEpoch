@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-16T16:52:19.559Z",
+  "updatedAt": "2026-12-16T23:51:42.715Z",
   "totalItems": 120,
   "categories": {
-    "AI": 51,
+    "AI": 52,
     "Robotics": 18,
     "Machine Learning": 1,
-    "Research": 50
+    "Research": 49
   },
   "items": [
     {
@@ -19,6 +19,16 @@
       "score": 54.325
     },
     {
+      "id": "gemini-live-1-and-gemini-live-duplex-1-r0ia9x",
+      "title": "Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-16T20:07:25Z",
+      "summary": "",
+      "category": "AI",
+      "score": 52.695
+    },
+    {
       "id": "gemini-titanium-1vh77k",
       "title": "Gemini Titanium",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
@@ -26,27 +36,7 @@
       "publishedAt": "2026-12-16T16:03:28Z",
       "summary": "",
       "category": "AI",
-      "score": 53.039
-    },
-    {
-      "id": "opensky-the-best-open-source-alternative-to-openai-skydive-ke90jk",
-      "title": "Opensky – The best open-source alternative to OpenAI Skydive",
-      "url": "https://github.com/saadkamal/opensky",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-16T15:19:06Z",
-      "summary": "",
-      "category": "AI",
-      "score": 52.77
-    },
-    {
-      "id": "anthropic-tries-to-block-claude-from-being-used-to-crack-sec-hdhbnm",
-      "title": "Anthropic tries to block Claude from being used to crack security systems",
-      "url": "https://www.bbc.com/news/articles/cmg46px4gee7o",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-09T17:06:21Z",
-      "summary": "",
-      "category": "AI",
-      "score": 52.684
+      "score": 52.591
     },
     {
       "id": "gpt-6-3-astra-45geay",
@@ -57,6 +47,16 @@
       "summary": "",
       "category": "AI",
       "score": 52.535
+    },
+    {
+      "id": "opensky-open-source-alternative-to-openai-skydive-s4iuv3",
+      "title": "Opensky – Open-source alternative to OpenAI Skydive",
+      "url": "https://github.com/saadkamal/opensky",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-16T15:19:06Z",
+      "summary": "",
+      "category": "AI",
+      "score": 52.306
     },
     {
       "id": "way-faster-lossless-compression-with-llms-vkb2hk",
@@ -169,6 +169,16 @@
       "score": 51.392
     },
     {
+      "id": "evaluating-ai-agents-on-open-ended-computer-architecture-des-k6axrm",
+      "title": "Evaluating AI agents on open-ended computer architecture design",
+      "url": "https://arxiv.org/abs/2612.21142",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-16T20:19:19Z",
+      "summary": "",
+      "category": "AI",
+      "score": 51.385
+    },
+    {
       "id": "zaya1-5-8b-diffusion-61-1-on-swe-bench-verified-2-1x-faster--zej921",
       "title": "ZAYA1.5-8B-Diffusion: 61.1% on SWE-bench Verified, 2.1x faster decoding",
       "url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
@@ -219,6 +229,16 @@
       "score": 50.597
     },
     {
+      "id": "ai-agent-cracks-hdmi-s-hdcp-2-x-encryption-with-keys-from-30-9j4za5",
+      "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+      "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-12T21:18:38Z",
+      "summary": "",
+      "category": "AI",
+      "score": 49.669
+    },
+    {
       "id": "making-data-security-an-advantage-in-the-ai-era-v4rrjx",
       "title": "Making data security an advantage in the AI era",
       "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
@@ -226,7 +246,7 @@
       "publishedAt": "2026-12-16T13:00:00.000Z",
       "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming p",
       "category": "AI",
-      "score": 50.38
+      "score": 49.38
     },
     {
       "id": "chatgpt-helped-a-man-fight-airbnb-but-his-use-of-ai-could-co-cba3ej",
@@ -236,17 +256,7 @@
       "publishedAt": "2026-12-16T12:15:53.000Z",
       "summary": "Kansas man fighting Airbnb faces sanctions over his AI use.",
       "category": "AI",
-      "score": 50.268
-    },
-    {
-      "id": "ai-agent-cracks-hdmi-s-hdcp-2-x-encryption-with-keys-from-30-9j4za5",
-      "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
-      "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-12T21:18:38Z",
-      "summary": "",
-      "category": "AI",
-      "score": 49.669
+      "score": 49.283
     },
     {
       "id": "the-magical-shell-history-atuin-oiv1wq",
@@ -266,7 +276,7 @@
       "publishedAt": "2026-12-15T17:30:00.000Z",
       "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
       "category": "AI",
-      "score": 47.916
+      "score": 47.25
     },
     {
       "id": "a-majestic-aslan-is-front-and-center-in-new-magician-s-nephe-gr7mg9",
@@ -276,7 +286,7 @@
       "publishedAt": "2026-12-15T14:32:10.000Z",
       "summary": "\"Once upon a time, long before the wardrobe, there was a lion who sang a world to life.\"",
       "category": "AI",
-      "score": 47.622
+      "score": 46.995
     },
     {
       "id": "the-download-teaching-robots-to-move-and-the-ai-clone-econom-qd7sxm",
@@ -286,17 +296,7 @@
       "publishedAt": "2026-12-15T13:10:00.000Z",
       "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI taught robots to think. Now they need to learn to move. —Pulkit Agrawal, direct",
       "category": "Robotics",
-      "score": 47.492
-    },
-    {
-      "id": "ai-taught-robots-to-think-now-they-need-to-learn-to-move-6xywuc",
-      "title": "AI taught robots to think. Now they need to learn to move.",
-      "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
-      "sourceName": "MIT Tech Review",
-      "publishedAt": "2026-12-15T08:24:23.000Z",
-      "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will wa",
-      "category": "Robotics",
-      "score": 47.068
+      "score": 46.883
     },
     {
       "id": "gemini-notebook-upgrade-promises-93-fewer-hallucinations-pxm4m4",
@@ -307,6 +307,16 @@
       "summary": "Google's model upgrade promises faster and better answers in Gemini Notebook.",
       "category": "AI",
       "score": 46.776
+    },
+    {
+      "id": "ai-taught-robots-to-think-now-they-need-to-learn-to-move-6xywuc",
+      "title": "AI taught robots to think. Now they need to learn to move.",
+      "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+      "sourceName": "MIT Tech Review",
+      "publishedAt": "2026-12-15T08:24:23.000Z",
+      "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will wa",
+      "category": "Robotics",
+      "score": 46.516
     },
     {
       "id": "mapping-my-living-room-with-a-toy-drone-j1bc0j",
@@ -646,7 +656,7 @@
       "publishedAt": "2026-12-09T22:30:00.000Z",
       "summary": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
       "category": "AI",
-      "score": 43.272
+      "score": 43.235
     },
     {
       "id": "see-what-worked-in-2026-before-you-plan-2027-with-ask-adviso-v7likl",
@@ -656,7 +666,7 @@
       "publishedAt": "2026-12-08T17:00:00.000Z",
       "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
       "category": "AI",
-      "score": 43.147
+      "score": 43.127
     },
     {
       "id": "introducing-mid-conversation-instructions-in-the-gemini-api-qiat1q",
@@ -666,7 +676,7 @@
       "publishedAt": "2026-12-03T18:00:00.000Z",
       "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
       "category": "AI",
-      "score": 43.012
+      "score": 43.011
     },
     {
       "id": "3-gemini-holiday-trends-and-prompts-to-try-81vk9s",
@@ -676,7 +686,7 @@
       "publishedAt": "2026-12-03T14:00:00.000Z",
       "summary": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
       "category": "AI",
-      "score": 43.011
+      "score": 43.01
     },
     {
       "id": "how-agents-are-reshaping-software-engineering-4dmdkt",
@@ -686,7 +696,7 @@
       "publishedAt": "2026-11-30T17:00:00.000Z",
       "summary": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
       "category": "AI",
-      "score": 43.003
+      "score": 43.002
     },
     {
       "id": "how-gemini-is-changing-the-game-for-golden-state-s-organizat-yymaj8",
@@ -966,7 +976,7 @@
       "publishedAt": "2026-12-15T18:59:39.000Z",
       "summary": "Referring video object segmentation aims to segment and follow the object described by a sentence throughout a video. A tracker must preserve the target's identity through motion, disappearance, and interactions with sim",
       "category": "Research",
-      "score": 41.072
+      "score": 40.384
     },
     {
       "id": "mapsplat-feed-forward-geometry-beyond-visible-surfaces-d3bcfp",
@@ -976,7 +986,7 @@
       "publishedAt": "2026-12-15T18:59:02.000Z",
       "summary": "Multi-view feed-forward networks have revolutionized the field of geometric reconstruction, typically by predicting depth (or point) maps and cameras for each of N input views. These methods are inherently 2.5D in that t",
       "category": "Research",
-      "score": 41.07
+      "score": 40.383
     },
     {
       "id": "pokebot-physics-ready-digital-twins-from-a-phone-and-a-poke-kwvcx8",
@@ -986,7 +996,7 @@
       "publishedAt": "2026-12-15T18:59:02.000Z",
       "summary": "Visual reconstruction tools for real2sim recover object shapes, but appearance alone does not uniquely determine interaction physics properties like friction or mass distribution. We introduce PokeBot, a cheap and access",
       "category": "Research",
-      "score": 41.07
+      "score": 40.383
     },
     {
       "id": "safeumm-safety-alignment-of-unified-multimodal-models-with-l-s108c6",
@@ -996,7 +1006,7 @@
       "publishedAt": "2026-12-15T18:58:43.000Z",
       "summary": "Unified multimodal models (UMMs) integrate multimodal understanding and image generation within a single model, but improving safety across both capabilities while preserving utility remains challenging. Our analysis sho",
       "category": "Research",
-      "score": 41.07
+      "score": 40.383
     },
     {
       "id": "tour-the-world-using-internet-photos-pgahs1",
@@ -1006,7 +1016,7 @@
       "publishedAt": "2026-12-15T18:58:38.000Z",
       "summary": "Rendering smooth flythroughs from a few Internet photos is hard: the photos cover the scene sparsely and vary in lighting, weather, and transient content. Reconstruction methods are faithful to the observed views but req",
       "category": "Research",
-      "score": 41.07
+      "score": 40.383
     },
     {
       "id": "bandit-pruning-frozen-diffusion-transformers-once-for-any-bu-55sgcl",
@@ -1016,7 +1026,7 @@
       "publishedAt": "2026-12-15T18:58:23.000Z",
       "summary": "Diffusion Transformers (DiTs) incur high inference costs by evaluating a large network at every sampling step. Pruning reduces this cost, but existing methods either correct the pretrained weights separately for each tar",
       "category": "Research",
-      "score": 41.069
+      "score": 40.382
     },
     {
       "id": "selfpro-single-image-to-editable-element-level-facade-progra-r1uy9n",
@@ -1026,7 +1036,7 @@
       "publishedAt": "2026-12-15T18:58:07.000Z",
       "summary": "We present SELFPro, an inverse procedural modeling method that recovers an editable facade program from a single image, capturing both the global layout and the detailed structure of individual elements. Unlike prior app",
       "category": "Research",
-      "score": 41.069
+      "score": 40.382
     },
     {
       "id": "oska-open-schema-skeleton-construction-for-diverse-animal-an-vewyae",
@@ -1036,7 +1046,7 @@
       "publishedAt": "2026-12-15T18:57:27.000Z",
       "summary": "Animal pose estimation typically localizes predefined anatomical landmarks, but the diversity of animal anatomy makes this assumption limiting. Different animals require different landmarks, connections, and skeletal rep",
       "category": "Research",
-      "score": 41.068
+      "score": 40.381
     },
     {
       "id": "the-case-for-machine-cognition-dj8dbt",
@@ -1046,7 +1056,7 @@
       "publishedAt": "2026-12-15T18:57:25.000Z",
       "summary": "Learnt artificial systems now display capabilities that invite cognitive description (analogy, planning, apparent theory of mind) alongside failures that no human or animal would show. Research on these systems spans mac",
       "category": "Research",
-      "score": 41.068
+      "score": 40.381
     },
     {
       "id": "training-for-track-field-a-benchmark-of-machine-learning-bas-o7236d",
@@ -1056,7 +1066,7 @@
       "publishedAt": "2026-12-15T18:56:58.000Z",
       "summary": "Machine learning (ML) track-finders present a promising direction for reconstructing multiple exotic and unconventional track signatures, with one approach. This first requires knowing how well they perform the simpler t",
       "category": "Research",
-      "score": 41.067
+      "score": 40.38
     },
     {
       "id": "kaan-kolmogorov-arnold-attention-network-for-medical-image-s-any7pi",
@@ -1066,7 +1076,7 @@
       "publishedAt": "2026-12-15T18:56:31.000Z",
       "summary": "Medical image segmentation remains a fundamental yet challenging task in computer-assisted diagnosis due to the inherent complexity of anatomical structures, variability in imaging modalities, and the presence of noise a",
       "category": "Research",
-      "score": 41.066
+      "score": 40.38
     },
     {
       "id": "hearing-notes-missing-melodies-why-frontier-audio-models-nee-cgfjt5",
@@ -1076,7 +1086,7 @@
       "publishedAt": "2026-12-15T18:56:04.000Z",
       "summary": "Audio language models can now name single musical notes and tell which of two notes is higher. Yet their relative pitch, the intervals and chords that make up melody and harmony, lags far behind. We argue that the bottle",
       "category": "Research",
-      "score": 41.065
+      "score": 40.379
     },
     {
       "id": "reconstruct-to-recognize-geometric-pretraining-as-a-foundati-pkh3z2",
@@ -1086,7 +1096,7 @@
       "publishedAt": "2026-12-15T18:54:38.000Z",
       "summary": "Visual disambiguation ,differentiating images of similar structures or places, remains a critical challenge in 3D reconstruction from photo collections. Recent works have successfully used geometrically pretrained repres",
       "category": "Research",
-      "score": 41.063
+      "score": 40.377
     },
     {
       "id": "roborsibench-benchmarking-recursive-self-improvement-in-embo-dnpq6s",
@@ -1096,7 +1106,7 @@
       "publishedAt": "2026-12-15T18:54:04.000Z",
       "summary": "Foundation models enable embodied agents to improve through physical interaction by iteratively refining their own code, skills, or memory -- a capability known as recursive self-improvement (RSI). However, rising succes",
       "category": "Research",
-      "score": 41.062
+      "score": 40.376
     },
     {
       "id": "neogfm-a-prior-fitted-graph-foundation-model-for-node-and-li-q656hm",
@@ -1106,7 +1116,7 @@
       "publishedAt": "2026-12-15T18:50:58.000Z",
       "summary": "Graphs naturally represent a variety of real-world connected data. Many graph problems map to predictive tasks on nodes and edges. Classical algorithmic methods and supervised machine learning models such as graph neural",
       "category": "Research",
-      "score": 41.056
+      "score": 40.371
     },
     {
       "id": "oblivion-resistant-continual-model-merging-via-streaming-sub-9emi92",
@@ -1116,7 +1126,7 @@
       "publishedAt": "2026-12-15T18:50:03.000Z",
       "summary": "Continual model merging aims to merge multiple task-specific models in a streaming manner, yielding a merged model that achieves strong overall performance across all tasks. However, existing methods often suffer from th",
       "category": "Research",
-      "score": 41.055
+      "score": 40.37
     },
     {
       "id": "cpglm-an-agentic-workflow-for-drafting-clinical-practice-gui-5z81qt",
@@ -1126,7 +1136,7 @@
       "publishedAt": "2026-12-15T18:44:49.000Z",
       "summary": "Clinical practice guidelines require repeated evidence retrieval, screening, appraisal, synthesis, recommendation formulation, and document preparation. Large language models may reduce drafting burden, but unconstrained",
       "category": "Research",
-      "score": 41.046
+      "score": 40.362
     },
     {
       "id": "tokenizer-choice-and-the-measured-adamw-sgd-gap-in-small-lan-8h8tec",
@@ -1136,7 +1146,7 @@
       "publishedAt": "2026-12-15T18:43:33.000Z",
       "summary": "Token-frequency imbalance is one proposed reason AdamW outperforms SGD in language modeling. We examine how tokenizer choice changes the measured SGD-minus-AdamW validation-loss gap in a small GPT-2 model on TinyStories ",
       "category": "Research",
-      "score": 41.043
+      "score": 40.36
     },
     {
       "id": "computing-or-even-approximating-planning-width-is-hard-reall-rbr387",
@@ -1146,7 +1156,7 @@
       "publishedAt": "2026-12-15T18:42:45.000Z",
       "summary": "Given an instance of a STRIPS planning problem, one can capture its difficulty for width-based search in a single number, its planning width. Recently, Song et al. (ICAPS 2026) showed that deciding whether an instance ha",
       "category": "Research",
-      "score": 41.042
+      "score": 40.359
     },
     {
       "id": "pattern-storage-and-retrieval-in-ca3-inspired-spiking-neural-vl2018",
@@ -1156,7 +1166,7 @@
       "publishedAt": "2026-12-15T18:42:20.000Z",
       "summary": "Understanding which features of biological neural circuits are needed for stable memory storage and pattern completion can guide the design of adaptive and energy-efficient artificial neural networks. The hippocampal CA3",
       "category": "Research",
-      "score": 41.041
+      "score": 40.358
     },
     {
       "id": "recency-decayed-prioritization-for-context-estimation-in-con-1l8jb2",
@@ -1166,7 +1176,7 @@
       "publishedAt": "2026-12-15T18:42:01.000Z",
       "summary": "Deploying reinforcement learning policies in the real world requires adapting to environments whose dynamics vary with external conditions. We model this using the contextual Markov Decision Process (cMDP) framework, in ",
       "category": "Research",
-      "score": 41.041
+      "score": 40.358
     },
     {
       "id": "multiscale-scientific-machine-learning-needs-scale-resolved--s9jwom",
@@ -1176,7 +1186,7 @@
       "publishedAt": "2026-12-15T18:39:21.000Z",
       "summary": "Scientific machine learning often models multiscale systems, whose variability spans many interacting time scales. Machine-learning models of such systems are nevertheless compared with aggregate scores, chiefly the root",
       "category": "Research",
-      "score": 41.036
+      "score": 40.354
     },
     {
       "id": "estimating-llm-serving-latency-near-and-beyond-the-training--ntnxar",
@@ -1186,7 +1196,7 @@
       "publishedAt": "2026-12-15T18:38:29.000Z",
       "summary": "Choosing hardware for serving a large language model (LLM) requires latency estimates for GPUs and models that have not been measured. In this work, we investigate how the error of such estimates changes when the GPU, th",
       "category": "Research",
-      "score": 41.034
+      "score": 40.352
     },
     {
       "id": "theta-a-foundation-model-of-neural-networks-vphmou",
@@ -1196,17 +1206,7 @@
       "publishedAt": "2026-12-15T18:37:40.000Z",
       "summary": "Today's neural networks learn from text, images, or code. We introduce Theta, a foundation model that learns from neural networks themselves by encoding and decoding their weights directly. Theta is a family of transform",
       "category": "Research",
-      "score": 41.033
-    },
-    {
-      "id": "anchoropt-structured-runtime-optimization-in-agent-harnesses-3rxfiw",
-      "title": "AnchorOpt: Structured Runtime Optimization in Agent Harnesses",
-      "url": "http://arxiv.org/abs/2612.25069v1",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-15T18:36:47.000Z",
-      "summary": "Agent harnesses govern consequential runtime decisions around language models, including tool invocation, persistent-state modification, and error recovery. Optimizing these decisions jointly is challenging: intervention",
-      "category": "Research",
-      "score": 41.031
+      "score": 40.351
     }
   ]
 }
