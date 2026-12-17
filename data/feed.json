@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-17T12:38:16.948Z",
+  "updatedAt": "2026-12-17T21:53:32.059Z",
   "totalItems": 120,
   "categories": {
-    "AI": 52,
+    "AI": 49,
     "Robotics": 18,
     "Machine Learning": 1,
-    "Research": 49
+    "Research": 52
   },
   "items": [
     {
@@ -99,16 +99,6 @@
       "score": 51.485
     },
     {
-      "id": "gemini-transcribe-1-xo9zcf",
-      "title": "Gemini Transcribe 1",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-10T17:17:34Z",
-      "summary": "",
-      "category": "AI",
-      "score": 51.473
-    },
-    {
       "id": "go-contributions-in-the-llm-era-f3u18",
       "title": "Go Contributions in the LLM Era",
       "url": "https://go.dev/blog/llm-era",
@@ -159,16 +149,6 @@
       "score": 51.188
     },
     {
-      "id": "zaya1-5-8b-diffusion-61-1-on-swe-bench-verified-2-1x-faster--zej921",
-      "title": "ZAYA1.5-8B-Diffusion: 61.1% on SWE-bench Verified, 2.1x faster decoding",
-      "url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-10T19:39:30Z",
-      "summary": "",
-      "category": "AI",
-      "score": 51.18
-    },
-    {
       "id": "gemini-decision-2-v2bpl3",
       "title": "Gemini Decision 2",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
@@ -189,14 +169,14 @@
       "score": 51.106
     },
     {
-      "id": "gemini-titanium-1vh77k",
-      "title": "Gemini Titanium",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-16T16:03:28Z",
-      "summary": "",
+      "id": "openai-reportedly-delays-smart-speaker-as-it-mulls-potential-jrcmvv",
+      "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+      "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
+      "sourceName": "Ars Technica",
+      "publishedAt": "2026-12-17T21:45:45.000Z",
+      "summary": "OpenAI canceled plans to unveil the gadget this year.",
       "category": "AI",
-      "score": 51.065
+      "score": 50.978
     },
     {
       "id": "nih-director-says-havana-syndrome-research-was-manipulated-u-rpz222",
@@ -219,16 +199,6 @@
       "score": 50.862
     },
     {
-      "id": "why-is-the-world-so-worried-about-china-s-control-of-rare-ea-b6ob2b",
-      "title": "Why is the world so worried about China’s control of rare earths?",
-      "url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
-      "sourceName": "MIT Tech Review",
-      "publishedAt": "2026-12-17T11:00:00.000Z",
-      "summary": "Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. Also on the agenda? Dysprosium. That’s right",
-      "category": "AI",
-      "score": 50.732
-    },
-    {
       "id": "llm-memory-calculator-3c4qum",
       "title": "LLM Memory Calculator",
       "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
@@ -237,6 +207,16 @@
       "summary": "",
       "category": "AI",
       "score": 50.597
+    },
+    {
+      "id": "lg-announces-ai-sidekick-software-for-its-2027-monitors-sinpja",
+      "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
+      "url": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
+      "sourceName": "Ars Technica",
+      "publishedAt": "2026-12-17T19:18:22.000Z",
+      "summary": "With AIbyME, the new monitors can have an area dedicated to a chatbot.",
+      "category": "AI",
+      "score": 50.58
     },
     {
       "id": "ai-agent-cracks-hdmi-s-hdcp-2-x-encryption-with-keys-from-30-9j4za5",
@@ -249,6 +229,16 @@
       "score": 49.669
     },
     {
+      "id": "why-is-the-world-so-worried-about-china-s-control-of-rare-ea-b6ob2b",
+      "title": "Why is the world so worried about China’s control of rare earths?",
+      "url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
+      "sourceName": "MIT Tech Review",
+      "publishedAt": "2026-12-17T11:00:00.000Z",
+      "summary": "Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. Also on the agenda? Dysprosium. That’s right",
+      "category": "AI",
+      "score": 49.376
+    },
+    {
       "id": "the-magical-shell-history-atuin-oiv1wq",
       "title": "The 'magical' Shell history: Atuin",
       "url": "https://swissmakers.ch/en/shell-history-atuin/",
@@ -259,6 +249,16 @@
       "score": 48.771
     },
     {
+      "id": "advancing-frontier-cyber-defense-with-gemini-titanium-r7z3xb",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "sourceName": "Google AI Blog",
+      "publishedAt": "2026-12-16T16:00:00.000Z",
+      "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+      "category": "AI",
+      "score": 47.292
+    },
+    {
       "id": "making-data-security-an-advantage-in-the-ai-era-v4rrjx",
       "title": "Making data security an advantage in the AI era",
       "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
@@ -266,7 +266,7 @@
       "publishedAt": "2026-12-16T13:00:00.000Z",
       "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming p",
       "category": "AI",
-      "score": 47.889
+      "score": 47.032
     },
     {
       "id": "chatgpt-helped-a-man-fight-airbnb-but-his-use-of-ai-could-co-cba3ej",
@@ -276,17 +276,7 @@
       "publishedAt": "2026-12-16T12:15:53.000Z",
       "summary": "Kansas man fighting Airbnb faces sanctions over his AI use.",
       "category": "AI",
-      "score": 47.815
-    },
-    {
-      "id": "gemini-notebook-upgrade-promises-93-fewer-hallucinations-pxm4m4",
-      "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
-      "url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
-      "sourceName": "Ars Technica",
-      "publishedAt": "2026-12-10T17:25:57.000Z",
-      "summary": "Google's model upgrade promises faster and better answers in Gemini Notebook.",
-      "category": "AI",
-      "score": 46.776
+      "score": 46.97
     },
     {
       "id": "mapping-my-living-room-with-a-toy-drone-j1bc0j",
@@ -299,16 +289,6 @@
       "score": 46.358
     },
     {
-      "id": "how-gemini-4-is-helping-scientists-accelerate-their-research-wx5dbh",
-      "title": "How Gemini 4 is helping scientists accelerate their research",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
-      "sourceName": "Google AI Blog",
-      "publishedAt": "2026-12-15T17:30:00.000Z",
-      "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
-      "category": "AI",
-      "score": 46.257
-    },
-    {
       "id": "a-majestic-aslan-is-front-and-center-in-new-magician-s-nephe-gr7mg9",
       "title": "A majestic Aslan is front and center in new Magician's Nephew trailer",
       "url": "https://arstechnica.com/culture/2026/12/a-majestic-aslan-is-front-and-center-in-new-magicians-nephew-trailer/",
@@ -317,16 +297,6 @@
       "summary": "\"Once upon a time, long before the wardrobe, there was a lion who sang a world to life.\"",
       "category": "AI",
       "score": 46.062
-    },
-    {
-      "id": "the-download-teaching-robots-to-move-and-the-ai-clone-econom-qd7sxm",
-      "title": "The Download: Teaching robots to move and the AI clone economy",
-      "url": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/",
-      "sourceName": "MIT Tech Review",
-      "publishedAt": "2026-12-15T13:10:00.000Z",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI taught robots to think. Now they need to learn to move. —Pulkit Agrawal, direct",
-      "category": "Robotics",
-      "score": 45.976
     },
     {
       "id": "cybersecurity-researchers-aren-t-happy-about-the-guardrails--1efk70",
@@ -347,6 +317,26 @@
       "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will wa",
       "category": "Robotics",
       "score": 45.695
+    },
+    {
+      "id": "how-gemini-4-is-helping-scientists-accelerate-their-research-wx5dbh",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "sourceName": "Google AI Blog",
+      "publishedAt": "2026-12-15T17:30:00.000Z",
+      "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
+      "category": "AI",
+      "score": 45.686
+    },
+    {
+      "id": "the-download-teaching-robots-to-move-and-the-ai-clone-econom-qd7sxm",
+      "title": "The Download: Teaching robots to move and the AI clone economy",
+      "url": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/",
+      "sourceName": "MIT Tech Review",
+      "publishedAt": "2026-12-15T13:10:00.000Z",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI taught robots to think. Now they need to learn to move. —Pulkit Agrawal, direct",
+      "category": "Robotics",
+      "score": 45.454
     },
     {
       "id": "noise-complaints-soar-as-delivery-drones-reach-more-us-citie-pe7v7j",
@@ -656,7 +646,7 @@
       "publishedAt": "2026-12-09T22:30:00.000Z",
       "summary": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
       "category": "AI",
-      "score": 43.18
+      "score": 43.148
     },
     {
       "id": "see-what-worked-in-2026-before-you-plan-2027-with-ask-adviso-v7likl",
@@ -666,7 +656,7 @@
       "publishedAt": "2026-12-08T17:00:00.000Z",
       "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
       "category": "AI",
-      "score": 43.097
+      "score": 43.08
     },
     {
       "id": "introducing-mid-conversation-instructions-in-the-gemini-api-qiat1q",
@@ -676,7 +666,7 @@
       "publishedAt": "2026-12-03T18:00:00.000Z",
       "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
       "category": "AI",
-      "score": 43.008
+      "score": 43.007
     },
     {
       "id": "3-gemini-holiday-trends-and-prompts-to-try-81vk9s",
@@ -686,27 +676,7 @@
       "publishedAt": "2026-12-03T14:00:00.000Z",
       "summary": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
       "category": "AI",
-      "score": 43.008
-    },
-    {
-      "id": "how-agents-are-reshaping-software-engineering-4dmdkt",
-      "title": "How agents are reshaping software engineering",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
-      "sourceName": "Google AI Blog",
-      "publishedAt": "2026-11-30T17:00:00.000Z",
-      "summary": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
-      "category": "AI",
-      "score": 43.002
-    },
-    {
-      "id": "how-gemini-is-changing-the-game-for-golden-state-s-organizat-yymaj8",
-      "title": "How Gemini is changing the game for Golden State's organization and fans.",
-      "url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
-      "sourceName": "Google AI Blog",
-      "publishedAt": "2026-11-24T16:00:00.000Z",
-      "summary": "Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries, and Chase Center. See the news.",
-      "category": "AI",
-      "score": 43
+      "score": 43.006
     },
     {
       "id": "pretraining-data-can-play-a-large-role-in-misalignment-crssqe",
@@ -976,7 +946,7 @@
       "publishedAt": "2026-12-16T18:59:56.000Z",
       "summary": "The variational autoencoder (VAE), a core component of latent diffusion models, is widely believed to suffer from a reconstruction-diffusability dilemma. Recent work has shown that aligning its clean latents with pretrai",
       "category": "Research",
-      "score": 41.54
+      "score": 40.568
     },
     {
       "id": "cardea-learning-how-much-robot-policies-should-rely-on-imagi-jm6m9r",
@@ -986,7 +956,7 @@
       "publishedAt": "2026-12-16T18:59:53.000Z",
       "summary": "Joint video-action models, or world action models, generate an imagined future with each action chunk, which their actions attend to. The joint-modeling policy always fully relies on it and the video-free policy never do",
       "category": "Research",
-      "score": 41.54
+      "score": 40.568
     },
     {
       "id": "openvgl-multi-view-pre-training-enables-efficient-visual-geo-wnqucn",
@@ -996,7 +966,7 @@
       "publishedAt": "2026-12-16T18:59:37.000Z",
       "summary": "Feed-forward visual geometry models have steadily improved by training on ever-larger 3D-labeled datasets, with recent systems using millions of annotated sequences. However, such data is costly to obtain, and often prop",
       "category": "Research",
-      "score": 41.539
+      "score": 40.568
     },
     {
       "id": "sampling-a-language-model-by-perturbing-its-weights-2u9knt",
@@ -1006,7 +976,7 @@
       "publishedAt": "2026-12-16T18:59:34.000Z",
       "summary": "Language models do not have to be sampled in token space alone. They can also be sampled in weight space. Sampling from a language model usually means drawing tokens from its output distribution while the weights stay fi",
       "category": "Research",
-      "score": 41.539
+      "score": 40.568
     },
     {
       "id": "mosaic-benchmarking-late-bound-robotic-manipulation-4omg15",
@@ -1016,7 +986,7 @@
       "publishedAt": "2026-12-16T18:59:31.000Z",
       "summary": "Humans often experience daily events without knowing which details a later request will need. Motivated by this, we formulate late-bound manipulation, where a robot collects experience before receiving its task instructi",
       "category": "Research",
-      "score": 41.539
+      "score": 40.568
     },
     {
       "id": "nanorelive-interactive-video-replay-in-real-time-yg0s7l",
@@ -1026,7 +996,7 @@
       "publishedAt": "2026-12-16T18:59:15.000Z",
       "summary": "Interacting with a captured video requires faithful visual feedback as users change the camera, revisit moments, and edit objects. We present NanoRelive, a framework for real-time video replay across diverse real-world s",
       "category": "Research",
-      "score": 41.538
+      "score": 40.567
     },
     {
       "id": "deformer-latent-based-music-source-separation-beyond-four-st-wl42lh",
@@ -1036,7 +1006,7 @@
       "publishedAt": "2026-12-16T18:59:00.000Z",
       "summary": "In music source separation, we aim to decompose a stereo music recording into a set of individual audio tracks, each isolating a specific instrument or group of instruments. Currently, most systems separate a given mixtu",
       "category": "Research",
-      "score": 41.538
+      "score": 40.567
     },
     {
       "id": "causal-parallel-decoding-distillation-for-few-step-autoregre-62umxe",
@@ -1046,7 +1016,7 @@
       "publishedAt": "2026-12-16T18:58:10.000Z",
       "summary": "Autoregressive, few-step video diffusion models enable low-latency streaming by generating frames chunk by chunk, conditioned on a key-value (KV) cache of previous frames. Such causal generation, however, can suffer from",
       "category": "Research",
-      "score": 41.536
+      "score": 40.566
     },
     {
       "id": "reckless-self-improvement-measuring-if-ais-can-be-trusted-wi-2naw4z",
@@ -1056,7 +1026,7 @@
       "publishedAt": "2026-12-16T18:58:06.000Z",
       "summary": "Frontier AI companies are increasingly using AIs to build AIs, a process known as recursive self-improvement (RSI). RSI is widely viewed as a risky process that could rapidly slip out of control, with catastrophic conseq",
       "category": "Research",
-      "score": 41.536
+      "score": 40.565
     },
     {
       "id": "unit-tests-for-circuit-boards-closing-the-feedback-loop-for--sz68l0",
@@ -1066,7 +1036,7 @@
       "publishedAt": "2026-12-16T18:56:23.000Z",
       "summary": "AI agents can design circuit boards, but they have no unit tests to check their own edits. Design-rule checks cover only the fabricator's geometry rules, not the limits in each part's datasheet, so violations of those li",
       "category": "Research",
-      "score": 41.533
+      "score": 40.563
     },
     {
       "id": "image-to-code-to-image-bridging-the-photorealism-gap-with-co-lh2ojg",
@@ -1076,7 +1046,7 @@
       "publishedAt": "2026-12-16T18:56:20.000Z",
       "summary": "Modern image generation relies on implicit visual representations by GANs, diffusion or autoregressive models, which synthesize pixels without explicit objects, lights or camera, so their output cannot be verified or cor",
       "category": "Research",
-      "score": 41.533
+      "score": 40.563
     },
     {
       "id": "lidarcity-lidar-simulation-in-a-procedurally-generated-world-fpwocd",
@@ -1086,7 +1056,7 @@
       "publishedAt": "2026-12-16T18:55:19.000Z",
       "summary": "We present LidarCity, a novel approach for LiDAR generation that harnesses frontier LLMs to automatically construct procedural simulators. Existing approaches to LiDAR generation typically rely on end-to-end generative m",
       "category": "Research",
-      "score": 41.531
+      "score": 40.561
     },
     {
       "id": "data-free-training-of-neural-network-subgrid-scale-models-vi-qx0iez",
@@ -1096,7 +1066,7 @@
       "publishedAt": "2026-12-16T18:53:39.000Z",
       "summary": "This paper works towards addressing two challenges in large-eddy simulation (LES) subgrid-scale (SGS) modeling: (i) how to scale machine learning (ML) SGS models to high Reynolds numbers when generating direct numerical ",
       "category": "Research",
-      "score": 41.528
+      "score": 40.558
     },
     {
       "id": "perceptually-uniform-sliders-for-3d-editing-d1a5w0",
@@ -1106,7 +1076,7 @@
       "publishedAt": "2026-12-16T18:52:14.000Z",
       "summary": "Instruction-based methods let users edit 3D assets from a text prompt but return a single edited asset, leaving users no control over how strongly the instruction is applied. We present perceptually uniform sliders for 3",
       "category": "Research",
-      "score": 41.525
+      "score": 40.556
     },
     {
       "id": "conformal-prediction-under-calibration-data-leakage-in-langu-a9ag8f",
@@ -1116,7 +1086,7 @@
       "publishedAt": "2026-12-16T18:51:33.000Z",
       "summary": "Conformal prediction is increasingly used to quantify uncertainty in language models. Its reliability, however, can be compromised when examples used for calibration have already been encountered during fine-tuning. The ",
       "category": "Research",
-      "score": 41.524
+      "score": 40.555
     },
     {
       "id": "instantprotect-zero-shot-facial-privacy-protection-via-ident-da8m65",
@@ -1126,7 +1096,7 @@
       "publishedAt": "2026-12-16T18:44:08.000Z",
       "summary": "Facial Recognition (FR) technology is widely used in large-scale image retrieval systems, which allow users to upload facial photos and retrieve a vast amount of online contents related to that individual. This technolog",
       "category": "Research",
-      "score": 41.509
+      "score": 40.543
     },
     {
       "id": "you-only-denoise-once-l-1-fine-tuning-for-one-step-action-pr-iwmg5j",
@@ -1136,7 +1106,7 @@
       "publishedAt": "2026-12-16T18:43:51.000Z",
       "summary": "Recent advances in world action models (WAMs) have reduced the time spent on future imagination at inference. Yet many of these methods still retain iterative action denoising, which is becoming a major bottleneck of WAM",
       "category": "Research",
-      "score": 41.509
+      "score": 40.543
     },
     {
       "id": "object-side-representation-engineering-social-representation-ko0fa7",
@@ -1146,7 +1116,7 @@
       "publishedAt": "2026-12-16T18:43:22.000Z",
       "summary": "Large language models increasingly interact with humans and other AI agents, raising concerns for multi-agent safety. Yet little is known about how they internally represent their social counterparts and how such represe",
       "category": "Research",
-      "score": 41.508
+      "score": 40.542
     },
     {
       "id": "focused-diffusion-improving-diffusion-vision-language-models-ipn8ry",
@@ -1156,7 +1126,7 @@
       "publishedAt": "2026-12-16T18:42:21.000Z",
       "summary": "Discrete diffusion vision-language models (VLMs) have recently shown strong potential in vision-language understanding. However, during training, diffusion models receive a loss signal only for masked tokens, leading to ",
       "category": "Research",
-      "score": 41.506
+      "score": 40.541
     },
     {
       "id": "quantifying-the-violin-channel-of-minima-to-assess-potential-yulvr4",
@@ -1166,7 +1136,7 @@
       "publishedAt": "2026-12-16T18:37:58.000Z",
       "summary": "Historical instruments of the violin family have undergone various morphological modifications since the Baroque period. The most common are reductions in width and length, carried out to conform to dimensional standards",
       "category": "Research",
-      "score": 41.498
+      "score": 40.534
     },
     {
       "id": "ssup3r-geometric-3d-vision-that-surpasses-its-supervision-b2p3w7",
@@ -1176,7 +1146,7 @@
       "publishedAt": "2026-12-16T18:36:31.000Z",
       "summary": "We present a novel method for 3D reconstruction, which lifts image features into dense 3D pointmaps and two-view correspondences without relying on 3D ground truth, known camera intrinsics, or pre-trained 3D networks. To",
       "category": "Research",
-      "score": 41.495
+      "score": 40.531
     },
     {
       "id": "not-all-pairs-need-all-correspondences-correspondence-adapti-hng8i2",
@@ -1186,7 +1156,7 @@
       "publishedAt": "2026-12-16T18:34:59.000Z",
       "summary": "Robust 3D point cloud registration spends much of its runtime building compatibility structures over large correspondence sets. When the correspondences are sorted by geometric consistency, many pairs can be registered f",
       "category": "Research",
-      "score": 41.492
+      "score": 40.529
     },
     {
       "id": "prediction-powered-corpus-mining-coverage-valid-statistics-f-8tizji",
@@ -1196,7 +1166,7 @@
       "publishedAt": "2026-12-16T18:34:52.000Z",
       "summary": "Medical researchers rely heavily on case reports for tracking rare diseases. These documents are the richest resources for applications such as finding early drug side effects, yet manual annotation of free-text reports ",
       "category": "Research",
-      "score": 41.492
+      "score": 40.529
     },
     {
       "id": "prior-beliefs-about-causal-structure-on-the-consequences-of--4e4kua",
@@ -1206,7 +1176,37 @@
       "publishedAt": "2026-12-16T18:31:25.000Z",
       "summary": "In Bayesian nonparametric inference, an agent may choose a prior over causal graphs on the grounds of symmetry and full support without having considered what probabilities she wishes to assign to particular causal claim",
       "category": "Research",
-      "score": 41.485
+      "score": 40.523
+    },
+    {
+      "id": "pathmark-structured-encoding-and-two-stage-list-decoding-for-ybkl50",
+      "title": "PathMark: Structured Encoding and Two-Stage List Decoding for Multi-Bit LLM Watermarking",
+      "url": "http://arxiv.org/abs/2612.27116v1",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-16T18:20:58.000Z",
+      "summary": "Multi-bit watermarking enables source tracing of large language model (LLM) outputs. However, even a single bit error can lead to incorrect attribution. Reliable source tracing therefore requires accurate recovery of the",
+      "category": "Research",
+      "score": 40.507
+    },
+    {
+      "id": "mind-and-hand-unifying-visual-imagination-and-tool-use-for-v-l416l4",
+      "title": "Mind and Hand: Unifying Visual Imagination and Tool Use for Visual Reasoning",
+      "url": "http://arxiv.org/abs/2612.27115v1",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-16T18:20:35.000Z",
+      "summary": "Visual reasoning often benefits from intermediate visual steps. Multimodal models can obtain them through one of two routes: generating images themselves (visual imagination) or calling external programs that return imag",
+      "category": "Research",
+      "score": 40.506
+    },
+    {
+      "id": "cari-chain-aware-recursive-induction-towards-coherent-multi--qso60q",
+      "title": "CARI: Chain-Aware Recursive Induction Towards Coherent Multi-Step Visual Reasoning",
+      "url": "http://arxiv.org/abs/2612.27114v1",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-16T18:20:30.000Z",
+      "summary": "Prevailing Abstract Visual Reasoning (AVR) benchmarks rely on single-step dependencies, often reducing to superficial pattern matching. To address this, we introduce Chain-of-Abstract Visual Reasoning (CAVR), a new bench",
+      "category": "Research",
+      "score": 40.506
     }
   ]
 }
