@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T23:51:42.715Z",
+  "updatedAt": "2026-12-17T05:08:31.935Z",
   "totalItems": 120,
   "categories": {
     "AI": 52,
@@ -19,26 +19,6 @@
       "score": 54.325
     },
     {
-      "id": "gemini-live-1-and-gemini-live-duplex-1-r0ia9x",
-      "title": "Gemini Live 1 and Gemini Live Duplex 1",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-16T20:07:25Z",
-      "summary": "",
-      "category": "AI",
-      "score": 52.695
-    },
-    {
-      "id": "gemini-titanium-1vh77k",
-      "title": "Gemini Titanium",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-16T16:03:28Z",
-      "summary": "",
-      "category": "AI",
-      "score": 52.591
-    },
-    {
       "id": "gpt-6-3-astra-45geay",
       "title": "GPT-6.3 Astra",
       "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
@@ -49,16 +29,6 @@
       "score": 52.535
     },
     {
-      "id": "opensky-open-source-alternative-to-openai-skydive-s4iuv3",
-      "title": "Opensky – Open-source alternative to OpenAI Skydive",
-      "url": "https://github.com/saadkamal/opensky",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-16T15:19:06Z",
-      "summary": "",
-      "category": "AI",
-      "score": 52.306
-    },
-    {
       "id": "way-faster-lossless-compression-with-llms-vkb2hk",
       "title": "Way faster lossless compression with LLMs",
       "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
@@ -67,6 +37,16 @@
       "summary": "",
       "category": "AI",
       "score": 52.283
+    },
+    {
+      "id": "gemini-live-1-and-gemini-live-duplex-1-r0ia9x",
+      "title": "Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-16T20:07:25Z",
+      "summary": "",
+      "category": "AI",
+      "score": 52.058
     },
     {
       "id": "openai-dynamic-weird-machine-programming-bvfkfg",
@@ -87,6 +67,16 @@
       "summary": "",
       "category": "AI",
       "score": 52.055
+    },
+    {
+      "id": "gemini-titanium-1vh77k",
+      "title": "Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-16T16:03:28Z",
+      "summary": "",
+      "category": "AI",
+      "score": 51.917
     },
     {
       "id": "dario-amodei-wants-to-destroy-open-llms-through-the-trace-ac-kvvbn2",
@@ -117,6 +107,16 @@
       "summary": "",
       "category": "AI",
       "score": 51.741
+    },
+    {
+      "id": "opensky-open-source-alternative-to-openai-skydive-s4iuv3",
+      "title": "Opensky – Open-source alternative to OpenAI Skydive",
+      "url": "https://github.com/saadkamal/opensky",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-16T15:19:06Z",
+      "summary": "",
+      "category": "AI",
+      "score": 51.669
     },
     {
       "id": "evolution-strategies-at-scale-llm-fine-tuning-beyond-reinfor-q72ibe",
@@ -239,26 +239,6 @@
       "score": 49.669
     },
     {
-      "id": "making-data-security-an-advantage-in-the-ai-era-v4rrjx",
-      "title": "Making data security an advantage in the AI era",
-      "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
-      "sourceName": "MIT Tech Review",
-      "publishedAt": "2026-12-16T13:00:00.000Z",
-      "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming p",
-      "category": "AI",
-      "score": 49.38
-    },
-    {
-      "id": "chatgpt-helped-a-man-fight-airbnb-but-his-use-of-ai-could-co-cba3ej",
-      "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
-      "url": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
-      "sourceName": "Ars Technica",
-      "publishedAt": "2026-12-16T12:15:53.000Z",
-      "summary": "Kansas man fighting Airbnb faces sanctions over his AI use.",
-      "category": "AI",
-      "score": 49.283
-    },
-    {
       "id": "the-magical-shell-history-atuin-oiv1wq",
       "title": "The 'magical' Shell history: Atuin",
       "url": "https://swissmakers.ch/en/shell-history-atuin/",
@@ -269,6 +249,26 @@
       "score": 48.771
     },
     {
+      "id": "making-data-security-an-advantage-in-the-ai-era-v4rrjx",
+      "title": "Making data security an advantage in the AI era",
+      "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+      "sourceName": "MIT Tech Review",
+      "publishedAt": "2026-12-16T13:00:00.000Z",
+      "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming p",
+      "category": "AI",
+      "score": 48.715
+    },
+    {
+      "id": "chatgpt-helped-a-man-fight-airbnb-but-his-use-of-ai-could-co-cba3ej",
+      "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
+      "sourceName": "Ars Technica",
+      "publishedAt": "2026-12-16T12:15:53.000Z",
+      "summary": "Kansas man fighting Airbnb faces sanctions over his AI use.",
+      "category": "AI",
+      "score": 48.628
+    },
+    {
       "id": "how-gemini-4-is-helping-scientists-accelerate-their-research-wx5dbh",
       "title": "How Gemini 4 is helping scientists accelerate their research",
       "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
@@ -276,27 +276,7 @@
       "publishedAt": "2026-12-15T17:30:00.000Z",
       "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
       "category": "AI",
-      "score": 47.25
-    },
-    {
-      "id": "a-majestic-aslan-is-front-and-center-in-new-magician-s-nephe-gr7mg9",
-      "title": "A majestic Aslan is front and center in new Magician's Nephew trailer",
-      "url": "https://arstechnica.com/culture/2026/12/a-majestic-aslan-is-front-and-center-in-new-magicians-nephew-trailer/",
-      "sourceName": "Ars Technica",
-      "publishedAt": "2026-12-15T14:32:10.000Z",
-      "summary": "\"Once upon a time, long before the wardrobe, there was a lion who sang a world to life.\"",
-      "category": "AI",
-      "score": 46.995
-    },
-    {
-      "id": "the-download-teaching-robots-to-move-and-the-ai-clone-econom-qd7sxm",
-      "title": "The Download: Teaching robots to move and the AI clone economy",
-      "url": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/",
-      "sourceName": "MIT Tech Review",
-      "publishedAt": "2026-12-15T13:10:00.000Z",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI taught robots to think. Now they need to learn to move. —Pulkit Agrawal, direct",
-      "category": "Robotics",
-      "score": 46.883
+      "score": 46.807
     },
     {
       "id": "gemini-notebook-upgrade-promises-93-fewer-hallucinations-pxm4m4",
@@ -309,14 +289,24 @@
       "score": 46.776
     },
     {
-      "id": "ai-taught-robots-to-think-now-they-need-to-learn-to-move-6xywuc",
-      "title": "AI taught robots to think. Now they need to learn to move.",
-      "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+      "id": "a-majestic-aslan-is-front-and-center-in-new-magician-s-nephe-gr7mg9",
+      "title": "A majestic Aslan is front and center in new Magician's Nephew trailer",
+      "url": "https://arstechnica.com/culture/2026/12/a-majestic-aslan-is-front-and-center-in-new-magicians-nephew-trailer/",
+      "sourceName": "Ars Technica",
+      "publishedAt": "2026-12-15T14:32:10.000Z",
+      "summary": "\"Once upon a time, long before the wardrobe, there was a lion who sang a world to life.\"",
+      "category": "AI",
+      "score": 46.579
+    },
+    {
+      "id": "the-download-teaching-robots-to-move-and-the-ai-clone-econom-qd7sxm",
+      "title": "The Download: Teaching robots to move and the AI clone economy",
+      "url": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/",
       "sourceName": "MIT Tech Review",
-      "publishedAt": "2026-12-15T08:24:23.000Z",
-      "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will wa",
+      "publishedAt": "2026-12-15T13:10:00.000Z",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI taught robots to think. Now they need to learn to move. —Pulkit Agrawal, direct",
       "category": "Robotics",
-      "score": 46.516
+      "score": 46.479
     },
     {
       "id": "mapping-my-living-room-with-a-toy-drone-j1bc0j",
@@ -327,6 +317,16 @@
       "summary": "",
       "category": "Robotics",
       "score": 46.358
+    },
+    {
+      "id": "ai-taught-robots-to-think-now-they-need-to-learn-to-move-6xywuc",
+      "title": "AI taught robots to think. Now they need to learn to move.",
+      "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+      "sourceName": "MIT Tech Review",
+      "publishedAt": "2026-12-15T08:24:23.000Z",
+      "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will wa",
+      "category": "Robotics",
+      "score": 46.15
     },
     {
       "id": "cybersecurity-researchers-aren-t-happy-about-the-guardrails--1efk70",
@@ -656,7 +656,7 @@
       "publishedAt": "2026-12-09T22:30:00.000Z",
       "summary": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
       "category": "AI",
-      "score": 43.235
+      "score": 43.21
     },
     {
       "id": "see-what-worked-in-2026-before-you-plan-2027-with-ask-adviso-v7likl",
@@ -666,7 +666,7 @@
       "publishedAt": "2026-12-08T17:00:00.000Z",
       "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
       "category": "AI",
-      "score": 43.127
+      "score": 43.114
     },
     {
       "id": "introducing-mid-conversation-instructions-in-the-gemini-api-qiat1q",
@@ -676,7 +676,7 @@
       "publishedAt": "2026-12-03T18:00:00.000Z",
       "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
       "category": "AI",
-      "score": 43.011
+      "score": 43.01
     },
     {
       "id": "3-gemini-holiday-trends-and-prompts-to-try-81vk9s",
@@ -686,7 +686,7 @@
       "publishedAt": "2026-12-03T14:00:00.000Z",
       "summary": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
       "category": "AI",
-      "score": 43.01
+      "score": 43.009
     },
     {
       "id": "how-agents-are-reshaping-software-engineering-4dmdkt",
