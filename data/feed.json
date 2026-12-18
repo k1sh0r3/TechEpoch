@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-17T21:53:32.059Z",
+  "updatedAt": "2026-12-18T04:35:25.075Z",
   "totalItems": 120,
   "categories": {
     "AI": 49,
     "Robotics": 18,
-    "Machine Learning": 1,
-    "Research": 52
+    "Research": 52,
+    "Tech": 1
   },
   "items": [
     {
@@ -169,16 +169,6 @@
       "score": 51.106
     },
     {
-      "id": "openai-reportedly-delays-smart-speaker-as-it-mulls-potential-jrcmvv",
-      "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
-      "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
-      "sourceName": "Ars Technica",
-      "publishedAt": "2026-12-17T21:45:45.000Z",
-      "summary": "OpenAI canceled plans to unveil the gadget this year.",
-      "category": "AI",
-      "score": 50.978
-    },
-    {
       "id": "nih-director-says-havana-syndrome-research-was-manipulated-u-rpz222",
       "title": "NIH director says \"Havana syndrome\" research was manipulated, unethical",
       "url": "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/",
@@ -209,14 +199,14 @@
       "score": 50.597
     },
     {
-      "id": "lg-announces-ai-sidekick-software-for-its-2027-monitors-sinpja",
-      "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
-      "url": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
+      "id": "openai-reportedly-delays-smart-speaker-as-it-mulls-potential-jrcmvv",
+      "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+      "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
       "sourceName": "Ars Technica",
-      "publishedAt": "2026-12-17T19:18:22.000Z",
-      "summary": "With AIbyME, the new monitors can have an area dedicated to a chatbot.",
+      "publishedAt": "2026-12-17T21:45:45.000Z",
+      "summary": "OpenAI canceled plans to unveil the gadget this year.",
       "category": "AI",
-      "score": 50.58
+      "score": 49.939
     },
     {
       "id": "ai-agent-cracks-hdmi-s-hdcp-2-x-encryption-with-keys-from-30-9j4za5",
@@ -229,14 +219,14 @@
       "score": 49.669
     },
     {
-      "id": "why-is-the-world-so-worried-about-china-s-control-of-rare-ea-b6ob2b",
-      "title": "Why is the world so worried about China’s control of rare earths?",
-      "url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
-      "sourceName": "MIT Tech Review",
-      "publishedAt": "2026-12-17T11:00:00.000Z",
-      "summary": "Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. Also on the agenda? Dysprosium. That’s right",
+      "id": "lg-announces-ai-sidekick-software-for-its-2027-monitors-sinpja",
+      "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
+      "url": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
+      "sourceName": "Ars Technica",
+      "publishedAt": "2026-12-17T19:18:22.000Z",
+      "summary": "With AIbyME, the new monitors can have an area dedicated to a chatbot.",
       "category": "AI",
-      "score": 49.376
+      "score": 49.593
     },
     {
       "id": "the-magical-shell-history-atuin-oiv1wq",
@@ -249,6 +239,16 @@
       "score": 48.771
     },
     {
+      "id": "why-is-the-world-so-worried-about-china-s-control-of-rare-ea-b6ob2b",
+      "title": "Why is the world so worried about China’s control of rare earths?",
+      "url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
+      "sourceName": "MIT Tech Review",
+      "publishedAt": "2026-12-17T11:00:00.000Z",
+      "summary": "Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. Also on the agenda? Dysprosium. That’s right",
+      "category": "AI",
+      "score": 48.545
+    },
+    {
       "id": "advancing-frontier-cyber-defense-with-gemini-titanium-r7z3xb",
       "title": "Advancing frontier cyber defense with Gemini Titanium",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
@@ -256,7 +256,7 @@
       "publishedAt": "2026-12-16T16:00:00.000Z",
       "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
       "category": "AI",
-      "score": 47.292
+      "score": 46.733
     },
     {
       "id": "making-data-security-an-advantage-in-the-ai-era-v4rrjx",
@@ -266,7 +266,7 @@
       "publishedAt": "2026-12-16T13:00:00.000Z",
       "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming p",
       "category": "AI",
-      "score": 47.032
+      "score": 46.507
     },
     {
       "id": "chatgpt-helped-a-man-fight-airbnb-but-his-use-of-ai-could-co-cba3ej",
@@ -276,7 +276,7 @@
       "publishedAt": "2026-12-16T12:15:53.000Z",
       "summary": "Kansas man fighting Airbnb faces sanctions over his AI use.",
       "category": "AI",
-      "score": 46.97
+      "score": 46.453
     },
     {
       "id": "mapping-my-living-room-with-a-toy-drone-j1bc0j",
@@ -326,17 +326,7 @@
       "publishedAt": "2026-12-15T17:30:00.000Z",
       "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
       "category": "AI",
-      "score": 45.686
-    },
-    {
-      "id": "the-download-teaching-robots-to-move-and-the-ai-clone-econom-qd7sxm",
-      "title": "The Download: Teaching robots to move and the AI clone economy",
-      "url": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/",
-      "sourceName": "MIT Tech Review",
-      "publishedAt": "2026-12-15T13:10:00.000Z",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI taught robots to think. Now they need to learn to move. —Pulkit Agrawal, direct",
-      "category": "Robotics",
-      "score": 45.454
+      "score": 45.336
     },
     {
       "id": "noise-complaints-soar-as-delivery-drones-reach-more-us-citie-pe7v7j",
@@ -357,6 +347,16 @@
       "summary": "",
       "category": "AI",
       "score": 45.182
+    },
+    {
+      "id": "the-download-teaching-robots-to-move-and-the-ai-clone-econom-qd7sxm",
+      "title": "The Download: Teaching robots to move and the AI clone economy",
+      "url": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/",
+      "sourceName": "MIT Tech Review",
+      "publishedAt": "2026-12-15T13:10:00.000Z",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI taught robots to think. Now they need to learn to move. —Pulkit Agrawal, direct",
+      "category": "Robotics",
+      "score": 45.134
     },
     {
       "id": "if-you-are-still-calling-ai-artificial-intelligence-you-are--isxrjv",
@@ -646,7 +646,7 @@
       "publishedAt": "2026-12-09T22:30:00.000Z",
       "summary": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
       "category": "AI",
-      "score": 43.148
+      "score": 43.129
     },
     {
       "id": "see-what-worked-in-2026-before-you-plan-2027-with-ask-adviso-v7likl",
@@ -656,7 +656,7 @@
       "publishedAt": "2026-12-08T17:00:00.000Z",
       "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
       "category": "AI",
-      "score": 43.08
+      "score": 43.07
     },
     {
       "id": "introducing-mid-conversation-instructions-in-the-gemini-api-qiat1q",
@@ -666,7 +666,7 @@
       "publishedAt": "2026-12-03T18:00:00.000Z",
       "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
       "category": "AI",
-      "score": 43.007
+      "score": 43.006
     },
     {
       "id": "3-gemini-holiday-trends-and-prompts-to-try-81vk9s",
@@ -676,17 +676,7 @@
       "publishedAt": "2026-12-03T14:00:00.000Z",
       "summary": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
       "category": "AI",
-      "score": 43.006
-    },
-    {
-      "id": "pretraining-data-can-play-a-large-role-in-misalignment-crssqe",
-      "title": "Pretraining data can play a large role in misalignment",
-      "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-11T01:42:06Z",
-      "summary": "",
-      "category": "Machine Learning",
-      "score": 42.071
+      "score": 43.005
     },
     {
       "id": "supersafe-safe-humanoid-whole-body-control-via-constrained-r-m2x422",
@@ -1207,6 +1197,16 @@
       "summary": "Prevailing Abstract Visual Reasoning (AVR) benchmarks rely on single-step dependencies, often reducing to superficial pattern matching. To address this, we introduce Chain-of-Abstract Visual Reasoning (CAVR), a new bench",
       "category": "Research",
       "score": 40.506
+    },
+    {
+      "id": "mistral-5-nano-and-flash-m34by2",
+      "title": "Mistral 5 Nano and Flash",
+      "url": "https://mistral.ai/news/mistral-5/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-17T18:33:57Z",
+      "summary": "",
+      "category": "Tech",
+      "score": 19.538
     }
   ]
 }
