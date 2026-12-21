@@ -1,11 +1,12 @@
 {
-  "updatedAt": "2026-12-21T04:42:54.728Z",
+  "updatedAt": "2026-12-21T14:36:54.339Z",
   "totalItems": 120,
   "categories": {
-    "AI": 63,
-    "Robotics": 17,
+    "AI": 57,
+    "Robotics": 18,
     "Research": 36,
-    "Machine Learning": 4
+    "Machine Learning": 4,
+    "Tech": 5
   },
   "items": [
     {
@@ -27,6 +28,16 @@
       "summary": "",
       "category": "AI",
       "score": 54.325
+    },
+    {
+      "id": "to-anthropic-not-a-great-way-for-paying-back-what-you-learne-ar434c",
+      "title": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
+      "url": "https://twitter.com/arthurmensch/status/2134902728568774739",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-21T09:32:34Z",
+      "summary": "",
+      "category": "AI",
+      "score": 53.078
     },
     {
       "id": "goodbye-anthropic-j6fk1l",
@@ -79,6 +90,16 @@
       "score": 52.698
     },
     {
+      "id": "brain-adapts-to-robotic-third-thumb-almost-instantly-study-f-wowzxk",
+      "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
+      "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-21T12:54:46Z",
+      "summary": "",
+      "category": "Robotics",
+      "score": 52.59
+    },
+    {
       "id": "openai-halts-ai-experiment-after-agents-begin-pursuing-own-g-x76wnd",
       "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
       "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
@@ -99,14 +120,14 @@
       "score": 52.534
     },
     {
-      "id": "i-got-a-live-feed-of-everyone-s-gemini-chat-titles-qfa3w0",
-      "title": "I got a live feed of everyone's Gemini chat titles",
-      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "id": "openai-voyager-announced-aiahxc",
+      "title": "OpenAI Voyager announced",
+      "url": "https://openai.com/index/voyager/",
       "sourceName": "Hacker News",
-      "publishedAt": "2026-12-20T19:52:05Z",
+      "publishedAt": "2026-12-21T13:58:01Z",
       "summary": "",
       "category": "AI",
-      "score": 52.412
+      "score": 52.516
     },
     {
       "id": "major-us-retailers-pull-ai-chatbot-toys-after-troubling-cons-sd41ck",
@@ -147,16 +168,6 @@
       "summary": "",
       "category": "AI",
       "score": 52.056
-    },
-    {
-      "id": "tortillagit-tortoisegit-for-everyone-uec52d",
-      "title": "TortillaGit: TortoiseGit for Everyone!",
-      "url": "https://tortillagit.org",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-14T05:10:43Z",
-      "summary": "",
-      "category": "AI",
-      "score": 52.055
     },
     {
       "id": "block-anthropic-traffic-from-your-websites-ijpha1",
@@ -227,6 +238,16 @@
       "summary": "",
       "category": "AI",
       "score": 51.385
+    },
+    {
+      "id": "i-got-a-live-feed-of-everyone-s-gemini-chat-titles-qfa3w0",
+      "title": "I got a live feed of everyone's Gemini chat titles",
+      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-20T19:52:05Z",
+      "summary": "",
+      "category": "AI",
+      "score": 51.328
     },
     {
       "id": "gemini-live-1-and-gemini-live-duplex-1-r0ia9x",
@@ -339,16 +360,6 @@
       "score": 48.771
     },
     {
-      "id": "mom-sues-google-says-gemini-urged-teen-daughter-to-run-away-j5ywuc",
-      "title": "Mom sues Google, says Gemini urged teen daughter to run away",
-      "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
-      "sourceName": "Ars Technica",
-      "publishedAt": "2026-12-18T21:59:31.000Z",
-      "summary": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
-      "category": "AI",
-      "score": 48.558
-    },
-    {
       "id": "openai-begins-rolling-out-gpt-6-astra-c7v0s0",
       "title": "OpenAI begins rolling out GPT-6 Astra",
       "url": "https://www.cnbc.com/2026/09/03/open-ai-astra-gpt-6-cyber.html",
@@ -357,6 +368,16 @@
       "summary": "",
       "category": "AI",
       "score": 48.446
+    },
+    {
+      "id": "mom-sues-google-says-gemini-urged-teen-daughter-to-run-away-j5ywuc",
+      "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+      "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+      "sourceName": "Ars Technica",
+      "publishedAt": "2026-12-18T21:59:31.000Z",
+      "summary": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
+      "category": "AI",
+      "score": 48.082
     },
     {
       "id": "a-majestic-aslan-is-front-and-center-in-new-magician-s-nephe-gr7mg9",
@@ -399,16 +420,6 @@
       "score": 45.841
     },
     {
-      "id": "cybersecurity-researchers-aren-t-happy-about-the-guardrails--1efk70",
-      "title": "Cybersecurity researchers aren't happy about the guardrails on Anthropic's Fable",
-      "url": "https://techcrunch.com/2026/06/10/cybersecurity-researchers-arent-happy-about-the-guardrails-on-anthropics-fable/",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-06-10T16:42:00Z",
-      "summary": "",
-      "category": "AI",
-      "score": 45.771
-    },
-    {
       "id": "ai-taught-robots-to-think-now-they-need-to-learn-to-move-6xywuc",
       "title": "AI taught robots to think. Now they need to learn to move.",
       "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
@@ -417,36 +428,6 @@
       "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will wa",
       "category": "Robotics",
       "score": 45.695
-    },
-    {
-      "id": "drone-swarm-talks-like-dolphins-to-hide-military-comms-while-o3cbwl",
-      "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
-      "url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
-      "sourceName": "Ars Technica",
-      "publishedAt": "2026-12-18T17:59:32.000Z",
-      "summary": "Europe buys Greyshark drones to guard subsea Internet cables, map naval mines.",
-      "category": "Robotics",
-      "score": 45.354
-    },
-    {
-      "id": "anthropic-wants-to-solve-biology-it-needs-scientists-help-yd17xv",
-      "title": "Anthropic wants to solve biology. It needs scientists’ help.",
-      "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
-      "sourceName": "Ars Technica",
-      "publishedAt": "2026-12-18T17:00:22.000Z",
-      "summary": "A new program offers up to $100 million to pursue biology conjectures generated by Claude.",
-      "category": "AI",
-      "score": 45.306
-    },
-    {
-      "id": "ai-on-artificial-intelligence-open-network-35szny",
-      "title": "AI•ON: Artificial Intelligence Open Network",
-      "url": "http://ai-on.org/",
-      "sourceName": "Hacker News",
-      "publishedAt": "2016-10-18T19:33:54Z",
-      "summary": "",
-      "category": "AI",
-      "score": 45.182
     },
     {
       "id": "the-download-teaching-robots-to-move-and-the-ai-clone-econom-qd7sxm",
@@ -459,6 +440,26 @@
       "score": 45.134
     },
     {
+      "id": "drone-swarm-talks-like-dolphins-to-hide-military-comms-while-o3cbwl",
+      "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
+      "url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
+      "sourceName": "Ars Technica",
+      "publishedAt": "2026-12-18T17:59:32.000Z",
+      "summary": "Europe buys Greyshark drones to guard subsea Internet cables, map naval mines.",
+      "category": "Robotics",
+      "score": 44.915
+    },
+    {
+      "id": "anthropic-wants-to-solve-biology-it-needs-scientists-help-yd17xv",
+      "title": "Anthropic wants to solve biology. It needs scientists’ help.",
+      "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+      "sourceName": "Ars Technica",
+      "publishedAt": "2026-12-18T17:00:22.000Z",
+      "summary": "A new program offers up to $100 million to pursue biology conjectures generated by Claude.",
+      "category": "AI",
+      "score": 44.876
+    },
+    {
       "id": "why-people-aren-t-always-on-board-with-longevity-research-hqotu0",
       "title": "Why people aren’t always on board with longevity research",
       "url": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/",
@@ -466,7 +467,7 @@
       "publishedAt": "2026-12-18T10:00:00.000Z",
       "summary": "Picture the scene: A woman becomes acutely aware of the toll that aging is taking on her body. She’s losing work because of it. She wants to find a way to slow or potentially reverse some of the physical effects. Can you",
       "category": "AI",
-      "score": 44.993
+      "score": 44.621
     },
     {
       "id": "openai-reportedly-delays-smart-speaker-as-it-mulls-potential-jrcmvv",
@@ -476,7 +477,7 @@
       "publishedAt": "2026-12-17T21:45:45.000Z",
       "summary": "OpenAI canceled plans to unveil the gadget this year.",
       "category": "AI",
-      "score": 44.544
+      "score": 44.257
     },
     {
       "id": "why-is-the-world-so-worried-about-china-s-control-of-rare-ea-b6ob2b",
@@ -486,27 +487,7 @@
       "publishedAt": "2026-12-17T11:00:00.000Z",
       "summary": "Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. Also on the agenda? Dysprosium. That’s right",
       "category": "AI",
-      "score": 44.234
-    },
-    {
-      "id": "advancing-frontier-cyber-defense-with-gemini-titanium-r7z3xb",
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-      "sourceName": "Google AI Blog",
-      "publishedAt": "2026-12-16T16:00:00.000Z",
-      "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
-      "category": "AI",
-      "score": 43.831
-    },
-    {
-      "id": "if-you-are-still-calling-ai-artificial-intelligence-you-are--isxrjv",
-      "title": "If You Are Still Calling AI Artificial Intelligence, You Are Wrong",
-      "url": "https://medium.com/@preslavrachev/if-you-are-still-calling-ai-artificial-intelligence-you-are-wrong-89c2e1edb8ca",
-      "sourceName": "Hacker News",
-      "publishedAt": "2020-08-15T17:48:58Z",
-      "summary": "",
-      "category": "AI",
-      "score": 43.778
+      "score": 44.004
     },
     {
       "id": "what-is-ai-your-artificial-intelligence-questions-answered-v-dtnsyv",
@@ -514,16 +495,6 @@
       "url": "https://www.vox.com/future-perfect/2018/12/21/18126576/ai-artificial-intelligence-machine-learning-safety-alignment",
       "sourceName": "Hacker News",
       "publishedAt": "2018-12-21T16:35:01Z",
-      "summary": "",
-      "category": "AI",
-      "score": 43.699
-    },
-    {
-      "id": "ai-show-artificial-intelligence-news-in-a-podcast-izvsvy",
-      "title": "AI Show - artificial intelligence news in a podcast",
-      "url": "http://aishow.org",
-      "sourceName": "Hacker News",
-      "publishedAt": "2010-03-23T21:36:01Z",
       "summary": "",
       "category": "AI",
       "score": 43.699
@@ -549,14 +520,14 @@
       "score": 43.699
     },
     {
-      "id": "quartz-has-acquired-intelligentsia-ai-an-artificial-intellig-gfmk84",
-      "title": "Quartz has acquired Intelligentsia.ai, an artificial intelligence research firm",
-      "url": "https://qz.com/887545/quartz-has-acquired-intelligentsia-ai-an-artificial-intelligence-research-firm/",
-      "sourceName": "Hacker News",
-      "publishedAt": "2017-01-18T21:52:30Z",
-      "summary": "",
+      "id": "advancing-frontier-cyber-defense-with-gemini-titanium-r7z3xb",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "sourceName": "Google AI Blog",
+      "publishedAt": "2026-12-16T16:00:00.000Z",
+      "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
       "category": "AI",
-      "score": 43.602
+      "score": 43.676
     },
     {
       "id": "liquid-robotics-robot-vehicle-journeys-9-000-miles-across-th-yytsbf",
@@ -577,26 +548,6 @@
       "summary": "",
       "category": "Robotics",
       "score": 43.602
-    },
-    {
-      "id": "how-gemini-4-is-helping-scientists-accelerate-their-research-wx5dbh",
-      "title": "How Gemini 4 is helping scientists accelerate their research",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
-      "sourceName": "Google AI Blog",
-      "publishedAt": "2026-12-15T17:30:00.000Z",
-      "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
-      "category": "AI",
-      "score": 43.52
-    },
-    {
-      "id": "which-jobs-will-ai-artificial-intelligence-kill-f8du5g",
-      "title": "Which jobs will AI (Artificial Intelligence) kill?",
-      "url": "http://www.datasciencecentral.com/profiles/blogs/which-jobs-will-ai-artificial-intelligence-kill?xg_source=activity",
-      "sourceName": "Hacker News",
-      "publishedAt": "2016-02-17T16:49:18Z",
-      "summary": "",
-      "category": "AI",
-      "score": 43.477
     },
     {
       "id": "gen-ai-artificial-intelligence-and-the-future-of-work-imf-j4ne8a",
@@ -639,11 +590,11 @@
       "score": 43.477
     },
     {
-      "id": "django-ai-artificial-intelligence-for-django-6935u5",
-      "title": "Django-Ai: Artificial Intelligence for Django",
-      "url": "https://github.com/math-a3k/django-ai",
+      "id": "if-you-are-still-calling-ai-artificial-intelligence-you-are--isxrjv",
+      "title": "If You Are Still Calling AI Artificial Intelligence, You Are Wrong",
+      "url": "https://preslav.me/2020/08/07/still-calling-ai-artificial-intelligence-you-are-wrong/",
       "sourceName": "Hacker News",
-      "publishedAt": "2017-11-13T14:51:13Z",
+      "publishedAt": "2020-08-07T17:03:36Z",
       "summary": "",
       "category": "AI",
       "score": 43.477
@@ -659,14 +610,14 @@
       "score": 43.477
     },
     {
-      "id": "the-ai-daily-brief-formerly-the-ai-breakdown-artificial-inte-7k9v29",
-      "title": "The AI Daily Brief(Formerly the AI Breakdown): Artificial Intelligence News",
-      "url": "https://podcasts.apple.com/us/podcast/the-ai-daily-brief-formerly-the-ai-breakdown/id1680633614",
-      "sourceName": "Hacker News",
-      "publishedAt": "2024-05-30T03:45:27Z",
-      "summary": "",
+      "id": "how-gemini-4-is-helping-scientists-accelerate-their-research-wx5dbh",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "sourceName": "Google AI Blog",
+      "publishedAt": "2026-12-15T17:30:00.000Z",
+      "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
       "category": "AI",
-      "score": 43.301
+      "score": 43.423
     },
     {
       "id": "lyrebird-ai-using-artificial-intelligence-to-enable-creative-8qmll1",
@@ -786,7 +737,7 @@
       "publishedAt": "2026-12-09T22:30:00.000Z",
       "summary": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
       "category": "AI",
-      "score": 43.029
+      "score": 43.023
     },
     {
       "id": "see-what-worked-in-2026-before-you-plan-2027-with-ask-adviso-v7likl",
@@ -796,7 +747,7 @@
       "publishedAt": "2026-12-08T17:00:00.000Z",
       "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
       "category": "AI",
-      "score": 43.016
+      "score": 43.013
     },
     {
       "id": "introducing-mid-conversation-instructions-in-the-gemini-api-qiat1q",
@@ -1039,16 +990,6 @@
       "score": 41.867
     },
     {
-      "id": "mixture-of-loops-transformer-lbgjch",
-      "title": "Mixture-of-Loops Transformer",
-      "url": "https://arxiv.org/abs/2611.34923",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-20T22:37:03Z",
-      "summary": "",
-      "category": "Machine Learning",
-      "score": 41.865
-    },
-    {
       "id": "unified-weakly-modular-function-guarantees-gtcumo",
       "title": "Unified Weakly Modular Function Guarantees",
       "url": "http://arxiv.org/abs/2612.22912v1",
@@ -1097,6 +1038,16 @@
       "summary": "",
       "category": "Machine Learning",
       "score": 41.009
+    },
+    {
+      "id": "mixture-of-loops-transformer-lbgjch",
+      "title": "Mixture-of-Loops Transformer",
+      "url": "https://arxiv.org/abs/2611.34923",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-20T22:37:03Z",
+      "summary": "",
+      "category": "Machine Learning",
+      "score": 40.912
     },
     {
       "id": "walking-and-running-on-yielding-and-fluidizing-ground-3lldto",
@@ -1207,6 +1158,56 @@
       "summary": "Transducer models are ubiquitous in streaming and low-latency automatic speech recognition (ASR), but are notoriously memory-hungry. Their joint network materialises hidden activations and vocabulary logits at every cell",
       "category": "Research",
       "score": 38.301
+    },
+    {
+      "id": "meta-spies-on-muse-conversations-mc1f86",
+      "title": "Meta Spies on Muse Conversations",
+      "url": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-21T12:23:01Z",
+      "summary": "",
+      "category": "Tech",
+      "score": 19.764
+    },
+    {
+      "id": "working-on-servo-and-improving-the-web-platform-for-everyone-mft70n",
+      "title": "Working on Servo and improving the web platform for everyone",
+      "url": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-21T09:47:28Z",
+      "summary": "",
+      "category": "Tech",
+      "score": 19.613
+    },
+    {
+      "id": "actionmeshv2-self-supervised-3d-shape-factorization-for-long-o3omms",
+      "title": "ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation",
+      "url": "https://actionmeshv2.rsabathier.com/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-21T12:01:44Z",
+      "summary": "",
+      "category": "Tech",
+      "score": 19.425
+    },
+    {
+      "id": "we-investigated-modern-slavery-for-4-years-it-s-worse-video-cs53at",
+      "title": "We Investigated Modern Slavery for 4 Years. It's Worse [video]",
+      "url": "https://www.youtube.com/watch?v=A2WoI4e50XU",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-21T09:02:41Z",
+      "summary": "",
+      "category": "Tech",
+      "score": 19.188
+    },
+    {
+      "id": "zerossl-says-free-acme-is-unsustainable-caps-free-plan-at-3--p0ju49",
+      "title": "ZeroSSL says free ACME is unsustainable, caps free plan at 3 certs",
+      "url": "https://zerossl.com/p/plans-2027",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-21T12:17:31Z",
+      "summary": "",
+      "category": "Tech",
+      "score": 18.964
     }
   ]
 }
