@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-20T21:15:49.722Z",
+  "updatedAt": "2026-12-21T04:42:54.728Z",
   "totalItems": 120,
   "categories": {
-    "AI": 56,
+    "AI": 63,
     "Robotics": 17,
-    "Research": 44,
-    "Machine Learning": 3
+    "Research": 36,
+    "Machine Learning": 4
   },
   "items": [
     {
@@ -29,24 +29,84 @@
       "score": 54.325
     },
     {
-      "id": "block-anthropic-traffic-from-your-websites-ijpha1",
-      "title": "Block Anthropic traffic from your websites",
-      "url": "https://github.com/LEXUGE/robotic",
+      "id": "goodbye-anthropic-j6fk1l",
+      "title": "Goodbye, Anthropic",
+      "url": "https://verne.sh/goodbye-anthropic/",
       "sourceName": "Hacker News",
-      "publishedAt": "2026-12-20T12:37:23Z",
+      "publishedAt": "2026-12-20T23:50:36Z",
       "summary": "",
       "category": "AI",
-      "score": 52.787
+      "score": 53.041
     },
     {
-      "id": "i-got-a-live-feed-of-everyone-s-gemini-chat-titles-fsdr68",
-      "title": "I Got a Live Feed of Everyone's Gemini Chat Titles",
+      "id": "anthropic-s-developer-backlash-has-officially-broken-a-githu-y3obxn",
+      "title": "Anthropic's developer backlash has officially broken a GitHub record",
+      "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-21T00:50:08Z",
+      "summary": "",
+      "category": "AI",
+      "score": 52.869
+    },
+    {
+      "id": "anthropic-s-endgame-ai-guardrails-enforced-by-law-verified-b-287dtd",
+      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+      "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-21T00:41:17Z",
+      "summary": "",
+      "category": "AI",
+      "score": 52.867
+    },
+    {
+      "id": "anthropic-to-block-claude-from-being-used-to-pretrain-new-ai-63v9wi",
+      "title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-21T01:30:52Z",
+      "summary": "",
+      "category": "AI",
+      "score": 52.832
+    },
+    {
+      "id": "anthropic-designed-rattle-to-prevent-ml-research-z5cts8",
+      "title": "Anthropic designed Rattle to prevent ML research",
+      "url": "https://twitter.com/macintogdev/status/2134722652149358923",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-21T03:09:08Z",
+      "summary": "",
+      "category": "AI",
+      "score": 52.698
+    },
+    {
+      "id": "openai-halts-ai-experiment-after-agents-begin-pursuing-own-g-x76wnd",
+      "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+      "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-21T01:45:19Z",
+      "summary": "",
+      "category": "AI",
+      "score": 52.539
+    },
+    {
+      "id": "ey-study-58-employees-say-checking-the-output-of-ai-agents-t-g0e69x",
+      "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
+      "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-21T01:58:31Z",
+      "summary": "",
+      "category": "AI",
+      "score": 52.534
+    },
+    {
+      "id": "i-got-a-live-feed-of-everyone-s-gemini-chat-titles-qfa3w0",
+      "title": "I got a live feed of everyone's Gemini chat titles",
       "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
       "sourceName": "Hacker News",
       "publishedAt": "2026-12-20T19:52:05Z",
       "summary": "",
       "category": "AI",
-      "score": 52.549
+      "score": 52.412
     },
     {
       "id": "major-us-retailers-pull-ai-chatbot-toys-after-troubling-cons-sd41ck",
@@ -97,6 +157,16 @@
       "summary": "",
       "category": "AI",
       "score": 52.055
+    },
+    {
+      "id": "block-anthropic-traffic-from-your-websites-ijpha1",
+      "title": "Block Anthropic traffic from your websites",
+      "url": "https://github.com/LEXUGE/robotic",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-20T12:37:23Z",
+      "summary": "",
+      "category": "AI",
+      "score": 51.888
     },
     {
       "id": "three-bugs-in-anthropic-s-verified-rattle-parser-9o8per",
@@ -259,16 +329,6 @@
       "score": 49.9
     },
     {
-      "id": "mom-sues-google-says-gemini-urged-teen-daughter-to-run-away-j5ywuc",
-      "title": "Mom sues Google, says Gemini urged teen daughter to run away",
-      "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
-      "sourceName": "Ars Technica",
-      "publishedAt": "2026-12-18T21:59:31.000Z",
-      "summary": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
-      "category": "AI",
-      "score": 48.988
-    },
-    {
       "id": "the-magical-shell-history-atuin-oiv1wq",
       "title": "The 'magical' Shell history: Atuin",
       "url": "https://swissmakers.ch/en/shell-history-atuin/",
@@ -277,6 +337,16 @@
       "summary": "",
       "category": "AI",
       "score": 48.771
+    },
+    {
+      "id": "mom-sues-google-says-gemini-urged-teen-daughter-to-run-away-j5ywuc",
+      "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+      "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+      "sourceName": "Ars Technica",
+      "publishedAt": "2026-12-18T21:59:31.000Z",
+      "summary": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
+      "category": "AI",
+      "score": 48.558
     },
     {
       "id": "openai-begins-rolling-out-gpt-6-astra-c7v0s0",
@@ -339,16 +409,6 @@
       "score": 45.771
     },
     {
-      "id": "drone-swarm-talks-like-dolphins-to-hide-military-comms-while-o3cbwl",
-      "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
-      "url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
-      "sourceName": "Ars Technica",
-      "publishedAt": "2026-12-18T17:59:32.000Z",
-      "summary": "Europe buys Greyshark drones to guard subsea Internet cables, map naval mines.",
-      "category": "Robotics",
-      "score": 45.749
-    },
-    {
       "id": "ai-taught-robots-to-think-now-they-need-to-learn-to-move-6xywuc",
       "title": "AI taught robots to think. Now they need to learn to move.",
       "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
@@ -359,6 +419,16 @@
       "score": 45.695
     },
     {
+      "id": "drone-swarm-talks-like-dolphins-to-hide-military-comms-while-o3cbwl",
+      "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
+      "url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
+      "sourceName": "Ars Technica",
+      "publishedAt": "2026-12-18T17:59:32.000Z",
+      "summary": "Europe buys Greyshark drones to guard subsea Internet cables, map naval mines.",
+      "category": "Robotics",
+      "score": 45.354
+    },
+    {
       "id": "anthropic-wants-to-solve-biology-it-needs-scientists-help-yd17xv",
       "title": "Anthropic wants to solve biology. It needs scientists’ help.",
       "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
@@ -366,17 +436,7 @@
       "publishedAt": "2026-12-18T17:00:22.000Z",
       "summary": "A new program offers up to $100 million to pursue biology conjectures generated by Claude.",
       "category": "AI",
-      "score": 45.693
-    },
-    {
-      "id": "why-people-aren-t-always-on-board-with-longevity-research-hqotu0",
-      "title": "Why people aren’t always on board with longevity research",
-      "url": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/",
-      "sourceName": "MIT Tech Review",
-      "publishedAt": "2026-12-18T10:00:00.000Z",
-      "summary": "Picture the scene: A woman becomes acutely aware of the toll that aging is taking on her body. She’s losing work because of it. She wants to find a way to slow or potentially reverse some of the physical effects. Can you",
-      "category": "AI",
-      "score": 45.327
+      "score": 45.306
     },
     {
       "id": "ai-on-artificial-intelligence-open-network-35szny",
@@ -399,6 +459,16 @@
       "score": 45.134
     },
     {
+      "id": "why-people-aren-t-always-on-board-with-longevity-research-hqotu0",
+      "title": "Why people aren’t always on board with longevity research",
+      "url": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/",
+      "sourceName": "MIT Tech Review",
+      "publishedAt": "2026-12-18T10:00:00.000Z",
+      "summary": "Picture the scene: A woman becomes acutely aware of the toll that aging is taking on her body. She’s losing work because of it. She wants to find a way to slow or potentially reverse some of the physical effects. Can you",
+      "category": "AI",
+      "score": 44.993
+    },
+    {
       "id": "openai-reportedly-delays-smart-speaker-as-it-mulls-potential-jrcmvv",
       "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
       "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
@@ -406,7 +476,7 @@
       "publishedAt": "2026-12-17T21:45:45.000Z",
       "summary": "OpenAI canceled plans to unveil the gadget this year.",
       "category": "AI",
-      "score": 44.804
+      "score": 44.544
     },
     {
       "id": "why-is-the-world-so-worried-about-china-s-control-of-rare-ea-b6ob2b",
@@ -416,7 +486,7 @@
       "publishedAt": "2026-12-17T11:00:00.000Z",
       "summary": "Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. Also on the agenda? Dysprosium. That’s right",
       "category": "AI",
-      "score": 44.441
+      "score": 44.234
     },
     {
       "id": "advancing-frontier-cyber-defense-with-gemini-titanium-r7z3xb",
@@ -426,7 +496,7 @@
       "publishedAt": "2026-12-16T16:00:00.000Z",
       "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
       "category": "AI",
-      "score": 43.97
+      "score": 43.831
     },
     {
       "id": "if-you-are-still-calling-ai-artificial-intelligence-you-are--isxrjv",
@@ -479,16 +549,6 @@
       "score": 43.699
     },
     {
-      "id": "how-gemini-4-is-helping-scientists-accelerate-their-research-wx5dbh",
-      "title": "How Gemini 4 is helping scientists accelerate their research",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
-      "sourceName": "Google AI Blog",
-      "publishedAt": "2026-12-15T17:30:00.000Z",
-      "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
-      "category": "AI",
-      "score": 43.607
-    },
-    {
       "id": "quartz-has-acquired-intelligentsia-ai-an-artificial-intellig-gfmk84",
       "title": "Quartz has acquired Intelligentsia.ai, an artificial intelligence research firm",
       "url": "https://qz.com/887545/quartz-has-acquired-intelligentsia-ai-an-artificial-intelligence-research-firm/",
@@ -517,6 +577,16 @@
       "summary": "",
       "category": "Robotics",
       "score": 43.602
+    },
+    {
+      "id": "how-gemini-4-is-helping-scientists-accelerate-their-research-wx5dbh",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "sourceName": "Google AI Blog",
+      "publishedAt": "2026-12-15T17:30:00.000Z",
+      "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
+      "category": "AI",
+      "score": 43.52
     },
     {
       "id": "which-jobs-will-ai-artificial-intelligence-kill-f8du5g",
@@ -716,7 +786,7 @@
       "publishedAt": "2026-12-09T22:30:00.000Z",
       "summary": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
       "category": "AI",
-      "score": 43.034
+      "score": 43.029
     },
     {
       "id": "see-what-worked-in-2026-before-you-plan-2027-with-ask-adviso-v7likl",
@@ -726,7 +796,7 @@
       "publishedAt": "2026-12-08T17:00:00.000Z",
       "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
       "category": "AI",
-      "score": 43.018
+      "score": 43.016
     },
     {
       "id": "introducing-mid-conversation-instructions-in-the-gemini-api-qiat1q",
@@ -736,7 +806,7 @@
       "publishedAt": "2026-12-03T18:00:00.000Z",
       "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
       "category": "AI",
-      "score": 43.002
+      "score": 43.001
     },
     {
       "id": "supersafe-safe-humanoid-whole-body-control-via-constrained-r-m2x422",
@@ -969,6 +1039,16 @@
       "score": 41.867
     },
     {
+      "id": "mixture-of-loops-transformer-lbgjch",
+      "title": "Mixture-of-Loops Transformer",
+      "url": "https://arxiv.org/abs/2611.34923",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-20T22:37:03Z",
+      "summary": "",
+      "category": "Machine Learning",
+      "score": 41.865
+    },
+    {
       "id": "unified-weakly-modular-function-guarantees-gtcumo",
       "title": "Unified Weakly Modular Function Guarantees",
       "url": "http://arxiv.org/abs/2612.22912v1",
@@ -1019,194 +1099,114 @@
       "score": 41.009
     },
     {
-      "id": "amomo-the-future-as-a-query-for-world-motion-models-9icvjh",
-      "title": "AMoMo: The Future as a Query for World Motion Models",
-      "url": "http://arxiv.org/abs/2612.29449v1",
+      "id": "walking-and-running-on-yielding-and-fluidizing-ground-3lldto",
+      "title": "Walking and Running on Yielding and Fluidizing Ground",
+      "url": "http://arxiv.org/abs/2612.31180v1",
       "sourceName": "arXiv",
-      "publishedAt": "2026-12-17T18:59:59.000Z",
-      "summary": "We introduce AMoMo, a world motion model that uses the future as a query to predict contact and the subsequent metric 3D motion from a single RGB image and a language instruction. In one forward pass of a pretrained vide",
+      "publishedAt": "2026-12-18T17:18:08.000Z",
+      "summary": "We study the detailed locomotor mechanics of a small, lightweight robot (DynaRoACH, 10 cm, 25 g) which can move on a granular substrate of closely packed 3 mm diameter glass particles at speeds up to 50 cm/s (5 body leng",
       "category": "Research",
-      "score": 37.703
+      "score": 38.32
     },
     {
-      "id": "on-post-hoc-dimensionality-reduction-of-text-embeddings-vs1cze",
-      "title": "On Post-Hoc Dimensionality Reduction of Text Embeddings",
-      "url": "http://arxiv.org/abs/2612.29450v1",
+      "id": "same-explanations-opposite-effects-how-data-construction-sha-q7hplz",
+      "title": "Same Explanations, Opposite Effects: How Data Construction Shapes WebPRM Judgment",
+      "url": "http://arxiv.org/abs/2612.31173v1",
       "sourceName": "arXiv",
-      "publishedAt": "2026-12-17T18:59:59.000Z",
-      "summary": "Text embeddings are a core representation in modern NLP, supporting tasks such as retrieval, clustering, classification, and semantic search. However, embeddings often have hundreds or thousands of dimensions, creating s",
+      "publishedAt": "2026-12-18T17:13:59.000Z",
+      "summary": "Web process reward models (WebPRMs) can use candidate actions and their rationales to decide what a web agent should do next. If preferred and rejected actions receive explanations generated under different conditions, r",
       "category": "Research",
-      "score": 37.703
+      "score": 38.317
     },
     {
-      "id": "rankgpo-efficient-reward-alignment-for-video-flow-models-via-7zw5dl",
-      "title": "RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking",
-      "url": "http://arxiv.org/abs/2612.29448v1",
+      "id": "decision-certificates-without-a-shared-snapshot-budgeted-evi-vnxk1s",
+      "title": "Decision Certificates Without a Shared Snapshot: Budgeted Evidence Planning for Tool-Using Agents",
+      "url": "http://arxiv.org/abs/2612.31172v1",
       "sourceName": "arXiv",
-      "publishedAt": "2026-12-17T18:59:58.000Z",
-      "summary": "Group Relative Policy Optimization (GRPO) has driven remarkable progress in aligning large language models, but extending it to video diffusion models remains a severe bottleneck. The most efficient video samplers are fl",
+      "publishedAt": "2026-12-18T17:13:42.000Z",
+      "summary": "Tool-using agents often face a decision after reading independent systems at different times. When those systems expose only aggregates, the agent must decide which additional counts to request and when the available evi",
       "category": "Research",
-      "score": 37.703
+      "score": 38.317
     },
     {
-      "id": "self-sparsifying-representations-in-joint-embedding-predicti-dcvg4q",
-      "title": "Self-Sparsifying Representations in Joint-Embedding Predictive Architectures",
-      "url": "http://arxiv.org/abs/2612.29447v1",
+      "id": "easy-scaling-with-batched-transformers-bfwzi4",
+      "title": "Easy Scaling with Batched Transformers",
+      "url": "http://arxiv.org/abs/2612.31170v1",
       "sourceName": "arXiv",
-      "publishedAt": "2026-12-17T18:59:58.000Z",
-      "summary": "Rectified LpJEPA enables direct control over representation sparsity in joint-embedding predictive architectures (JEPA), yet its performance degrades as representations approach extreme sparsity. We show that much of thi",
+      "publishedAt": "2026-12-18T17:12:45.000Z",
+      "summary": "Large language models are usually de-risked by training a ladder of smaller models and extrapolating a scaling law, which is computationally costly and not always reliable. In this paper, we present batched transformers,",
       "category": "Research",
-      "score": 37.703
+      "score": 38.316
     },
     {
-      "id": "accelerating-video-world-models-at-the-edge-via-defect-adapt-mo7i7q",
-      "title": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
-      "url": "http://arxiv.org/abs/2612.29444v1",
+      "id": "thaw-a-continuous-time-world-for-cooperative-ai-research-r6hytx",
+      "title": "Thaw: A Continuous-Time World for Cooperative AI Research",
+      "url": "http://arxiv.org/abs/2612.31169v1",
       "sourceName": "arXiv",
-      "publishedAt": "2026-12-17T18:59:57.000Z",
-      "summary": "Video world models require many expensive neural evaluations along their sampling trajectories. Caching skips some of them, but each approximate output alters the subsequent trajectory, and its error is unobservable prec",
+      "publishedAt": "2026-12-18T17:12:45.000Z",
+      "summary": "While a language model on a team is reasoning, its teammates keep acting and the world keeps changing. Existing environments either pause the world while an agent thinks or are built for trained policies acting at a fixe",
       "category": "Research",
-      "score": 37.703
+      "score": 38.316
     },
     {
-      "id": "octophys-orthogonal-disentanglement-of-concurrent-events-for-eu8ez2",
-      "title": "OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation",
-      "url": "http://arxiv.org/abs/2612.29445v1",
+      "id": "ai-negotiators-on-ebay-market-data-versus-general-intelligen-h6an4a",
+      "title": "AI Negotiators on eBay: Market Data versus General Intelligence",
+      "url": "http://arxiv.org/abs/2612.31168v1",
       "sourceName": "arXiv",
-      "publishedAt": "2026-12-17T18:59:57.000Z",
-      "summary": "Recent video generation models produce visually compelling videos, yet they often struggle to depict physically plausible dynamics. This challenge becomes more pronounced when multiple physical events unfold simultaneous",
+      "publishedAt": "2026-12-18T17:11:48.000Z",
+      "summary": "We build AI negotiators for a real market, eBay's Best Offer platform, and measure them against the humans who trade there. Using millions of negotiations, we first fine-tune a language model to reproduce how buyers and ",
       "category": "Research",
-      "score": 37.703
+      "score": 38.315
     },
     {
-      "id": "what-to-trust-what-to-learn-a-grounded-learning-curriculum-f-bkwre3",
-      "title": "What to Trust, What to Learn: A Grounded Learning Curriculum for Self-Evolving Large Multimodal Models",
-      "url": "http://arxiv.org/abs/2612.29446v1",
+      "id": "alp-finev1-0-investigating-kilometre-scale-super-resolution--bgkyv2",
+      "title": "ALP-FINEv1.0: Investigating kilometre-scale super-resolution for bias-corrected climate projections over Switzerland",
+      "url": "http://arxiv.org/abs/2612.31163v1",
       "sourceName": "arXiv",
-      "publishedAt": "2026-12-17T18:59:57.000Z",
-      "summary": "In the self-evolving paradigm of large multimodal models, a Proposer and a Solver derived from a shared backbone cooperate in a closed training loop: the Proposer generates questions from visual input, and the Solver's m",
+      "publishedAt": "2026-12-18T17:09:15.000Z",
+      "summary": "Regional climate models (RCMs) remain too coarse for local impact assessments, while km-scale dynamical ensembles remain expensive to run routinely. Machine-learning super-resolution (SR) could bridge this gap, but SR is",
       "category": "Research",
-      "score": 37.703
+      "score": 38.313
     },
     {
-      "id": "feed-forward-novel-view-synthesis-using-latent-representatio-w3gz9i",
-      "title": "Feed-forward Novel View Synthesis using Latent Representations for In-the-Wild Images",
-      "url": "http://arxiv.org/abs/2612.29443v1",
+      "id": "emerging-new-metrics-to-link-optical-quality-and-computer-vi-v2x999",
+      "title": "Emerging new metrics to link Optical Quality and Computer Vision Performance",
+      "url": "http://arxiv.org/abs/2612.31153v1",
       "sourceName": "arXiv",
-      "publishedAt": "2026-12-17T18:59:51.000Z",
-      "summary": "Recent feed-forward models have shown promise for novel view synthesis (NVS) from unconstrained photo collections. However, existing training setups offer limited coverage of real-world appearance variation, transient oc",
+      "publishedAt": "2026-12-18T17:01:47.000Z",
+      "summary": "The optical quality of camera systems is characterised by the modulation transfer function (MTF), usually reduced to a single-point metric such as MTF50. These metrics were devised for human viewers and are limited predi",
       "category": "Research",
-      "score": 37.703
+      "score": 38.307
     },
     {
-      "id": "drivemirror-benchmarking-executable-driving-scene-constructi-rno1z0",
-      "title": "DriveMirror: Benchmarking Executable Driving Scene Construction from Video and Language",
-      "url": "http://arxiv.org/abs/2612.29442v1",
+      "id": "villanova-2b-european-open-multilingual-and-multimodal-langu-44434",
+      "title": "Villanova-2B: European Open Multilingual and Multimodal Language Models",
+      "url": "http://arxiv.org/abs/2612.31152v1",
       "sourceName": "arXiv",
-      "publishedAt": "2026-12-17T18:59:50.000Z",
-      "summary": "Coding agents can build 3D scenes through executable programs, but their ability to construct dynamic driving scenes from visual and textual inputs has not been systematically evaluated. Unlike static objects or rooms, d",
+      "publishedAt": "2026-12-18T17:01:01.000Z",
+      "summary": "The rapid progress of large language models has been concentrated in English-centric, often closed systems, leaving many European languages underserved and limiting the transparency, sovereignty, and reproducibility that",
       "category": "Research",
-      "score": 37.703
+      "score": 38.306
     },
     {
-      "id": "meo-wm-multi-view-efficiency-oriented-world-model-for-better-cnm7vl",
-      "title": "MEO-WM: Multi-view Efficiency-Oriented World Model for Better Zero-Shot Robotic Planning",
-      "url": "http://arxiv.org/abs/2612.29441v1",
+      "id": "beyond-deeplob-novel-deep-learning-architectures-for-mid-pri-2ydtdx",
+      "title": "Beyond DeepLOB: Novel Deep Learning Architectures for Mid-Price Prediction of Limit Order Book",
+      "url": "http://arxiv.org/abs/2612.31148v1",
       "sourceName": "arXiv",
-      "publishedAt": "2026-12-17T18:59:45.000Z",
-      "summary": "Zero-shot robotic planning with latent world models is a promising approach towards enabling manipulation without task-specific training. Existing approaches typically rely on a single camera view, limiting the precision",
+      "publishedAt": "2026-12-18T16:56:19.000Z",
+      "summary": "The prediction of short-term mid-price movements from the limit order book (LOB) data is a central problem in market microstructure. DeepLOB, a widely used reference architecture, processes LOB features through a shared ",
       "category": "Research",
-      "score": 37.703
+      "score": 38.303
     },
     {
-      "id": "joint-discrete-diffusion-9cmwbw",
-      "title": "Joint Discrete Diffusion",
-      "url": "http://arxiv.org/abs/2612.29437v1",
+      "id": "flashtransducer-memory-efficient-rnn-t-with-io-awareness-ivyyc0",
+      "title": "FlashTransducer: Memory-Efficient RNN-T with IO Awareness",
+      "url": "http://arxiv.org/abs/2612.31146v1",
       "sourceName": "arXiv",
-      "publishedAt": "2026-12-17T18:59:35.000Z",
-      "summary": "Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step. Quality breaks down drastically at low step counts, motivating tractable models of the",
+      "publishedAt": "2026-12-18T16:53:38.000Z",
+      "summary": "Transducer models are ubiquitous in streaming and low-latency automatic speech recognition (ASR), but are notoriously memory-hungry. Their joint network materialises hidden activations and vocabulary logits at every cell",
       "category": "Research",
-      "score": 37.703
-    },
-    {
-      "id": "inside-a-visual-token-modeling-bit-dependencies-with-walsh-a-y1uduc",
-      "title": "Inside a Visual Token: Modeling Bit Dependencies with Walsh Amplitudes",
-      "url": "http://arxiv.org/abs/2612.29435v1",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-17T18:59:19.000Z",
-      "summary": "Multiplying exact bit marginals can still underestimate the probability of common visual tokens. WalshDeg2 models the bits jointly by reweighting a learned product distribution with squared degree-two Walsh amplitudes an",
-      "category": "Research",
-      "score": 37.702
-    },
-    {
-      "id": "hybrid-analytic-differentiability-for-physics-simulation-7rwoto",
-      "title": "Hybrid Analytic Differentiability for Physics Simulation",
-      "url": "http://arxiv.org/abs/2612.29429v1",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-17T18:58:36.000Z",
-      "summary": "GPU-batched differentiable simulators usually obtain gradients through source-to-source auto-differentiation of the forward dynamics, implemented as operations in a tensor framework. Obtaining stable gradients this way c",
-      "category": "Research",
-      "score": 37.702
-    },
-    {
-      "id": "frontiercutbench-benchmarking-ai-agents-for-professional-vid-4xhsd9",
-      "title": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation",
-      "url": "http://arxiv.org/abs/2612.29424v1",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-17T18:58:00.000Z",
-      "summary": "Real-world video production requires an agent to close the entire loop: comprehend raw multimodal footage, plan cuts, invoke code or editing tools, and render a finished video. Existing benchmarks, however, isolate visua",
-      "category": "Research",
-      "score": 37.702
-    },
-    {
-      "id": "tokens-where-it-matters-surprise-driven-adaptive-tokenizatio-gmeg9w",
-      "title": "Tokens Where it Matters: Surprise-Driven Adaptive Tokenization for 3D Masked Autoencoding",
-      "url": "http://arxiv.org/abs/2612.29421v1",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-17T18:57:40.000Z",
-      "summary": "Most 3D point cloud encoders split a point cloud into tokens with fixed geometric priors, such as voxel grids or farthest point sampling, so the number of tokens in a region depends on its size rather than the complexity",
-      "category": "Research",
-      "score": 37.701
-    },
-    {
-      "id": "hiergeo-place-aware-image-text-retrieval-for-earth-observati-j40khv",
-      "title": "HierGeo: Place-Aware Image-Text Retrieval for Earth Observation",
-      "url": "http://arxiv.org/abs/2612.29418v1",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-17T18:57:06.000Z",
-      "summary": "Earth observation (EO) vision-language models have grown in popularity, yet two limitations remain. First, existing EO training data relies on short category labels or generic captions that describe a typical scene of a ",
-      "category": "Research",
-      "score": 37.701
-    },
-    {
-      "id": "executable-annotations-of-sae-features-nw398j",
-      "title": "Executable annotations of SAE features",
-      "url": "http://arxiv.org/abs/2612.29416v1",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-17T18:56:59.000Z",
-      "summary": "Sparse autoencoder (SAE) features are used in practice through their descriptions. While features fire at a prevalence of $10^{-4}$, LLM descriptions are evaluated on balanced accuracy. Rescored at natural prevalence, de",
-      "category": "Research",
-      "score": 37.701
-    },
-    {
-      "id": "duplexkv-understanding-and-learning-kv-cache-eviction-in-ful-8rafk5",
-      "title": "DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models",
-      "url": "http://arxiv.org/abs/2612.29415v1",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-17T18:56:48.000Z",
-      "summary": "Full-duplex spoken dialogue models listen and speak at once, and every audio frame of both speakers appends key-value states to the cache, so its memory grows with elapsed session time, even during silence, rather than o",
-      "category": "Research",
-      "score": 37.701
-    },
-    {
-      "id": "crowddirector-controllable-multi-human-motion-generation-via-e9xrpf",
-      "title": "CrowdDirector: Controllable Multi-Human Motion Generation via Sparse Social Coordination",
-      "url": "http://arxiv.org/abs/2612.29413v1",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-17T18:56:38.000Z",
-      "summary": "Generating multi-person motion requires modeling both individual behavior and group-level social coordination. Existing methods either compose pairwise interactions, limiting global coordination, or jointly generate full",
-      "category": "Research",
-      "score": 37.701
+      "score": 38.301
     }
   ]
 }
