@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T22:35:52.279Z",
+  "updatedAt": "2026-12-25T05:09:27.618Z",
   "totalItems": 120,
   "categories": {
     "AI": 62,
@@ -350,16 +350,6 @@
       "score": 50.682
     },
     {
-      "id": "ai-is-giving-people-an-extreme-case-of-future-shock-y0w614",
-      "title": "AI is giving people an extreme case of future shock",
-      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
-      "sourceName": "MIT Tech Review",
-      "publishedAt": "2026-12-24T10:00:00.000Z",
-      "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Clau",
-      "category": "AI",
-      "score": 49.153
-    },
-    {
       "id": "openai-begins-rolling-out-gpt-6-astra-c7v0s0",
       "title": "OpenAI begins rolling out GPT-6 Astra",
       "url": "https://www.cnbc.com/2026/09/03/open-ai-astra-gpt-6-cyber.html",
@@ -370,14 +360,14 @@
       "score": 48.446
     },
     {
-      "id": "facing-congressional-inquiries-spacex-details-its-restrictio-qj6dmy",
-      "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
-      "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
-      "sourceName": "Ars Technica",
-      "publishedAt": "2026-12-23T21:00:50.000Z",
-      "summary": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.",
-      "category": "Robotics",
-      "score": 47.695
+      "id": "ai-is-giving-people-an-extreme-case-of-future-shock-y0w614",
+      "title": "AI is giving people an extreme case of future shock",
+      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "sourceName": "MIT Tech Review",
+      "publishedAt": "2026-12-24T10:00:00.000Z",
+      "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Clau",
+      "category": "AI",
+      "score": 48.367
     },
     {
       "id": "mom-sues-google-says-gemini-urged-teen-daughter-to-run-away-j5ywuc",
@@ -390,6 +380,16 @@
       "score": 47.287
     },
     {
+      "id": "facing-congressional-inquiries-spacex-details-its-restrictio-qj6dmy",
+      "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
+      "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
+      "sourceName": "Ars Technica",
+      "publishedAt": "2026-12-23T21:00:50.000Z",
+      "summary": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.",
+      "category": "Robotics",
+      "score": 47.095
+    },
+    {
       "id": "we-found-the-crypto-wallets-used-to-funnel-hundreds-of-milli-npyjay",
       "title": "We found the crypto wallets used to funnel hundreds of millions to Trump and his sons",
       "url": "https://arstechnica.com/tech-policy/2026/12/we-found-the-crypto-wallets-used-to-funnel-hundreds-of-millions-to-trump-and-his-sons/",
@@ -397,7 +397,7 @@
       "publishedAt": "2026-12-23T15:30:14.000Z",
       "summary": "Artificial intelligence detected patterns across tens of thousands of transactions between dozens of accounts.",
       "category": "AI",
-      "score": 47.186
+      "score": 46.651
     },
     {
       "id": "robots-build-solar-farms-as-us-solar-power-growth-faces-labo-1qmd99",
@@ -410,16 +410,6 @@
       "score": 46.415
     },
     {
-      "id": "unusual-helpers-helicopter-tree-trimmers-and-railway-robots--3txbtw",
-      "title": "Unusual helpers: Helicopter tree trimmers and railway robots with chainsaws",
-      "url": "https://arstechnica.com/gadgets/2026/12/unusual-helpers-helicopter-tree-trimmers-and-railway-robots-with-chainsaws/",
-      "sourceName": "Ars Technica",
-      "publishedAt": "2026-12-22T20:54:28.000Z",
-      "summary": "Who cuts it better: Japan's dual-arm robots or helicopters with circular saws?",
-      "category": "Robotics",
-      "score": 45.841
-    },
-    {
       "id": "cybersecurity-researchers-aren-t-happy-about-the-guardrails--1efk70",
       "title": "Cybersecurity researchers aren't happy about the guardrails on Anthropic's Fable",
       "url": "https://techcrunch.com/2026/06/10/cybersecurity-researchers-arent-happy-about-the-guardrails-on-anthropics-fable/",
@@ -430,14 +420,14 @@
       "score": 45.771
     },
     {
-      "id": "ai-in-science-5-existential-questions-answered-ucb57w",
-      "title": "AI in science: 5 existential questions, answered",
-      "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
-      "sourceName": "MIT Tech Review",
-      "publishedAt": "2026-12-22T10:00:00.000Z",
-      "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Ba",
+      "id": "unusual-helpers-helicopter-tree-trimmers-and-railway-robots--3txbtw",
+      "title": "Unusual helpers: Helicopter tree trimmers and railway robots with chainsaws",
+      "url": "https://arstechnica.com/gadgets/2026/12/unusual-helpers-helicopter-tree-trimmers-and-railway-robots-with-chainsaws/",
+      "sourceName": "Ars Technica",
+      "publishedAt": "2026-12-22T20:54:28.000Z",
+      "summary": "Who cuts it better: Japan's dual-arm robots or helicopters with circular saws?",
       "category": "Robotics",
-      "score": 45.264
+      "score": 45.478
     },
     {
       "id": "ai-on-artificial-intelligence-open-network-35szny",
@@ -448,6 +438,16 @@
       "summary": "",
       "category": "AI",
       "score": 45.182
+    },
+    {
+      "id": "ai-in-science-5-existential-questions-answered-ucb57w",
+      "title": "AI in science: 5 existential questions, answered",
+      "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+      "sourceName": "MIT Tech Review",
+      "publishedAt": "2026-12-22T10:00:00.000Z",
+      "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Ba",
+      "category": "Robotics",
+      "score": 44.975
     },
     {
       "id": "drone-swarm-talks-like-dolphins-to-hide-military-comms-while-o3cbwl",
@@ -477,7 +477,7 @@
       "publishedAt": "2026-12-21T19:26:41.000Z",
       "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hy",
       "category": "AI",
-      "score": 44.672
+      "score": 44.458
     },
     {
       "id": "70-of-our-most-helpful-tips-and-prompts-of-2026-dy0yd0",
@@ -487,7 +487,7 @@
       "publishedAt": "2026-12-21T16:00:00.000Z",
       "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
       "category": "AI",
-      "score": 44.556
+      "score": 44.357
     },
     {
       "id": "if-you-are-still-calling-ai-artificial-intelligence-you-are--isxrjv",
@@ -777,7 +777,7 @@
       "publishedAt": "2026-12-16T16:00:00.000Z",
       "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
       "category": "AI",
-      "score": 43.128
+      "score": 43.111
     },
     {
       "id": "how-gemini-4-is-helping-scientists-accelerate-their-research-wx5dbh",
@@ -787,7 +787,7 @@
       "publishedAt": "2026-12-15T17:30:00.000Z",
       "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
       "category": "AI",
-      "score": 43.08
+      "score": 43.07
     },
     {
       "id": "try-your-google-ai-ultra-plan-in-eligible-coding-agents-mit698",
@@ -1200,14 +1200,14 @@
       "score": 40.437
     },
     {
-      "id": "backdoor-in-upstream-anacron-since-dec-2025-i50wmg",
-      "title": "Backdoor in upstream anacron since Dec 2025",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+      "id": "what-s-new-in-ruby-4-1-dr0q0s",
+      "title": "What's New in Ruby 4.1",
+      "url": "https://nithinbekal.com/posts/ruby-4-1/",
       "sourceName": "Hacker News",
-      "publishedAt": "2026-12-24T19:48:05Z",
+      "publishedAt": "2026-12-25T02:58:54Z",
       "summary": "",
       "category": "Tech",
-      "score": 19.615
+      "score": 19.431
     }
   ]
 }
