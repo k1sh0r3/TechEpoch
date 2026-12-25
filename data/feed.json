@@ -1,12 +1,11 @@
 {
-  "updatedAt": "2026-12-25T05:09:27.618Z",
+  "updatedAt": "2026-12-25T13:19:18.873Z",
   "totalItems": 120,
   "categories": {
-    "AI": 62,
+    "AI": 60,
     "Robotics": 19,
-    "Machine Learning": 6,
-    "Research": 32,
-    "Tech": 1
+    "Machine Learning": 5,
+    "Research": 36
   },
   "items": [
     {
@@ -300,16 +299,6 @@
       "score": 51.328
     },
     {
-      "id": "open-source-30-mb-go-alternative-to-openai-skydive-btxgn9",
-      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
-      "url": "https://github.com/web-casa/divemakeup",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-18T05:30:04Z",
-      "summary": "",
-      "category": "AI",
-      "score": 51.134
-    },
-    {
       "id": "anthropic-is-becoming-one-of-the-greatest-threats-to-scienti-6mvtra",
       "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
       "url": "https://twitter.com/mark_k/status/2134189805395120497",
@@ -367,7 +356,7 @@
       "publishedAt": "2026-12-24T10:00:00.000Z",
       "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Clau",
       "category": "AI",
-      "score": 48.367
+      "score": 47.528
     },
     {
       "id": "mom-sues-google-says-gemini-urged-teen-daughter-to-run-away-j5ywuc",
@@ -387,17 +376,7 @@
       "publishedAt": "2026-12-23T21:00:50.000Z",
       "summary": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.",
       "category": "Robotics",
-      "score": 47.095
-    },
-    {
-      "id": "we-found-the-crypto-wallets-used-to-funnel-hundreds-of-milli-npyjay",
-      "title": "We found the crypto wallets used to funnel hundreds of millions to Trump and his sons",
-      "url": "https://arstechnica.com/tech-policy/2026/12/we-found-the-crypto-wallets-used-to-funnel-hundreds-of-millions-to-trump-and-his-sons/",
-      "sourceName": "Ars Technica",
-      "publishedAt": "2026-12-23T15:30:14.000Z",
-      "summary": "Artificial intelligence detected patterns across tens of thousands of transactions between dozens of accounts.",
-      "category": "AI",
-      "score": 46.651
+      "score": 46.455
     },
     {
       "id": "robots-build-solar-farms-as-us-solar-power-growth-faces-labo-1qmd99",
@@ -408,6 +387,16 @@
       "summary": "One robot can install 600 solar panels per day in tandem with a human coworker.",
       "category": "Robotics",
       "score": 46.415
+    },
+    {
+      "id": "we-found-the-crypto-wallets-used-to-funnel-hundreds-of-milli-npyjay",
+      "title": "We found the crypto wallets used to funnel hundreds of millions to Trump and his sons",
+      "url": "https://arstechnica.com/tech-policy/2026/12/we-found-the-crypto-wallets-used-to-funnel-hundreds-of-millions-to-trump-and-his-sons/",
+      "sourceName": "Ars Technica",
+      "publishedAt": "2026-12-23T15:30:14.000Z",
+      "summary": "Artificial intelligence detected patterns across tens of thousands of transactions between dozens of accounts.",
+      "category": "AI",
+      "score": 46.08
     },
     {
       "id": "cybersecurity-researchers-aren-t-happy-about-the-guardrails--1efk70",
@@ -440,16 +429,6 @@
       "score": 45.182
     },
     {
-      "id": "ai-in-science-5-existential-questions-answered-ucb57w",
-      "title": "AI in science: 5 existential questions, answered",
-      "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
-      "sourceName": "MIT Tech Review",
-      "publishedAt": "2026-12-22T10:00:00.000Z",
-      "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Ba",
-      "category": "Robotics",
-      "score": 44.975
-    },
-    {
       "id": "drone-swarm-talks-like-dolphins-to-hide-military-comms-while-o3cbwl",
       "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
       "url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
@@ -470,6 +449,16 @@
       "score": 44.876
     },
     {
+      "id": "ai-in-science-5-existential-questions-answered-ucb57w",
+      "title": "AI in science: 5 existential questions, answered",
+      "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+      "sourceName": "MIT Tech Review",
+      "publishedAt": "2026-12-22T10:00:00.000Z",
+      "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Ba",
+      "category": "Robotics",
+      "score": 44.666
+    },
+    {
       "id": "why-biologists-sense-an-ai-reckoning-ahead-byd27j",
       "title": "Why biologists sense an AI reckoning ahead",
       "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
@@ -487,7 +476,7 @@
       "publishedAt": "2026-12-21T16:00:00.000Z",
       "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
       "category": "AI",
-      "score": 44.357
+      "score": 44.145
     },
     {
       "id": "if-you-are-still-calling-ai-artificial-intelligence-you-are--isxrjv",
@@ -538,16 +527,6 @@
       "summary": "",
       "category": "Robotics",
       "score": 43.699
-    },
-    {
-      "id": "why-people-aren-t-always-on-board-with-longevity-research-hqotu0",
-      "title": "Why people aren’t always on board with longevity research",
-      "url": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/",
-      "sourceName": "MIT Tech Review",
-      "publishedAt": "2026-12-18T10:00:00.000Z",
-      "summary": "Picture the scene: A woman becomes acutely aware of the toll that aging is taking on her body. She’s losing work because of it. She wants to find a way to slow or potentially reverse some of the physical effects. Can you",
-      "category": "AI",
-      "score": 43.612
     },
     {
       "id": "quartz-has-acquired-intelligentsia-ai-an-artificial-intellig-gfmk84",
@@ -777,7 +756,7 @@
       "publishedAt": "2026-12-16T16:00:00.000Z",
       "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
       "category": "AI",
-      "score": 43.111
+      "score": 43.094
     },
     {
       "id": "how-gemini-4-is-helping-scientists-accelerate-their-research-wx5dbh",
@@ -787,7 +766,7 @@
       "publishedAt": "2026-12-15T17:30:00.000Z",
       "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
       "category": "AI",
-      "score": 43.07
+      "score": 43.059
     },
     {
       "id": "try-your-google-ai-ultra-plan-in-eligible-coding-agents-mit698",
@@ -797,7 +776,7 @@
       "publishedAt": "2026-12-09T22:30:00.000Z",
       "summary": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
       "category": "AI",
-      "score": 43.004
+      "score": 43.003
     },
     {
       "id": "see-what-worked-in-2026-before-you-plan-2027-with-ask-adviso-v7likl",
@@ -850,6 +829,226 @@
       "score": 41.63
     },
     {
+      "id": "rethinking-scene-graphs-in-the-foundation-model-era-from-vis-ji4ii5",
+      "title": "Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions",
+      "url": "http://arxiv.org/abs/2612.41457v1",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-24T18:59:57.000Z",
+      "summary": "Scene graphs were introduced to describe the objects in an image and the relations between them. Researchers have since extended them to environments observed from many viewpoints, to scenes that change over time, and to",
+      "category": "Research",
+      "score": 41.461
+    },
+    {
+      "id": "one-native-mllm-to-unify-streaming-spatial-reasoning-and-rec-vk7bfe",
+      "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+      "url": "http://arxiv.org/abs/2612.41456v1",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-24T18:59:56.000Z",
+      "summary": "Answering spatial questions about a video stream requires understanding its geometry, and recovering depth and camera pose makes this understanding explicit. Yet 3D reconstruction models only recover geometry without rea",
+      "category": "Research",
+      "score": 41.461
+    },
+    {
+      "id": "worldshop-training-free-scene-editing-for-interactive-world--64rs9k",
+      "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
+      "url": "http://arxiv.org/abs/2612.41455v1",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-24T18:59:54.000Z",
+      "summary": "Autoregressive world models turn a single reference image into an explorable environment, generating unseen content chunk by chunk as the user navigates. However, while these models allow users to control how a world is ",
+      "category": "Research",
+      "score": 41.461
+    },
+    {
+      "id": "wam-beats-vla-on-most-tasks-in-a-controlled-comparison-ldf54s",
+      "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+      "url": "http://arxiv.org/abs/2612.41454v1",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-24T18:59:52.000Z",
+      "summary": "Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled comparison built on",
+      "category": "Research",
+      "score": 41.461
+    },
+    {
+      "id": "streamfork-ultra-fast-parallel-streaming-video-reasoning-28ggo3",
+      "title": "StreamFork: Ultra-Fast Parallel Streaming Video Reasoning",
+      "url": "http://arxiv.org/abs/2612.41453v1",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-24T18:59:52.000Z",
+      "summary": "Streaming video assistants decide at every update whether to stay silent, record or reply, but replies are rare, so their cost is dominated by waiting. Common proactive designs call the answer generator for each waiting ",
+      "category": "Research",
+      "score": 41.461
+    },
+    {
+      "id": "rsibench-can-ai-agents-improve-their-own-harnesses-i7pt7l",
+      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "url": "http://arxiv.org/abs/2612.41450v1",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-24T18:59:37.000Z",
+      "summary": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedb",
+      "category": "Research",
+      "score": 41.461
+    },
+    {
+      "id": "rgbx-sr-rgb-guided-intrinsic-super-resolution-q8m4ba",
+      "title": "RGBX-SR: RGB-Guided Intrinsic Super-Resolution",
+      "url": "http://arxiv.org/abs/2612.41449v1",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-24T18:59:34.000Z",
+      "summary": "Intrinsic properties such as depth, surface normals, albedo, and irradiance support a range of vision and graphics tasks, yet existing prediction models often produce low-resolution outputs. We address the problem of ups",
+      "category": "Research",
+      "score": 41.461
+    },
+    {
+      "id": "motion-world-models-for-robot-control-k42uuq",
+      "title": "Motion World Models for Robot Control",
+      "url": "http://arxiv.org/abs/2612.41448v1",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-24T18:59:23.000Z",
+      "summary": "We introduce Motion World Models (MWMs), a framework for language-conditioned robot control that jointly predicts future RGB frames, dense pixel motion, and relative depth with RGB-only visual conditioning. MWMs adapt a ",
+      "category": "Research",
+      "score": 41.46
+    },
+    {
+      "id": "strongly-language-centric-causal-world-models-tvwzj8",
+      "title": "Strongly Language-Centric Causal World Models",
+      "url": "http://arxiv.org/abs/2612.41447v1",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-24T18:59:21.000Z",
+      "summary": "World models predict how a scene progresses given actions, instructions, or goals. Much of this progression can be effectively modeled in text, yet today's video world models mostly use language as a shallow prompt or a ",
+      "category": "Research",
+      "score": 41.46
+    },
+    {
+      "id": "pixrenderer-vae-free-streaming-generative-reference-renderin-hio7ka",
+      "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
+      "url": "http://arxiv.org/abs/2612.41443v1",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-24T18:59:08.000Z",
+      "summary": "Generative reference renderers turn the rough output of a game engine or simulator into photorealistic video. Interactive use asks for efficiency, since each chunk must appear with little delay, and for controllability, ",
+      "category": "Research",
+      "score": 41.46
+    },
+    {
+      "id": "can-video-models-retake-dynamic-scenes-from-extreme-viewpoin-r53jts",
+      "title": "Can Video Models Retake Dynamic Scenes from Extreme Viewpoints?",
+      "url": "http://arxiv.org/abs/2612.41441v1",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-24T18:58:34.000Z",
+      "summary": "Camera redirection aims to replay a monocular source video along a target trajectory. Recent video models generate plausible redirected videos, but evaluations miss clear failures. A generated video may ignore the trajec",
+      "category": "Research",
+      "score": 41.459
+    },
+    {
+      "id": "seasoned-place-benchmarking-spatial-understanding-for-season-trox6c",
+      "title": "Seasoned Place: Benchmarking Spatial Understanding for Seasoned Robots",
+      "url": "http://arxiv.org/abs/2612.41439v1",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-24T18:58:21.000Z",
+      "summary": "Robots that repeatedly operate in one place should become seasoned, learning how users' activities change object arrangements. Studying this ability requires long histories linking object states to the activities behind ",
+      "category": "Research",
+      "score": 41.458
+    },
+    {
+      "id": "rua-r1-scaling-reinforcement-learning-across-heterogeneous-s-s8moak",
+      "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
+      "url": "http://arxiv.org/abs/2612.41437v1",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-24T18:58:11.000Z",
+      "summary": "Recent advances in robot-use agents (RUAs) show that vision-language models can learn manipulation via online reinforcement learning (RL) without costly teacher demonstrations. Yet scaling tasks within a single simulator",
+      "category": "Research",
+      "score": 41.458
+    },
+    {
+      "id": "ramulus-a-multi-agent-system-for-sustained-research-from-fir-lt22ef",
+      "title": "Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure",
+      "url": "http://arxiv.org/abs/2612.41435v1",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-24T18:57:07.000Z",
+      "summary": "Hard research problems are solved over the long term. A question is posed, partial results accumulate over years, and the line of research ends only when the question is closed. Agents built on large language models can ",
+      "category": "Research",
+      "score": 41.456
+    },
+    {
+      "id": "prodigi-towards-generalized-dexterous-manipulation-with-agen-wh8uyz",
+      "title": "ProDigi: Towards Generalized Dexterous Manipulation with Agentic Policies",
+      "url": "http://arxiv.org/abs/2612.41434v1",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-24T18:57:01.000Z",
+      "summary": "Recent work shows that agents based on large language models can act as robot policies that plan movements and adapt them through visual feedback. These results use robots with parallel grippers, and it remains unclear w",
+      "category": "Research",
+      "score": 41.456
+    },
+    {
+      "id": "looped-weight-space-programming-llm-written-transformers-for-lv0sbu",
+      "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+      "url": "http://arxiv.org/abs/2612.41432v1",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-24T18:56:31.000Z",
+      "summary": "Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped tran",
+      "category": "Research",
+      "score": 41.455
+    },
+    {
+      "id": "auditing-llm-as-a-judge-biases-in-decision-models-bao6r9",
+      "title": "Auditing LLM-as-a-Judge Biases in Decision Models",
+      "url": "http://arxiv.org/abs/2612.41429v1",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-24T18:55:20.000Z",
+      "summary": "Recent decision models, or System One models, are LLMs trained to judge, which return each option's probability directly. Systems act when a probability crosses a threshold, so a cue that moves it changes the outcome. Ge",
+      "category": "Research",
+      "score": 41.453
+    },
+    {
+      "id": "mo-gepa-pareto-aware-multi-objective-search-in-reflective-te-wtit9d",
+      "title": "MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution",
+      "url": "http://arxiv.org/abs/2612.41428v1",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-24T18:55:17.000Z",
+      "summary": "Large language models are highly sensitive to prompt design, motivating reflective optimization methods that automate prompt refinement. Recent approaches such as GEPA use natural-language reflection to diagnose failures",
+      "category": "Research",
+      "score": 41.453
+    },
+    {
+      "id": "at-the-edge-of-medical-understanding-benchmark-for-predictio-p3hhvy",
+      "title": "At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases",
+      "url": "http://arxiv.org/abs/2612.41423v1",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-24T18:54:27.000Z",
+      "summary": "Every year, physicians publish thousands of case reports documenting clinical anomalies that extend current understandings of disease, diagnosis, and therapy. These community-curated signals about atypical patients could",
+      "category": "Research",
+      "score": 41.451
+    },
+    {
+      "id": "learning-to-trade-efficiently-with-financial-world-models-poai9k",
+      "title": "Learning to Trade Efficiently with Financial World Models",
+      "url": "http://arxiv.org/abs/2612.41421v1",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-24T18:52:48.000Z",
+      "summary": "Given a fixed compute budget, can learning to predict the world outperform directly learning to act in it? We investigate this question in financial markets, where decision-making decomposes into predicting market outcom",
+      "category": "Research",
+      "score": 41.448
+    },
+    {
+      "id": "optimal-last-iterate-rates-for-strongly-convex-stochastic-gr-kaijl",
+      "title": "Optimal Last-Iterate Rates for Strongly Convex Stochastic Gradient Descent",
+      "url": "http://arxiv.org/abs/2612.41420v1",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-24T18:52:35.000Z",
+      "summary": "We study the optimal anytime convergence rate of the last iterate of stochastic gradient descent for nonsmooth strongly convex functions with predetermined step sizes. We prove that the optimal dimension-free anytime rat",
+      "category": "Research",
+      "score": 41.448
+    },
+    {
+      "id": "videogear-do-video-generation-and-editing-models-obey-the-al-2t5vc4",
+      "title": "VideoGEAR: Do Video Generation and Editing Models Obey the Algebra of Their Instructions?",
+      "url": "http://arxiv.org/abs/2612.41416v1",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-24T18:50:09.000Z",
+      "summary": "Video generation and editing models now take text, reference images, and source videos as input, yet benchmarks still judge each output in isolation. Many instructions instead define a relation: a no-op should change not",
+      "category": "Research",
+      "score": 41.443
+    },
+    {
       "id": "show-hn-ml-news-hacker-news-for-machine-learning-related-con-ih2rqj",
       "title": "Show HN: ML News – Hacker News for machine learning related content",
       "url": "https://mlnews.fyi/",
@@ -860,14 +1059,84 @@
       "score": 41.436
     },
     {
-      "id": "lies-damned-lies-and-ai-benchmarks-b5rsfy",
-      "title": "Lies, Damned Lies, and AI Benchmarks",
-      "url": "https://hamel.dev/blog/posts/benchmarks/",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-18T08:44:07Z",
-      "summary": "",
-      "category": "Machine Learning",
-      "score": 41.009
+      "id": "geoplan-geometric-foundation-model-as-a-planner-z4mzzq",
+      "title": "GeoPlan: Geometric Foundation Model as a Planner",
+      "url": "http://arxiv.org/abs/2612.41410v1",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-24T18:44:36.000Z",
+      "summary": "We propose GeoPlan, a simple approach that directly adapts the geometric foundation model (GFM) VGGT-$Ω$ into an effective end-to-end planner. By reusing the GFM's cross-frame processing and camera-pose prediction capabi",
+      "category": "Research",
+      "score": 41.432
+    },
+    {
+      "id": "dacapo-unified-real-time-character-replacement-for-minute-sc-5hgaqv",
+      "title": "DaCapo: Unified Real-Time Character Replacement for Minute-Scale Videos",
+      "url": "http://arxiv.org/abs/2612.41409v1",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-24T18:44:24.000Z",
+      "summary": "Video character replacement swaps people in a source video for reference identities while preserving motion, lighting, bystanders, and lip sync. Existing methods typically operate on short clips of 5-10 s and struggle to",
+      "category": "Research",
+      "score": 41.432
+    },
+    {
+      "id": "finite-groups-have-no-nontrivial-periodic-automorphism-tower-nrs80t",
+      "title": "Finite Groups have no Nontrivial Periodic Automorphism Towers",
+      "url": "http://arxiv.org/abs/2612.41408v1",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-24T18:43:56.000Z",
+      "summary": "We show that, up to isomorphism, the automorphism tower $\\mathrm{Aut}^n(G)$ of a finite group $G$ cannot be periodic unless it is constant. This answers a question of Simon Thomas in the negative. In other words, if the ",
+      "category": "Research",
+      "score": 41.431
+    },
+    {
+      "id": "memory-in-the-last-place-stored-records-for-coding-agents-wi-vqs4la",
+      "title": "Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss",
+      "url": "http://arxiv.org/abs/2612.41406v1",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-24T18:43:14.000Z",
+      "summary": "Large language model (LLM) coding agents retrieve records of earlier issues as memory. An unsuitable record can make an agent fail tasks it would solve alone. For agents with memory, known guarantees hold in expectation ",
+      "category": "Research",
+      "score": 41.43
+    },
+    {
+      "id": "discriminative-flow-matching-a-teacher-guided-feature-regula-t3gbzw",
+      "title": "Discriminative Flow Matching: A Teacher-Guided Feature Regularize",
+      "url": "http://arxiv.org/abs/2612.41405v1",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-24T18:42:00.000Z",
+      "summary": "We investigate whether a teacher-guided latent vector field can serve as a feature-space regularizer for discriminative visual representation learning. We introduce Discriminative Flow Matching (DFM), pairing a strongly ",
+      "category": "Research",
+      "score": 41.428
+    },
+    {
+      "id": "distance-based-feature-selection-for-microrna-cancer-classif-fan15l",
+      "title": "Distance based feature selection for microRNA-cancer classification",
+      "url": "http://arxiv.org/abs/2612.41404v1",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-24T18:41:13.000Z",
+      "summary": "MicroRNA (miRNA) expression profiles are of interest as potential cancer biomarkers, but the large number of measured miRNAs and the need to consider combinations of features make informative panel selection challenging.",
+      "category": "Research",
+      "score": 41.426
+    },
+    {
+      "id": "improved-analysis-of-stein-variational-gradient-descent-79ooqk",
+      "title": "Improved Analysis of Stein Variational Gradient Descent",
+      "url": "http://arxiv.org/abs/2612.41400v1",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-24T18:38:45.000Z",
+      "summary": "Stein Variational Gradient Descent (SVGD) is a particle-based variational inference method that transports a collection of particles toward a target distribution through deterministic interacting updates. Existing conver",
+      "category": "Research",
+      "score": 41.421
+    },
+    {
+      "id": "cross-carrier-composition-attacks-a-novel-attack-surface-in--f07ud2",
+      "title": "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses",
+      "url": "http://arxiv.org/abs/2612.41397v1",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-24T18:37:23.000Z",
+      "summary": "A pluggable LLM agent harness extends its capabilities with third-party components from different carriers, namely skills, memory, and MCP tools. Prior work has proposed defenses for such components, but most apply to a ",
+      "category": "Research",
+      "score": 41.419
     },
     {
       "id": "mixture-of-loops-transformer-lbgjch",
@@ -938,276 +1207,6 @@
       "summary": "We asked two teams of AI agents to tighten the ground-state energy bound for the 76-orbital model of nitrogenase's iron-molybdenum cofactor (FeMoCo). Although the exact energy is unknown, each trial wavefunction gives a ",
       "category": "Research",
       "score": 40.496
-    },
-    {
-      "id": "egouniverse-unified-egocentric-world-modeling-via-video-like-kp4vrm",
-      "title": "EgoUniVerse: Unified Egocentric World Modeling via Video-Like Embodied Representations",
-      "url": "http://arxiv.org/abs/2612.37754v1",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-22T18:59:59.000Z",
-      "summary": "In an egocentric video, the wearer's motion shapes both the camera trajectory and the visual observations, inherently coupling video, camera, and full-body motion. We present EgoUniVerse, a unified egocentric world model",
-      "category": "Research",
-      "score": 40.494
-    },
-    {
-      "id": "convnets-beat-transformers-in-parameter-matched-looped-visio-i9a6r2",
-      "title": "ConvNets Beat Transformers in Parameter-Matched Looped Vision Models",
-      "url": "http://arxiv.org/abs/2612.37755v1",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-22T18:59:59.000Z",
-      "summary": "Do looped vision models need self-attention? No. One of the longstanding limitations of convolution is its local receptive field. While global self-attention allows distant parts of an image to interact in a single layer",
-      "category": "Research",
-      "score": 40.494
-    },
-    {
-      "id": "timestamp-leakage-in-flow-based-intrusion-detection-datasets-fu0j5t",
-      "title": "Timestamp Leakage in Flow-Based Intrusion Detection Datasets: Root Cause, Prevalence, and Impact",
-      "url": "http://arxiv.org/abs/2612.39747v1",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-23T18:54:28.000Z",
-      "summary": "Flow-based intrusion detection datasets are usually cleaned by dropping identifiers and the timestamp column. We show that this does not remove capture time, and measure what the remaining time does to detection results.",
-      "category": "Research",
-      "score": 40.493
-    },
-    {
-      "id": "belief-in-hand-purely-tactile-object-reorientation-from-unkn-1x7408",
-      "title": "Belief in Hand: Purely Tactile Object Reorientation from Unknown Initial Poses",
-      "url": "http://arxiv.org/abs/2612.39744v1",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-23T18:53:43.000Z",
-      "summary": "We study purely tactile, goal-conditioned in-hand reorientation: a multi-fingered robotic hand manipulates an object to a desired goal pose using only joint position and torque measurements, without vision. Unlike prior ",
-      "category": "Research",
-      "score": 40.492
-    },
-    {
-      "id": "desa-delivered-energy-spectral-allocation-for-merging-reinfo-i62di",
-      "title": "DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts",
-      "url": "http://arxiv.org/abs/2612.39741v1",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-23T18:53:21.000Z",
-      "summary": "Model merging provides a practical way to combine multiple experts into a single model without retraining or increasing inference cost. However, existing merging methods are largely developed for supervised fine-tuning a",
-      "category": "Research",
-      "score": 40.491
-    },
-    {
-      "id": "album-asset-localization-by-unified-matching-vzyexa",
-      "title": "ALBUM: Asset Localization By Unified Matching",
-      "url": "http://arxiv.org/abs/2612.39740v1",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-23T18:52:55.000Z",
-      "summary": "We introduce ALBUM, a feed-forward model for instance-level geometric reconstruction from multi-view RGB images, point prompts, and an asset library. Each reconstructed object is represented by a library asset placed in ",
-      "category": "Research",
-      "score": 40.491
-    },
-    {
-      "id": "the-harness-one-agent-harness-for-anything-that-acts-timvgh",
-      "title": "The Harness: One Agent Harness for Anything that Acts",
-      "url": "http://arxiv.org/abs/2612.39739v1",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-23T18:52:51.000Z",
-      "summary": "Agents that act from pixels, whether they move a robot arm or operate desktop applications, are usually built around one model in one role: a trained action model maps observations to actions, or a foundation model is as",
-      "category": "Research",
-      "score": 40.491
-    },
-    {
-      "id": "code2object-benchmarking-and-harnessing-agentic-3d-code-gene-qs7yvr",
-      "title": "Code2Object : Benchmarking and Harnessing Agentic 3D Code Generation",
-      "url": "http://arxiv.org/abs/2612.39734v1",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-23T18:50:51.000Z",
-      "summary": "Frontier MLLMs excel at structured mechanical CAD modeling, yet how well they transcribe arbitrary, in-the-wild 3D objects into artist-grade procedural code remains unclear. To bridge this gap, we introduce Code2Object a",
-      "category": "Research",
-      "score": 40.488
-    },
-    {
-      "id": "characterizing-and-optimizing-llm-serving-on-chiplet-gpus-vja60j",
-      "title": "Characterizing and Optimizing LLM Serving on Chiplet GPUs",
-      "url": "http://arxiv.org/abs/2612.39729v1",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-23T18:48:25.000Z",
-      "summary": "The transition from monolithic to chiplet-based GPUs challenges conventional LLM serving optimizations. Modern serving systems overlook physically distributed compute, memory, and I/O resources, causing performance anoma",
-      "category": "Research",
-      "score": 40.484
-    },
-    {
-      "id": "a-harness-for-evaluating-coding-agents-that-build-surrogate--ikhwoz",
-      "title": "A harness for evaluating coding agents that build surrogate models",
-      "url": "http://arxiv.org/abs/2612.39727v1",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-23T18:47:43.000Z",
-      "summary": "Common engineering tasks, such as optimization and uncertainty quantification, require a large number of forward model solves and are often infeasible for expensive simulators. Approximating these simulators with machine",
-      "category": "Research",
-      "score": 40.483
-    },
-    {
-      "id": "axisymmetry-informed-neural-operators-yzjjyx",
-      "title": "Axisymmetry-informed Neural Operators",
-      "url": "http://arxiv.org/abs/2612.39725v1",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-23T18:46:55.000Z",
-      "summary": "Spherical neural operators have advanced operator learning on the sphere by exploiting group symmetries, with equivariance and invariance providing powerful inductive biases. However, such transformation laws are limited",
-      "category": "Research",
-      "score": 40.481
-    },
-    {
-      "id": "marlin-recurrent-kv-memory-for-looped-language-models-1lv5d5",
-      "title": "Marlin: Recurrent KV Memory for Looped Language Models",
-      "url": "http://arxiv.org/abs/2612.39723v1",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-23T18:46:32.000Z",
-      "summary": "Pretrained looped language models reuse shared Transformer blocks per token, but achieve 0.0% accuracy on unseen zero-leakage two-hop queries without chain-of-thought (CoT). This failure stems from two bottlenecks. Hidde",
-      "category": "Research",
-      "score": 40.481
-    },
-    {
-      "id": "differentiable-evolution-of-agile-agents-bxfzds",
-      "title": "Differentiable evolution of agile agents",
-      "url": "http://arxiv.org/abs/2612.39717v1",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-23T18:43:16.000Z",
-      "summary": "It is usually much easier to compute meaningful policy gradients than meaningful design gradients, especially in jointed rigid bodies that move quickly and gracefully on land. Whereas soft bodies without bones and joints",
-      "category": "Research",
-      "score": 40.476
-    },
-    {
-      "id": "auditing-language-models-trained-to-deny-their-behaviors-wha-k7f6aj",
-      "title": "Auditing language models trained to deny their behaviors: What statement likelihoods reveal",
-      "url": "http://arxiv.org/abs/2612.39708v1",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-23T18:37:52.000Z",
-      "summary": "Developers and auditors need to detect behaviors that language models were trained to deny. Current auditing techniques typically require either prompting the model to generate revealing text or accessing its internal ac",
-      "category": "Research",
-      "score": 40.467
-    },
-    {
-      "id": "deriving-communication-navigation-and-surveillance-requireme-543tzr",
-      "title": "Deriving communication, navigation, and surveillance requirements from a loss-of-separation target: mixed-variable level-set estimation for decentralised UAV separation assurance",
-      "url": "http://arxiv.org/abs/2612.39707v1",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-23T18:37:43.000Z",
-      "summary": "Decentralised separation assurance for uncrewed aerial vehicles (UAVs) relies on communication, navigation, and surveillance (CNS) systems to provide the state information used by conflict detection and resolution (CDR).",
-      "category": "Research",
-      "score": 40.467
-    },
-    {
-      "id": "editrl-adapting-coding-agents-to-proprietary-code-with-stati-nfc89p",
-      "title": "EditRL: Adapting Coding Agents to Proprietary Code with Static Analysis and Execution Feedback",
-      "url": "http://arxiv.org/abs/2612.39703v1",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-23T18:36:21.000Z",
-      "summary": "Reinforcement learning (RL) with execution feedback has improved coding agents on public benchmarks, where each task comes with a test. Such feedback could help agents adapt to languages and frameworks underrepresented i",
-      "category": "Research",
-      "score": 40.465
-    },
-    {
-      "id": "researchtree-measuring-the-research-horizon-of-language-mode-te0nds",
-      "title": "ResearchTree: Measuring the Research Horizon of Language Models",
-      "url": "http://arxiv.org/abs/2612.39702v1",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-23T18:35:56.000Z",
-      "summary": "How capable are language models at research? We measure how much of existing human research a model can reconstruct on its own, from a single step up to a whole paper. We introduce ResearchTree, which turns a research pa",
-      "category": "Research",
-      "score": 40.464
-    },
-    {
-      "id": "compact-spatiotemporal-representations-via-summary-tokens-fo-ymstah",
-      "title": "Compact Spatiotemporal Representations via Summary Tokens for Human Intracranial Recordings",
-      "url": "http://arxiv.org/abs/2612.39699v1",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-23T18:34:36.000Z",
-      "summary": "Intracranial EEG (iEEG) provides high-resolution measurements of human brain activity, but building models that transfer across subjects and tasks is complicated by irregular electrode placement and by downstream tasks t",
-      "category": "Research",
-      "score": 40.462
-    },
-    {
-      "id": "what-does-domain-knowledge-add-to-a-small-protein-language-m-oev1gq",
-      "title": "What Does Domain Knowledge Add to a Small Protein Language Model?",
-      "url": "http://arxiv.org/abs/2612.39698v1",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-23T18:34:03.000Z",
-      "summary": "Protein language models (pLMs) learn from sequences alone, while much of what is known about proteins is held in curated resources such as the Gene Ontology (GO) and UniProt. Adding such knowledge is common; what it adds",
-      "category": "Research",
-      "score": 40.461
-    },
-    {
-      "id": "session-master-kit-running-a-long-lived-autonomous-loop-p838hp",
-      "title": "Session Master Kit: Running a Long-Lived Autonomous Loop",
-      "url": "http://arxiv.org/abs/2612.39690v1",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-23T18:30:34.000Z",
-      "summary": "Coding agents based on large language models (LLMs) can work for hours, but a session ends or is summarized when its context window is full, and every later request processes the text in the window again. This paper pres",
-      "category": "Research",
-      "score": 40.456
-    },
-    {
-      "id": "gradient-descent-is-optimal-for-nonconvex-optimization-when--1v6cpi",
-      "title": "Gradient Descent is Optimal for Nonconvex Optimization when $d \\geq 7$",
-      "url": "http://arxiv.org/abs/2612.39689v1",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-23T18:30:30.000Z",
-      "summary": "We study the first-order query complexity of finding an $\\varepsilon$-stationary point of an unconstrained nonconvex function with a $β$-Hölder continuous gradient. For $β=1$ and $d=7$, we prove that any randomized algor",
-      "category": "Research",
-      "score": 40.456
-    },
-    {
-      "id": "the-hidden-cost-of-telling-a-retrieval-augmented-model-its-o-vehwn9",
-      "title": "The Hidden Cost of Telling a Retrieval-Augmented Model Its Own Answer",
-      "url": "http://arxiv.org/abs/2612.39682v1",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-23T18:28:40.000Z",
-      "summary": "Retrieval-augmented models can be steered to a wrong answer by poisoned passages. Recent defences resist this by drawing on what the model knows without retrieval, most simply by stating its closed-book answer in the pro",
-      "category": "Research",
-      "score": 40.453
-    },
-    {
-      "id": "learning-efficient-linguistic-protocols-for-agent-communicat-2fibmt",
-      "title": "Learning Efficient Linguistic Protocols for Agent Communication",
-      "url": "http://arxiv.org/abs/2612.39676v1",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-23T18:26:43.000Z",
-      "summary": "Large language model (LLM) agents often exchange verbose and redundant messages, incurring substantial computational overhead. Yet shorter messages can impose greater reasoning demands on their recipients, and messages o",
-      "category": "Research",
-      "score": 40.45
-    },
-    {
-      "id": "tricyclejepa-committing-skeleton-tokens-to-a-recurrent-tri-m-rz8nys",
-      "title": "TriCycleJEPA: Committing Skeleton Tokens to a Recurrent Tri-Modal Human State",
-      "url": "http://arxiv.org/abs/2612.39669v1",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-23T18:20:44.000Z",
-      "summary": "Autoregressive skeleton models unify 3-D pose estimation, forecasting and in-betweening through discrete code generation. We present TriCycleJEPA, which couples code commitment with a recurrent human state trained by tri",
-      "category": "Research",
-      "score": 40.441
-    },
-    {
-      "id": "wsdm-cup-writing-agents-for-community-notes-4p9d0u",
-      "title": "WSDM Cup: Writing Agents for Community Notes",
-      "url": "http://arxiv.org/abs/2612.39668v1",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-23T18:20:43.000Z",
-      "summary": "Community Notes is a crowd-sourced fact-checking system that allows contributors to annotate misleading information without relying on centralized editorial control. Following launch on X, platforms including Facebook, I",
-      "category": "Research",
-      "score": 40.441
-    },
-    {
-      "id": "accuracy-is-stable-answers-are-not-characterizing-and-harnes-fp8le7",
-      "title": "Accuracy Is Stable, Answers Are Not: Characterizing and Harnessing LLM Answer (In)stability",
-      "url": "http://arxiv.org/abs/2612.39664v1",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-23T18:18:18.000Z",
-      "summary": "LLMs are commonly evaluated using a single accuracy score, yet under non-greedy decoding an LLM can return different answers to the same question, even with the prompt and decoding configuration held fixed. We study this",
-      "category": "Research",
-      "score": 40.437
-    },
-    {
-      "id": "what-s-new-in-ruby-4-1-dr0q0s",
-      "title": "What's New in Ruby 4.1",
-      "url": "https://nithinbekal.com/posts/ruby-4-1/",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-25T02:58:54Z",
-      "summary": "",
-      "category": "Tech",
-      "score": 19.431
     }
   ]
 }
