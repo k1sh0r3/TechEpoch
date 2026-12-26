@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-25T22:36:05.608Z",
+  "updatedAt": "2026-12-26T05:07:55.027Z",
   "totalItems": 120,
   "categories": {
-    "AI": 54,
+    "AI": 55,
     "Robotics": 18,
-    "Machine Learning": 5,
+    "Machine Learning": 6,
     "Research": 36,
-    "Tech": 7
+    "Tech": 5
   },
   "items": [
     {
@@ -120,6 +120,16 @@
       "score": 52.534
     },
     {
+      "id": "evil-attractor-states-in-llms-h6d8q3",
+      "title": "Evil Attractor States in LLMs",
+      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-25T23:17:07Z",
+      "summary": "",
+      "category": "AI",
+      "score": 52.253
+    },
+    {
       "id": "deepseek-prices-may-be-causing-anthropic-to-influence-govern-9vvewk",
       "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
       "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
@@ -180,6 +190,16 @@
       "score": 52.069
     },
     {
+      "id": "anthropic-employee-confirms-opus-5-6-s-paranoia-about-rules--vub9j5",
+      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-25T19:58:31Z",
+      "summary": "",
+      "category": "AI",
+      "score": 52.056
+    },
+    {
       "id": "openai-has-banned-composing-music-in-codex-15oia2",
       "title": "OpenAI has banned composing music in Codex",
       "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
@@ -208,16 +228,6 @@
       "summary": "",
       "category": "AI",
       "score": 51.888
-    },
-    {
-      "id": "three-bugs-in-anthropic-s-verified-rattle-parser-9o8per",
-      "title": "Three bugs in Anthropic's verified Rattle parser",
-      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-18T23:17:24Z",
-      "summary": "",
-      "category": "AI",
-      "score": 51.866
     },
     {
       "id": "anthropic-s-crypto-notes-y5z737",
@@ -310,16 +320,6 @@
       "score": 48.446
     },
     {
-      "id": "ai-is-giving-people-an-extreme-case-of-future-shock-y0w614",
-      "title": "AI is giving people an extreme case of future shock",
-      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
-      "sourceName": "MIT Tech Review",
-      "publishedAt": "2026-12-24T10:00:00.000Z",
-      "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Clau",
-      "category": "AI",
-      "score": 46.732
-    },
-    {
       "id": "robots-build-solar-farms-as-us-solar-power-growth-faces-labo-1qmd99",
       "title": "Robots build solar farms as US solar power growth faces labor shortage",
       "url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
@@ -330,14 +330,14 @@
       "score": 46.415
     },
     {
-      "id": "facing-congressional-inquiries-spacex-details-its-restrictio-qj6dmy",
-      "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
-      "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
-      "sourceName": "Ars Technica",
-      "publishedAt": "2026-12-23T21:00:50.000Z",
-      "summary": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.",
-      "category": "Robotics",
-      "score": 45.847
+      "id": "ai-is-giving-people-an-extreme-case-of-future-shock-y0w614",
+      "title": "AI is giving people an extreme case of future shock",
+      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "sourceName": "MIT Tech Review",
+      "publishedAt": "2026-12-24T10:00:00.000Z",
+      "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Clau",
+      "category": "AI",
+      "score": 46.257
     },
     {
       "id": "cybersecurity-researchers-aren-t-happy-about-the-guardrails--1efk70",
@@ -350,14 +350,14 @@
       "score": 45.771
     },
     {
-      "id": "we-found-the-crypto-wallets-used-to-funnel-hundreds-of-milli-npyjay",
-      "title": "We found the crypto wallets used to funnel hundreds of millions to Trump and his sons",
-      "url": "https://arstechnica.com/tech-policy/2026/12/we-found-the-crypto-wallets-used-to-funnel-hundreds-of-millions-to-trump-and-his-sons/",
+      "id": "facing-congressional-inquiries-spacex-details-its-restrictio-qj6dmy",
+      "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
+      "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
       "sourceName": "Ars Technica",
-      "publishedAt": "2026-12-23T15:30:14.000Z",
-      "summary": "Artificial intelligence detected patterns across tens of thousands of transactions between dozens of accounts.",
-      "category": "AI",
-      "score": 45.539
+      "publishedAt": "2026-12-23T21:00:50.000Z",
+      "summary": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.",
+      "category": "Robotics",
+      "score": 45.485
     },
     {
       "id": "unusual-helpers-helicopter-tree-trimmers-and-railway-robots--3txbtw",
@@ -368,6 +368,16 @@
       "summary": "Who cuts it better: Japan's dual-arm robots or helicopters with circular saws?",
       "category": "Robotics",
       "score": 45.478
+    },
+    {
+      "id": "we-found-the-crypto-wallets-used-to-funnel-hundreds-of-milli-npyjay",
+      "title": "We found the crypto wallets used to funnel hundreds of millions to Trump and his sons",
+      "url": "https://arstechnica.com/tech-policy/2026/12/we-found-the-crypto-wallets-used-to-funnel-hundreds-of-millions-to-trump-and-his-sons/",
+      "sourceName": "Ars Technica",
+      "publishedAt": "2026-12-23T15:30:14.000Z",
+      "summary": "Artificial intelligence detected patterns across tens of thousands of transactions between dozens of accounts.",
+      "category": "AI",
+      "score": 45.216
     },
     {
       "id": "ai-on-artificial-intelligence-open-network-35szny",
@@ -397,7 +407,7 @@
       "publishedAt": "2026-12-22T10:00:00.000Z",
       "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Ba",
       "category": "Robotics",
-      "score": 44.373
+      "score": 44.198
     },
     {
       "id": "70-of-our-most-helpful-tips-and-prompts-of-2026-dy0yd0",
@@ -407,7 +417,7 @@
       "publishedAt": "2026-12-21T16:00:00.000Z",
       "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
       "category": "AI",
-      "score": 43.944
+      "score": 43.824
     },
     {
       "id": "if-you-are-still-calling-ai-artificial-intelligence-you-are--isxrjv",
@@ -687,7 +697,7 @@
       "publishedAt": "2026-12-16T16:00:00.000Z",
       "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
       "category": "AI",
-      "score": 43.077
+      "score": 43.068
     },
     {
       "id": "how-gemini-4-is-helping-scientists-accelerate-their-research-wx5dbh",
@@ -697,7 +707,7 @@
       "publishedAt": "2026-12-15T17:30:00.000Z",
       "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
       "category": "AI",
-      "score": 43.048
+      "score": 43.042
     },
     {
       "id": "try-your-google-ai-ultra-plan-in-eligible-coding-agents-mit698",
@@ -707,7 +717,7 @@
       "publishedAt": "2026-12-09T22:30:00.000Z",
       "summary": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
       "category": "AI",
-      "score": 43.003
+      "score": 43.002
     },
     {
       "id": "see-what-worked-in-2026-before-you-plan-2027-with-ask-adviso-v7likl",
@@ -730,16 +740,6 @@
       "score": 43
     },
     {
-      "id": "inference-cooperative-c22lbw",
-      "title": "Inference Cooperative",
-      "url": "https://docs.inference.coop/",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-25T15:49:54Z",
-      "summary": "",
-      "category": "Machine Learning",
-      "score": 42.326
-    },
-    {
       "id": "inference-engineering-for-decision-models-mxzig3",
       "title": "Inference engineering for decision models",
       "url": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
@@ -750,6 +750,16 @@
       "score": 42.094
     },
     {
+      "id": "hardening-neural-networks-for-space-mwpad9",
+      "title": "Hardening Neural Networks for Space",
+      "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-26T00:19:57Z",
+      "summary": "",
+      "category": "Machine Learning",
+      "score": 41.686
+    },
+    {
       "id": "neon-vs-opus-we-measured-what-benchmarks-can-t-tell-you-vl8zll",
       "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
       "url": "https://devin.ai/blog/neon-vs-opus",
@@ -758,6 +768,16 @@
       "summary": "",
       "category": "Machine Learning",
       "score": 41.63
+    },
+    {
+      "id": "inference-cooperative-c22lbw",
+      "title": "Inference Cooperative",
+      "url": "https://docs.inference.coop/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-25T15:49:54Z",
+      "summary": "",
+      "category": "Machine Learning",
+      "score": 41.574
     },
     {
       "id": "show-hn-ml-news-hacker-news-for-machine-learning-related-con-ih2rqj",
@@ -1140,16 +1160,6 @@
       "score": 40.466
     },
     {
-      "id": "freenet-1-0-sstl7o",
-      "title": "Freenet 1.0",
-      "url": "https://freenet.org/about/news/freenet-1-0/",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-25T18:01:56Z",
-      "summary": "",
-      "category": "Tech",
-      "score": 19.962
-    },
-    {
       "id": "jev-1-16-lvs0hl",
       "title": "Jev 1.16",
       "url": "https://typesafe.ai/blog/jev-1-16",
@@ -1158,26 +1168,6 @@
       "summary": "",
       "category": "Tech",
       "score": 19.51
-    },
-    {
-      "id": "found-a-backdoor-on-my-nixos-laptop-16eixm",
-      "title": "Found a backdoor on my NixOS laptop",
-      "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-25T14:59:10Z",
-      "summary": "",
-      "category": "Tech",
-      "score": 19.497
-    },
-    {
-      "id": "hy4-1-flash-xvtopi",
-      "title": "Hy4.1 Flash",
-      "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-25T19:50:33Z",
-      "summary": "",
-      "category": "Tech",
-      "score": 19.445
     },
     {
       "id": "visualize-open-source-skill-to-visualize-anything-h94r3g",
@@ -1190,24 +1180,34 @@
       "score": 19.401
     },
     {
-      "id": "daedlock-hyperbox-hyper-fast-email-client-linux-macos-and-wi-3ropfb",
-      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
-      "url": "https://github.com/daedlock/hyperbox",
+      "id": "freenet-1-0-sstl7o",
+      "title": "Freenet 1.0",
+      "url": "https://freenet.org/about/news/freenet-1-0/",
       "sourceName": "Hacker News",
-      "publishedAt": "2026-12-25T20:26:59Z",
+      "publishedAt": "2026-12-25T18:01:56Z",
       "summary": "",
       "category": "Tech",
-      "score": 19.39
+      "score": 19.29
     },
     {
-      "id": "i-built-a-ruby-compiler-cpxljh",
-      "title": "I Built a Ruby Compiler",
-      "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+      "id": "dolphin-progress-release-2612-rjyqk1",
+      "title": "Dolphin Progress Release 2612",
+      "url": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/",
       "sourceName": "Hacker News",
-      "publishedAt": "2026-12-25T20:05:39Z",
+      "publishedAt": "2026-12-26T00:37:41Z",
       "summary": "",
       "category": "Tech",
-      "score": 19.364
+      "score": 19.223
+    },
+    {
+      "id": "ten-years-of-indie-hacking-killed-by-ai-55cbfm",
+      "title": "Ten years of indie hacking, killed by AI",
+      "url": "https://www.coryzue.com/writing/the-end-of-an-era/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-26T04:40:48Z",
+      "summary": "",
+      "category": "Tech",
+      "score": 19.004
     }
   ]
 }
