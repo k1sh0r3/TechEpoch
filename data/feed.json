@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-26T21:31:49.885Z",
+  "updatedAt": "2026-12-27T04:55:17.732Z",
   "totalItems": 120,
   "categories": {
-    "AI": 54,
+    "AI": 53,
     "Robotics": 18,
     "Machine Learning": 5,
     "Research": 36,
-    "Tech": 7
+    "Tech": 8
   },
   "items": [
     {
@@ -170,16 +170,6 @@
       "score": 52.078
     },
     {
-      "id": "claudnt-a-chatbot-that-refuses-every-request-92oic3",
-      "title": "Claudnt: A chatbot that refuses every request",
-      "url": "https://www.daniellitt.com/research-preview/",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-20T02:16:33Z",
-      "summary": "",
-      "category": "AI",
-      "score": 52.069
-    },
-    {
       "id": "anthropic-employee-confirms-opus-5-6-s-paranoia-about-rules--vub9j5",
       "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
       "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
@@ -340,16 +330,6 @@
       "score": 45.478
     },
     {
-      "id": "ai-is-giving-people-an-extreme-case-of-future-shock-y0w614",
-      "title": "AI is giving people an extreme case of future shock",
-      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
-      "sourceName": "MIT Tech Review",
-      "publishedAt": "2026-12-24T10:00:00.000Z",
-      "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Clau",
-      "category": "AI",
-      "score": 45.315
-    },
-    {
       "id": "ai-on-artificial-intelligence-open-network-35szny",
       "title": "AI•ON: Artificial Intelligence Open Network",
       "url": "http://ai-on.org/",
@@ -360,6 +340,16 @@
       "score": 45.182
     },
     {
+      "id": "ai-is-giving-people-an-extreme-case-of-future-shock-y0w614",
+      "title": "AI is giving people an extreme case of future shock",
+      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "sourceName": "MIT Tech Review",
+      "publishedAt": "2026-12-24T10:00:00.000Z",
+      "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Clau",
+      "category": "AI",
+      "score": 44.984
+    },
+    {
       "id": "facing-congressional-inquiries-spacex-details-its-restrictio-qj6dmy",
       "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
       "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
@@ -367,17 +357,7 @@
       "publishedAt": "2026-12-23T21:00:50.000Z",
       "summary": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.",
       "category": "Robotics",
-      "score": 44.766
-    },
-    {
-      "id": "we-found-the-crypto-wallets-used-to-funnel-hundreds-of-milli-npyjay",
-      "title": "We found the crypto wallets used to funnel hundreds of millions to Trump and his sons",
-      "url": "https://arstechnica.com/tech-policy/2026/12/we-found-the-crypto-wallets-used-to-funnel-hundreds-of-millions-to-trump-and-his-sons/",
-      "sourceName": "Ars Technica",
-      "publishedAt": "2026-12-23T15:30:14.000Z",
-      "summary": "Artificial intelligence detected patterns across tens of thousands of transactions between dozens of accounts.",
-      "category": "AI",
-      "score": 44.574
+      "score": 44.514
     },
     {
       "id": "why-biologists-sense-an-ai-reckoning-ahead-byd27j",
@@ -390,14 +370,14 @@
       "score": 44.458
     },
     {
-      "id": "ai-in-science-5-existential-questions-answered-ucb57w",
-      "title": "AI in science: 5 existential questions, answered",
-      "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
-      "sourceName": "MIT Tech Review",
-      "publishedAt": "2026-12-22T10:00:00.000Z",
-      "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Ba",
-      "category": "Robotics",
-      "score": 43.851
+      "id": "we-found-the-crypto-wallets-used-to-funnel-hundreds-of-milli-npyjay",
+      "title": "We found the crypto wallets used to funnel hundreds of millions to Trump and his sons",
+      "url": "https://arstechnica.com/tech-policy/2026/12/we-found-the-crypto-wallets-used-to-funnel-hundreds-of-millions-to-trump-and-his-sons/",
+      "sourceName": "Ars Technica",
+      "publishedAt": "2026-12-23T15:30:14.000Z",
+      "summary": "Artificial intelligence detected patterns across tens of thousands of transactions between dozens of accounts.",
+      "category": "AI",
+      "score": 44.35
     },
     {
       "id": "if-you-are-still-calling-ai-artificial-intelligence-you-are--isxrjv",
@@ -408,6 +388,16 @@
       "summary": "",
       "category": "AI",
       "score": 43.778
+    },
+    {
+      "id": "ai-in-science-5-existential-questions-answered-ucb57w",
+      "title": "AI in science: 5 existential questions, answered",
+      "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+      "sourceName": "MIT Tech Review",
+      "publishedAt": "2026-12-22T10:00:00.000Z",
+      "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Ba",
+      "category": "Robotics",
+      "score": 43.73
     },
     {
       "id": "what-is-ai-your-artificial-intelligence-questions-answered-v-dtnsyv",
@@ -487,7 +477,7 @@
       "publishedAt": "2026-12-21T16:00:00.000Z",
       "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
       "category": "AI",
-      "score": 43.585
+      "score": 43.502
     },
     {
       "id": "which-jobs-will-ai-artificial-intelligence-kill-f8du5g",
@@ -687,7 +677,7 @@
       "publishedAt": "2026-12-16T16:00:00.000Z",
       "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
       "category": "AI",
-      "score": 43.048
+      "score": 43.041
     },
     {
       "id": "how-gemini-4-is-helping-scientists-accelerate-their-research-wx5dbh",
@@ -697,7 +687,7 @@
       "publishedAt": "2026-12-15T17:30:00.000Z",
       "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
       "category": "AI",
-      "score": 43.03
+      "score": 43.026
     },
     {
       "id": "try-your-google-ai-ultra-plan-in-eligible-coding-agents-mit698",
@@ -707,7 +697,7 @@
       "publishedAt": "2026-12-09T22:30:00.000Z",
       "summary": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
       "category": "AI",
-      "score": 43.002
+      "score": 43.001
     },
     {
       "id": "see-what-worked-in-2026-before-you-plan-2027-with-ask-adviso-v7likl",
@@ -1140,16 +1130,6 @@
       "score": 38.77
     },
     {
-      "id": "frontier-ai-arrives-in-laptop-sized-open-models-approximatel-3aahoi",
-      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-26T16:19:19Z",
-      "summary": "",
-      "category": "Tech",
-      "score": 19.926
-    },
-    {
       "id": "if-using-opus-5-6-check-your-projects-and-skills-with-a-diff-7brzqc",
       "title": "If using Opus 5.6, check your projects and skills with a different provider",
       "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
@@ -1180,26 +1160,6 @@
       "score": 19.401
     },
     {
-      "id": "uk-pirate-radio-the-archive-of-british-pirate-radio-stations-1z93pd",
-      "title": "UK Pirate Radio – the archive of British pirate radio stations",
-      "url": "https://ukpirateradio.co.uk/",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-26T20:44:20Z",
-      "summary": "",
-      "category": "Tech",
-      "score": 19.388
-    },
-    {
-      "id": "proxmox-ve-flaw-lets-container-console-users-run-commands-as-4l02o5",
-      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
-      "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-26T17:35:31Z",
-      "summary": "",
-      "category": "Tech",
-      "score": 19.357
-    },
-    {
       "id": "dolphin-progress-release-2612-rjyqk1",
       "title": "Dolphin Progress Release 2612",
       "url": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/",
@@ -1208,6 +1168,46 @@
       "summary": "",
       "category": "Tech",
       "score": 19.223
+    },
+    {
+      "id": "toyota-says-its-all-solid-state-ev-batteries-are-coming-in-2-x2x7q3",
+      "title": "Toyota says its all-solid-state EV batteries are coming in 2027 or 2028",
+      "url": "https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-27T00:26:40Z",
+      "summary": "",
+      "category": "Tech",
+      "score": 19.217
+    },
+    {
+      "id": "frontier-ai-arrives-in-laptop-sized-open-models-approximatel-3aahoi",
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-26T16:19:19Z",
+      "summary": "",
+      "category": "Tech",
+      "score": 19.1
+    },
+    {
+      "id": "show-hn-an-esp32-car-gauge-fnqzqu",
+      "title": "Show HN: An ESP32 Car Gauge",
+      "url": "https://github.com/zhengnanli/round-gauge",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-27T02:35:48Z",
+      "summary": "",
+      "category": "Tech",
+      "score": 19.099
+    },
+    {
+      "id": "offline-2026-irs-schedule-c-bank-csv-categorizer-n32twq",
+      "title": "Offline 2026 IRS Schedule C bank CSV categorizer",
+      "url": "https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-27T02:28:47Z",
+      "summary": "",
+      "category": "Tech",
+      "score": 19.08
     }
   ]
 }
