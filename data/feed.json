@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-29T23:15:15.673Z",
+  "updatedAt": "2026-12-30T05:33:18.767Z",
   "totalItems": 120,
   "categories": {
-    "AI": 46,
+    "AI": 48,
     "Robotics": 14,
     "Machine Learning": 5,
     "Research": 52,
-    "Tech": 3
+    "Tech": 1
   },
   "items": [
     {
@@ -58,6 +58,16 @@
       "summary": "",
       "category": "AI",
       "score": 52.797
+    },
+    {
+      "id": "chatgpt-is-not-your-friend-xu6nhn",
+      "title": "ChatGPT is not your friend",
+      "url": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-30T01:09:28Z",
+      "summary": "",
+      "category": "AI",
+      "score": 52.479
     },
     {
       "id": "anthropic-is-stealing-researchers-work-and-banning-their-acc-cmk1t5",
@@ -200,16 +210,6 @@
       "score": 51.013
     },
     {
-      "id": "60-of-our-biggest-announcements-in-2026-pdzprl",
-      "title": "60 of our biggest announcements in 2026",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
-      "sourceName": "Google AI Blog",
-      "publishedAt": "2026-12-29T15:00:00.000Z",
-      "summary": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
-      "category": "AI",
-      "score": 49.736
-    },
-    {
       "id": "medical-imaging-how-x-ray-ct-ultrasound-pet-and-mri-work-m2tj8d",
       "title": "Medical Imaging: How X-Ray, CT, Ultrasound, Pet and MRI Work",
       "url": "https://iamtechartist.com/medical-imaging/",
@@ -218,6 +218,26 @@
       "summary": "",
       "category": "AI",
       "score": 49.257
+    },
+    {
+      "id": "an-image-diffusion-model-inside-a-font-gr05g8",
+      "title": "An image diffusion model inside a font",
+      "url": "https://glyphs.maxbridgland.com/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-29T06:07:01Z",
+      "summary": "",
+      "category": "AI",
+      "score": 49.023
+    },
+    {
+      "id": "60-of-our-biggest-announcements-in-2026-pdzprl",
+      "title": "60 of our biggest announcements in 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "sourceName": "Google AI Blog",
+      "publishedAt": "2026-12-29T15:00:00.000Z",
+      "summary": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
+      "category": "AI",
+      "score": 48.907
     },
     {
       "id": "openai-begins-rolling-out-gpt-6-astra-c7v0s0",
@@ -237,7 +257,7 @@
       "publishedAt": "2026-12-28T14:00:34.000Z",
       "summary": "Awareness of predators seems to spread like a contagion through gaze networks.",
       "category": "AI",
-      "score": 47.002
+      "score": 46.51
     },
     {
       "id": "cybersecurity-researchers-aren-t-happy-about-the-guardrails--1efk70",
@@ -350,16 +370,6 @@
       "score": 43.602
     },
     {
-      "id": "ai-is-giving-people-an-extreme-case-of-future-shock-y0w614",
-      "title": "AI is giving people an extreme case of future shock",
-      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
-      "sourceName": "MIT Tech Review",
-      "publishedAt": "2026-12-24T10:00:00.000Z",
-      "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Clau",
-      "category": "AI",
-      "score": 43.498
-    },
-    {
       "id": "which-jobs-will-ai-artificial-intelligence-kill-f8du5g",
       "title": "Which jobs will AI (Artificial Intelligence) kill?",
       "url": "http://www.datasciencecentral.com/profiles/blogs/which-jobs-will-ai-artificial-intelligence-kill?xg_source=activity",
@@ -430,6 +440,16 @@
       "score": 43.477
     },
     {
+      "id": "ai-is-giving-people-an-extreme-case-of-future-shock-y0w614",
+      "title": "AI is giving people an extreme case of future shock",
+      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "sourceName": "MIT Tech Review",
+      "publishedAt": "2026-12-24T10:00:00.000Z",
+      "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Clau",
+      "category": "AI",
+      "score": 43.437
+    },
+    {
       "id": "facing-congressional-inquiries-spacex-details-its-restrictio-qj6dmy",
       "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
       "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
@@ -437,7 +457,7 @@
       "publishedAt": "2026-12-23T21:00:50.000Z",
       "summary": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.",
       "category": "Robotics",
-      "score": 43.38
+      "score": 43.333
     },
     {
       "id": "the-ai-daily-brief-formerly-the-ai-breakdown-artificial-inte-7k9v29",
@@ -567,7 +587,7 @@
       "publishedAt": "2026-12-21T16:00:00.000Z",
       "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
       "category": "AI",
-      "score": 43.126
+      "score": 43.11
     },
     {
       "id": "advancing-frontier-cyber-defense-with-gemini-titanium-r7z3xb",
@@ -577,7 +597,7 @@
       "publishedAt": "2026-12-16T16:00:00.000Z",
       "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
       "category": "AI",
-      "score": 43.01
+      "score": 43.009
     },
     {
       "id": "how-gemini-4-is-helping-scientists-accelerate-their-research-wx5dbh",
@@ -1187,27 +1207,7 @@
       "publishedAt": "2026-12-29T20:01:30Z",
       "summary": "",
       "category": "Tech",
-      "score": 20.165
-    },
-    {
-      "id": "unauthorized-exfiltration-from-a-testing-environment-egywqp",
-      "title": "Unauthorized exfiltration from a testing environment",
-      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-29T14:16:35Z",
-      "summary": "",
-      "category": "Tech",
-      "score": 19.792
-    },
-    {
-      "id": "europe-s-electricity-live-lqwtsv",
-      "title": "Europe's Electricity, Live",
-      "url": "https://380kv.eu/",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-29T16:56:17Z",
-      "summary": "",
-      "category": "Tech",
-      "score": 19.722
+      "score": 19.525
     }
   ]
 }
