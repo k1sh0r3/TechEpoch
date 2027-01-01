@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T23:16:32.346Z",
+  "updatedAt": "2027-01-01T05:55:35.609Z",
   "totalItems": 120,
   "categories": {
     "AI": 47,
@@ -239,16 +239,6 @@
       "score": 45.771
     },
     {
-      "id": "60-of-our-biggest-announcements-in-2026-pdzprl",
-      "title": "60 of our biggest announcements in 2026",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
-      "sourceName": "Google AI Blog",
-      "publishedAt": "2026-12-29T15:00:00.000Z",
-      "summary": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
-      "category": "AI",
-      "score": 45.477
-    },
-    {
       "id": "ai-on-artificial-intelligence-open-network-35szny",
       "title": "AI•ON: Artificial Intelligence Open Network",
       "url": "http://ai-on.org/",
@@ -259,6 +249,16 @@
       "score": 45.182
     },
     {
+      "id": "60-of-our-biggest-announcements-in-2026-pdzprl",
+      "title": "60 of our biggest announcements in 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "sourceName": "Google AI Blog",
+      "publishedAt": "2026-12-29T15:00:00.000Z",
+      "summary": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
+      "category": "AI",
+      "score": 45.156
+    },
+    {
       "id": "pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-a-tia2gr",
       "title": "Pigeons in mo-cap gear show how attention spreads predator alerts",
       "url": "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/",
@@ -266,7 +266,7 @@
       "publishedAt": "2026-12-28T14:00:34.000Z",
       "summary": "Awareness of predators seems to spread like a contagion through gaze networks.",
       "category": "AI",
-      "score": 44.472
+      "score": 44.281
     },
     {
       "id": "if-you-are-still-calling-ai-artificial-intelligence-you-are--isxrjv",
@@ -546,7 +546,7 @@
       "publishedAt": "2026-12-24T10:00:00.000Z",
       "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Clau",
       "category": "AI",
-      "score": 43.183
+      "score": 43.16
     },
     {
       "id": "70-of-our-most-helpful-tips-and-prompts-of-2026-dy0yd0",
@@ -556,7 +556,7 @@
       "publishedAt": "2026-12-21T16:00:00.000Z",
       "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
       "category": "AI",
-      "score": 43.046
+      "score": 43.04
     },
     {
       "id": "advancing-frontier-cyber-defense-with-gemini-titanium-r7z3xb",
@@ -566,7 +566,7 @@
       "publishedAt": "2026-12-16T16:00:00.000Z",
       "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
       "category": "AI",
-      "score": 43.004
+      "score": 43.003
     },
     {
       "id": "how-gemini-4-is-helping-scientists-accelerate-their-research-wx5dbh",
