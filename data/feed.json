@@ -1,11 +1,12 @@
 {
-  "updatedAt": "2027-01-01T14:43:08.980Z",
+  "updatedAt": "2027-01-01T23:23:26.424Z",
   "totalItems": 120,
   "categories": {
-    "AI": 46,
+    "AI": 44,
     "Robotics": 14,
     "Machine Learning": 4,
-    "Research": 56
+    "Research": 56,
+    "Tech": 2
   },
   "items": [
     {
@@ -99,16 +100,6 @@
       "score": 52.273
     },
     {
-      "id": "evil-attractor-states-in-llms-h6d8q3",
-      "title": "Evil Attractor States in LLMs",
-      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-25T23:17:07Z",
-      "summary": "",
-      "category": "AI",
-      "score": 52.253
-    },
-    {
       "id": "anthropic-engineer-claude-should-be-allowed-to-kill-in-some--4tji8j",
       "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
       "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
@@ -127,16 +118,6 @@
       "summary": "",
       "category": "AI",
       "score": 52.128
-    },
-    {
-      "id": "anthropic-employee-confirms-opus-5-6-s-paranoia-about-rules--vub9j5",
-      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
-      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-25T19:58:31Z",
-      "summary": "",
-      "category": "AI",
-      "score": 52.056
     },
     {
       "id": "worldflow-large-scale-text-to-video-generation-in-representa-gluwpa",
@@ -206,7 +187,7 @@
       "publishedAt": "2027-01-01T12:00:59.000Z",
       "summary": "Physical AI trends to watch are remaking work, war, and robotics supply chains.",
       "category": "Robotics",
-      "score": 50.562
+      "score": 49.312
     },
     {
       "id": "medical-imaging-how-x-ray-ct-ultrasound-pet-and-mri-work-m2tj8d",
@@ -276,7 +257,7 @@
       "publishedAt": "2026-12-29T15:00:00.000Z",
       "summary": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
       "category": "AI",
-      "score": 44.796
+      "score": 44.499
     },
     {
       "id": "pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-a-tia2gr",
@@ -566,7 +547,7 @@
       "publishedAt": "2026-12-21T16:00:00.000Z",
       "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
       "category": "AI",
-      "score": 43.034
+      "score": 43.028
     },
     {
       "id": "advancing-frontier-cyber-defense-with-gemini-titanium-r7z3xb",
@@ -576,7 +557,7 @@
       "publishedAt": "2026-12-16T16:00:00.000Z",
       "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
       "category": "AI",
-      "score": 43.003
+      "score": 43.002
     },
     {
       "id": "how-gemini-4-is-helping-scientists-accelerate-their-research-wx5dbh",
@@ -586,7 +567,7 @@
       "publishedAt": "2026-12-15T17:30:00.000Z",
       "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
       "category": "AI",
-      "score": 43.002
+      "score": 43.001
     },
     {
       "id": "try-your-google-ai-ultra-plan-in-eligible-coding-agents-mit698",
@@ -637,296 +618,6 @@
       "summary": "",
       "category": "Machine Learning",
       "score": 41.644
-    },
-    {
-      "id": "first-faithful-interactive-realistic-simulation-ready-twins-tvoez3",
-      "title": "FIRST: Faithful, Interactive, Realistic, Simulation-ready Twins",
-      "url": "http://arxiv.org/abs/2612.51199v1",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-31T18:59:55.000Z",
-      "summary": "Interactive digital twins must remain faithful to the captured world, even under physics and object rearrangement. Yet existing methods alter the observed geometry and appearance, leave objects incomplete, or produce phy",
-      "category": "Research",
-      "score": 41.305
-    },
-    {
-      "id": "worldrw-consistent-long-range-world-generation-by-learning-t-eqebk3",
-      "title": "WorldRW: Consistent Long-Range World Generation by Learning to Read and Write an Online 3D Gaussian Scene",
-      "url": "http://arxiv.org/abs/2612.51197v1",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-31T18:59:43.000Z",
-      "summary": "Video world models can turn a single image into a long, camera-controlled exploration, but keeping the generated world consistent as it is extended remains difficult. This requires a memory of what has been generated, ye",
-      "category": "Research",
-      "score": 41.304
-    },
-    {
-      "id": "dreamone-video-only-dreaming-enables-self-improving-unified--krbxe1",
-      "title": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
-      "url": "http://arxiv.org/abs/2612.51192v1",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-31T18:58:47.000Z",
-      "summary": "We aim to unlock the full potential of world-action models (WAMs) in transferring their rich video knowledge of physical interactions and language grounding to robotic actions, particularly for generalization to unseen t",
-      "category": "Research",
-      "score": 41.303
-    },
-    {
-      "id": "silent-influence-how-minimal-inter-agent-context-shapes-llm--o06art",
-      "title": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
-      "url": "http://arxiv.org/abs/2612.51184v1",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-31T18:57:20.000Z",
-      "summary": "Language models are increasingly deployed as agents that interact with other agents, raising the possibility that information from prior interactions may shape subsequent behavior. We investigate whether a minimal amount",
-      "category": "Research",
-      "score": 41.3
-    },
-    {
-      "id": "clio-long-video-generation-with-memory-caching-sue16u",
-      "title": "Clio: Long Video Generation with Memory Caching",
-      "url": "http://arxiv.org/abs/2612.51179v1",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-31T18:56:41.000Z",
-      "summary": "Long video generation requires models to maintain visual fidelity, temporal coherence, and semantic consistency across many scenes. Diffusion Transformers provide strong generative backbones, but scaling them to long dur",
-      "category": "Research",
-      "score": 41.299
-    },
-    {
-      "id": "low-count-whole-body-pet-denoising-with-a-residual-scaled-di-y1cd68",
-      "title": "Low-count Whole-body PET Denoising with a Residual-scaled Diffusion Bridge (ReSPET)",
-      "url": "http://arxiv.org/abs/2612.51173v1",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-31T18:55:33.000Z",
-      "summary": "Objective: Low-count positron emission tomography (PET) reduces radiation dose or scan time but degrades image quality and quantification. Many diffusion-based denoisers start sampling from pure Gaussian noise and use th",
-      "category": "Research",
-      "score": 41.297
-    },
-    {
-      "id": "cross-solver-multibody-modelling-and-verification-with-langu-amuu0m",
-      "title": "Cross-solver multibody modelling and verification with language-model agents",
-      "url": "http://arxiv.org/abs/2612.51172v1",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-31T18:55:31.000Z",
-      "summary": "Multibody dynamics models are routinely exchanged across maximal-coordinate differential-algebraic engines, minimal-coordinate recursive formulations, and symbolic network tools whose reference frames, inertia convention",
-      "category": "Research",
-      "score": 41.297
-    },
-    {
-      "id": "high-dimensional-bayesian-inversion-with-black-box-simulator-x5pdc7",
-      "title": "High-dimensional Bayesian Inversion with Black-box Simulators",
-      "url": "http://arxiv.org/abs/2612.51164v1",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-31T18:53:58.000Z",
-      "summary": "Efficient black-box simulation models are fundamental in hydrology and subsurface characterization due to their accuracy in mimicking complex subsurface processes. However, they do not provide practical ways to compute d",
-      "category": "Research",
-      "score": 41.294
-    },
-    {
-      "id": "supervised-extrapolation-of-quantum-many-body-eigenstates-wi-tlzoa0",
-      "title": "Supervised extrapolation of quantum many-body eigenstates with neural networks",
-      "url": "http://arxiv.org/abs/2612.51148v1",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-31T18:50:58.000Z",
-      "summary": "Amongst quantum manybody methods exact diagonalization enjoys the unique advantage of producing the exact eigenstates of many-body Hamiltonians when not limited by the exponential growth of the many-body Hilbert space. H",
-      "category": "Research",
-      "score": 41.288
-    },
-    {
-      "id": "lego-sam-segment-any-lego-model-through-chain-of-disassembly-2zg3gs",
-      "title": "LEGO SAM: Segment Any LEGO Model through Chain of Disassembly",
-      "url": "http://arxiv.org/abs/2612.51139v1",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-31T18:49:35.000Z",
-      "summary": "This paper introduces LEGO SAM, the first 3D segmentation framework for partitioning LEGO models into semantic parts. To start, we formulate LEGO segmentation at atom level with our generalized LEGO-Atomizer to bypass am",
-      "category": "Research",
-      "score": 41.286
-    },
-    {
-      "id": "derived-rigid-bodies-in-global-coordinate-multibody-daes-hyb-w0sh24",
-      "title": "Derived rigid bodies in global-coordinate multibody DAEs: hybrid relative-coordinate embedding and single-sweep analytical RNEA linearization",
-      "url": "http://arxiv.org/abs/2612.51133v1",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-31T18:46:39.000Z",
-      "summary": "Global-coordinate differential-algebraic equation (DAE) solvers couple rigid bodies, structural finite elements, contact, and nonholonomic constraints through local interfaces, yet articulated subassemblies introduce lar",
-      "category": "Research",
-      "score": 41.28
-    },
-    {
-      "id": "sapience-a-hybrid-architecture-for-long-context-reasoning-an-1b7oaz",
-      "title": "Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning",
-      "url": "http://arxiv.org/abs/2612.51130v1",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-31T18:45:25.000Z",
-      "summary": "Frontier models meet long inputs by widening the context window. Complementary learning systems theory predicts that a transformer alone is incomplete: like a neocortex without a hippocampus, one substrate cannot serve b",
-      "category": "Research",
-      "score": 41.278
-    },
-    {
-      "id": "i-init-imu-only-initialization-for-learning-inertial-odometr-upndke",
-      "title": "I-Init: IMU-Only Initialization for Learning Inertial Odometry",
-      "url": "http://arxiv.org/abs/2612.51123v1",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-31T18:42:38.000Z",
-      "summary": "State initialization in simultaneous localization and mapping (SLAM) typically relies on exteroceptive sensors or ground-truth states. However, exteroceptive sensors might fail under challenging conditions, such as aggre",
-      "category": "Research",
-      "score": 41.273
-    },
-    {
-      "id": "lafree-world-model-label-free-pretraining-for-action-conditi-xttge",
-      "title": "LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models",
-      "url": "http://arxiv.org/abs/2612.51122v1",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-31T18:42:34.000Z",
-      "summary": "World models that plan from images usually need an action label for every step of every episode. LaFreeWM needs labels for only a few: it trains a compact encoder and latent dynamics model end to end on unlabeled video a",
-      "category": "Research",
-      "score": 41.273
-    },
-    {
-      "id": "it-takes-two-learning-from-replayed-robot-failures-via-proac-8vl7b7",
-      "title": "It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers",
-      "url": "http://arxiv.org/abs/2612.51119v1",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-31T18:41:57.000Z",
-      "summary": "A failed trial reveals where a vision-language-action (VLA) policy struggles but offers no example of a better action. We introduce RoboITT, a post-training method that replays a failed trial at two points. A proactive t",
-      "category": "Research",
-      "score": 41.272
-    },
-    {
-      "id": "understanding-state-tracking-in-multimodal-llms-a-study-of-f-butv6l",
-      "title": "Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning",
-      "url": "http://arxiv.org/abs/2612.51117v1",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-31T18:41:19.000Z",
-      "summary": "State tracking asks a model to answer questions about the state that a sequence of updates produces. A multimodal large language model can answer such a question correctly under two orders of the same updates even when t",
-      "category": "Research",
-      "score": 41.271
-    },
-    {
-      "id": "modeling-longitudinal-patient-states-with-an-ehr-world-model-omd7tt",
-      "title": "Modeling Longitudinal Patient States with an EHR World Model",
-      "url": "http://arxiv.org/abs/2612.51114v1",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-31T18:39:54.000Z",
-      "summary": "Medical world models offer a framework for representing evolving patient states and anticipating future clinical outcomes. Longitudinal electronic health records (EHRs) provide a rich foundation for this goal, but their ",
-      "category": "Research",
-      "score": 41.268
-    },
-    {
-      "id": "sign-symmetric-perturbation-credit-for-rlvr-reward-free-neut-q9qtve",
-      "title": "Sign-Symmetric Perturbation Credit for RLVR: Reward-Free Neutrality and Conflict Reasoning Without CoT Grading",
-      "url": "http://arxiv.org/abs/2612.51113v1",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-31T18:39:34.000Z",
-      "summary": "Outcome-supervised reinforcement learning with verifiable rewards (RLVR) improves reasoning without critics, yet uniform credit fails under perturbed premises by conflating prompt-coupled steps with boilerplate and trigg",
-      "category": "Research",
-      "score": 41.267
-    },
-    {
-      "id": "post-linearization-physical-state-realization-for-constraine-w5smpj",
-      "title": "Post-linearization physical-state realization for constrained rigid-flexible multibody systems at moving operating points",
-      "url": "http://arxiv.org/abs/2612.51110v1",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-31T18:38:42.000Z",
-      "summary": "Multibody solvers linearize constrained rigid-flexible systems in independent states selected by numerical pivoting or tangent-space orthogonalization. At moving operating points of rolling vehicles or spinning rotorcraf",
-      "category": "Research",
-      "score": 41.266
-    },
-    {
-      "id": "forgetting-is-the-easy-part-what-continual-learning-actually-lrdrvt",
-      "title": "Forgetting Is the Easy Part: What Continual Learning Actually Requires, from Corrections to Shared Memory",
-      "url": "http://arxiv.org/abs/2612.51103v1",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-31T18:36:50.000Z",
-      "summary": "A deployed language model stays fixed, whereas the libraries and facts it was trained on continue to change. We ask what continued training from a store of versioned facts must contain for a model to retain prior knowled",
-      "category": "Research",
-      "score": 41.262
-    },
-    {
-      "id": "scaffolding-compression-not-latent-composition-controlled-gr-n3rf2v",
-      "title": "Scaffolding Compression, Not Latent Composition: Controlled GRPO Token Squeezing on a Variable-Loop Transformer",
-      "url": "http://arxiv.org/abs/2612.51096v1",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-31T18:32:32.000Z",
-      "summary": "Variable-loop transformers spend test-time compute vertically by repeating a recurrent layer block L times per token, rather than horizontally via longer Chain-of-Thought (CoT) traces. One might expect length-penalized r",
-      "category": "Research",
-      "score": 41.255
-    },
-    {
-      "id": "generalization-under-imperfect-geometry-an-empirical-study-o-wzkq8f",
-      "title": "Generalization Under Imperfect Geometry: An Empirical Study of LLM-Based Robot Coding Agents",
-      "url": "http://arxiv.org/abs/2612.51095v1",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-31T18:32:10.000Z",
-      "summary": "Code-based robot-use agents (RUAs) have achieved high success rates on manipulation benchmarks ranging from tabletop grasping to complex kitchen tasks. Humans continuously adjust their reach by observing their hands as t",
-      "category": "Research",
-      "score": 41.254
-    },
-    {
-      "id": "understanding-the-principles-and-techniques-of-efficient-llm-3fc504",
-      "title": "Understanding the Principles and Techniques of Efficient LLM Inference",
-      "url": "http://arxiv.org/abs/2612.51084v1",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-31T18:28:11.000Z",
-      "summary": "On the same phone, a language model can process a prompt faster on the GPU and generate subsequent tokens faster on the CPU. On a server, batch size offers a way to balance aggregate throughput and responsiveness for ind",
-      "category": "Research",
-      "score": 41.247
-    },
-    {
-      "id": "the-weight-of-intelligence-how-many-experts-does-a-robot-nee-bb5co0",
-      "title": "The Weight of Intelligence: How Many Experts Does a Robot Need?",
-      "url": "http://arxiv.org/abs/2612.51082v1",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-31T18:27:28.000Z",
-      "summary": "Large language models (LLMs) are a promising path to general robots: as robot-use agents (RUAs), they take on new tasks without any robot-specific training. The capable ones, however, are very large. DeepSeek V4.1 Flash ",
-      "category": "Research",
-      "score": 41.245
-    },
-    {
-      "id": "post-training-compression-of-triangle-splatting-with-geometr-wippun",
-      "title": "Post-Training Compression of Triangle Splatting with Geometry-Guided Appearance Coding",
-      "url": "http://arxiv.org/abs/2612.51081v1",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-31T18:27:18.000Z",
-      "summary": "Triangle Splatting represents a scene with millions of triangles, and one trained model takes hundreds of megabytes. This paper proposes a codec that compresses a trained model without training images, cameras, or retrai",
-      "category": "Research",
-      "score": 41.245
-    },
-    {
-      "id": "when-does-scheduling-help-rules-fixed-periods-and-a-learning-2guvde",
-      "title": "When Does Scheduling Help? Rules, Fixed Periods and a Learning Agent for Delta-CRDT Synchronization on Battery-Constrained Replicas",
-      "url": "http://arxiv.org/abs/2612.51079v1",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-31T18:25:58.000Z",
-      "summary": "Phones and other battery-powered devices that share data without a dependable network must decide when to send as well as what. Delta-state CRDTs reduce what replicas exchange but leave the timing open. We compare four w",
-      "category": "Research",
-      "score": 41.243
-    },
-    {
-      "id": "catch-conservative-analytic-tile-coverage-hierarchy-for-nonl-obrjq5",
-      "title": "CATCH: Conservative Analytic Tile Coverage Hierarchy for Nonlinear 3D Gaussian Splatting",
-      "url": "http://arxiv.org/abs/2612.51075v1",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-31T18:24:31.000Z",
-      "summary": "CATCH (Conservative Analytic Tile Coverage Hierarchy) is a training-free method for deciding which image tiles a 3D Gaussian can reach through nonlinear and rolling-shutter cameras. It replaces 3DGUT's 7-point Unscented ",
-      "category": "Research",
-      "score": 41.24
-    },
-    {
-      "id": "personalosworld-benchmarking-persistent-personal-agents-in-r-pqdpkm",
-      "title": "PersonalOSWorld: Benchmarking Persistent Personal Agents in Real Computer Environments",
-      "url": "http://arxiv.org/abs/2612.51073v1",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-31T18:23:48.000Z",
-      "summary": "AI agents are increasingly expected to act as persistent personal stewards rather than single-episode task solvers, yet existing benchmarks either test history-free single-session GUIs or abstract personal life into text",
-      "category": "Research",
-      "score": 41.239
-    },
-    {
-      "id": "retrieve-expand-decide-a-modular-design-framework-for-long-t-2ehzdy",
-      "title": "Retrieve, Expand, Decide: A Modular Design Framework for Long-Term Memory Access",
-      "url": "http://arxiv.org/abs/2612.51072v1",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-31T18:23:02.000Z",
-      "summary": "Long-term memory systems have moved well beyond single-step retrieval, yet the retriever remains virtually the only reusable component, leaving strong mechanisms across systems unable to work together. We propose RED, a ",
-      "category": "Research",
-      "score": 41.237
     },
     {
       "id": "inference-cooperative-c22lbw",
@@ -1139,6 +830,26 @@
       "score": 40.431
     },
     {
+      "id": "first-faithful-interactive-realistic-simulation-ready-twins-tvoez3",
+      "title": "FIRST: Faithful, Interactive, Realistic, Simulation-ready Twins",
+      "url": "http://arxiv.org/abs/2612.51199v1",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-31T18:59:55.000Z",
+      "summary": "Interactive digital twins must remain faithful to the captured world, even under physics and object rearrangement. Yet existing methods alter the observed geometry and appearance, leave objects incomplete, or produce phy",
+      "category": "Research",
+      "score": 40.428
+    },
+    {
+      "id": "worldrw-consistent-long-range-world-generation-by-learning-t-eqebk3",
+      "title": "WorldRW: Consistent Long-Range World Generation by Learning to Read and Write an Online 3D Gaussian Scene",
+      "url": "http://arxiv.org/abs/2612.51197v1",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-31T18:59:43.000Z",
+      "summary": "Video world models can turn a single image into a long, camera-controlled exploration, but keeping the generated world consistent as it is extended remains difficult. This requires a memory of what has been generated, ye",
+      "category": "Research",
+      "score": 40.428
+    },
+    {
       "id": "focusbranch-2-fast-few-pixel-robustness-verification-on-gpus-8an5ba",
       "title": "FocusBranch 2: Fast Few-Pixel Robustness Verification on GPUs",
       "url": "http://arxiv.org/abs/2612.49125v1",
@@ -1167,6 +878,16 @@
       "summary": "In the parity learning problem, an unknown vector $x\\in\\mathbb{F}_2^n$ is to be recovered from a stream of random linear equations in $x$. In a seminal paper, Raz (FOCS 2016) proved that every learner requires $Ω(n^2)$ b",
       "category": "Research",
       "score": 40.427
+    },
+    {
+      "id": "dreamone-video-only-dreaming-enables-self-improving-unified--krbxe1",
+      "title": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
+      "url": "http://arxiv.org/abs/2612.51192v1",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-31T18:58:47.000Z",
+      "summary": "We aim to unlock the full potential of world-action models (WAMs) in transferring their rich video knowledge of physical interactions and language grounding to robotic actions, particularly for generalization to unseen t",
+      "category": "Research",
+      "score": 40.426
     },
     {
       "id": "dispatch-early-keep-reviewing-persistent-false-alarms-in-dro-q9oadr",
@@ -1207,6 +928,286 @@
       "summary": "We present GenFusion360, a method that generates and progressively revises explorable 3D scenes through an evolving panoramic memory. This memory consists of a compact set of panoramas at distinct camera centers, preserv",
       "category": "Research",
       "score": 40.426
+    },
+    {
+      "id": "silent-influence-how-minimal-inter-agent-context-shapes-llm--o06art",
+      "title": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
+      "url": "http://arxiv.org/abs/2612.51184v1",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-31T18:57:20.000Z",
+      "summary": "Language models are increasingly deployed as agents that interact with other agents, raising the possibility that information from prior interactions may shape subsequent behavior. We investigate whether a minimal amount",
+      "category": "Research",
+      "score": 40.424
+    },
+    {
+      "id": "clio-long-video-generation-with-memory-caching-sue16u",
+      "title": "Clio: Long Video Generation with Memory Caching",
+      "url": "http://arxiv.org/abs/2612.51179v1",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-31T18:56:41.000Z",
+      "summary": "Long video generation requires models to maintain visual fidelity, temporal coherence, and semantic consistency across many scenes. Diffusion Transformers provide strong generative backbones, but scaling them to long dur",
+      "category": "Research",
+      "score": 40.423
+    },
+    {
+      "id": "low-count-whole-body-pet-denoising-with-a-residual-scaled-di-y1cd68",
+      "title": "Low-count Whole-body PET Denoising with a Residual-scaled Diffusion Bridge (ReSPET)",
+      "url": "http://arxiv.org/abs/2612.51173v1",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-31T18:55:33.000Z",
+      "summary": "Objective: Low-count positron emission tomography (PET) reduces radiation dose or scan time but degrades image quality and quantification. Many diffusion-based denoisers start sampling from pure Gaussian noise and use th",
+      "category": "Research",
+      "score": 40.421
+    },
+    {
+      "id": "cross-solver-multibody-modelling-and-verification-with-langu-amuu0m",
+      "title": "Cross-solver multibody modelling and verification with language-model agents",
+      "url": "http://arxiv.org/abs/2612.51172v1",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-31T18:55:31.000Z",
+      "summary": "Multibody dynamics models are routinely exchanged across maximal-coordinate differential-algebraic engines, minimal-coordinate recursive formulations, and symbolic network tools whose reference frames, inertia convention",
+      "category": "Research",
+      "score": 40.421
+    },
+    {
+      "id": "high-dimensional-bayesian-inversion-with-black-box-simulator-x5pdc7",
+      "title": "High-dimensional Bayesian Inversion with Black-box Simulators",
+      "url": "http://arxiv.org/abs/2612.51164v1",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-31T18:53:58.000Z",
+      "summary": "Efficient black-box simulation models are fundamental in hydrology and subsurface characterization due to their accuracy in mimicking complex subsurface processes. However, they do not provide practical ways to compute d",
+      "category": "Research",
+      "score": 40.419
+    },
+    {
+      "id": "supervised-extrapolation-of-quantum-many-body-eigenstates-wi-tlzoa0",
+      "title": "Supervised extrapolation of quantum many-body eigenstates with neural networks",
+      "url": "http://arxiv.org/abs/2612.51148v1",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-31T18:50:58.000Z",
+      "summary": "Amongst quantum manybody methods exact diagonalization enjoys the unique advantage of producing the exact eigenstates of many-body Hamiltonians when not limited by the exponential growth of the many-body Hilbert space. H",
+      "category": "Research",
+      "score": 40.414
+    },
+    {
+      "id": "lego-sam-segment-any-lego-model-through-chain-of-disassembly-2zg3gs",
+      "title": "LEGO SAM: Segment Any LEGO Model through Chain of Disassembly",
+      "url": "http://arxiv.org/abs/2612.51139v1",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-31T18:49:35.000Z",
+      "summary": "This paper introduces LEGO SAM, the first 3D segmentation framework for partitioning LEGO models into semantic parts. To start, we formulate LEGO segmentation at atom level with our generalized LEGO-Atomizer to bypass am",
+      "category": "Research",
+      "score": 40.412
+    },
+    {
+      "id": "derived-rigid-bodies-in-global-coordinate-multibody-daes-hyb-w0sh24",
+      "title": "Derived rigid bodies in global-coordinate multibody DAEs: hybrid relative-coordinate embedding and single-sweep analytical RNEA linearization",
+      "url": "http://arxiv.org/abs/2612.51133v1",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-31T18:46:39.000Z",
+      "summary": "Global-coordinate differential-algebraic equation (DAE) solvers couple rigid bodies, structural finite elements, contact, and nonholonomic constraints through local interfaces, yet articulated subassemblies introduce lar",
+      "category": "Research",
+      "score": 40.408
+    },
+    {
+      "id": "sapience-a-hybrid-architecture-for-long-context-reasoning-an-1b7oaz",
+      "title": "Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning",
+      "url": "http://arxiv.org/abs/2612.51130v1",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-31T18:45:25.000Z",
+      "summary": "Frontier models meet long inputs by widening the context window. Complementary learning systems theory predicts that a transformer alone is incomplete: like a neocortex without a hippocampus, one substrate cannot serve b",
+      "category": "Research",
+      "score": 40.406
+    },
+    {
+      "id": "i-init-imu-only-initialization-for-learning-inertial-odometr-upndke",
+      "title": "I-Init: IMU-Only Initialization for Learning Inertial Odometry",
+      "url": "http://arxiv.org/abs/2612.51123v1",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-31T18:42:38.000Z",
+      "summary": "State initialization in simultaneous localization and mapping (SLAM) typically relies on exteroceptive sensors or ground-truth states. However, exteroceptive sensors might fail under challenging conditions, such as aggre",
+      "category": "Research",
+      "score": 40.401
+    },
+    {
+      "id": "lafree-world-model-label-free-pretraining-for-action-conditi-xttge",
+      "title": "LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models",
+      "url": "http://arxiv.org/abs/2612.51122v1",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-31T18:42:34.000Z",
+      "summary": "World models that plan from images usually need an action label for every step of every episode. LaFreeWM needs labels for only a few: it trains a compact encoder and latent dynamics model end to end on unlabeled video a",
+      "category": "Research",
+      "score": 40.401
+    },
+    {
+      "id": "it-takes-two-learning-from-replayed-robot-failures-via-proac-8vl7b7",
+      "title": "It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers",
+      "url": "http://arxiv.org/abs/2612.51119v1",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-31T18:41:57.000Z",
+      "summary": "A failed trial reveals where a vision-language-action (VLA) policy struggles but offers no example of a better action. We introduce RoboITT, a post-training method that replays a failed trial at two points. A proactive t",
+      "category": "Research",
+      "score": 40.4
+    },
+    {
+      "id": "understanding-state-tracking-in-multimodal-llms-a-study-of-f-butv6l",
+      "title": "Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning",
+      "url": "http://arxiv.org/abs/2612.51117v1",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-31T18:41:19.000Z",
+      "summary": "State tracking asks a model to answer questions about the state that a sequence of updates produces. A multimodal large language model can answer such a question correctly under two orders of the same updates even when t",
+      "category": "Research",
+      "score": 40.399
+    },
+    {
+      "id": "modeling-longitudinal-patient-states-with-an-ehr-world-model-omd7tt",
+      "title": "Modeling Longitudinal Patient States with an EHR World Model",
+      "url": "http://arxiv.org/abs/2612.51114v1",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-31T18:39:54.000Z",
+      "summary": "Medical world models offer a framework for representing evolving patient states and anticipating future clinical outcomes. Longitudinal electronic health records (EHRs) provide a rich foundation for this goal, but their ",
+      "category": "Research",
+      "score": 40.397
+    },
+    {
+      "id": "sign-symmetric-perturbation-credit-for-rlvr-reward-free-neut-q9qtve",
+      "title": "Sign-Symmetric Perturbation Credit for RLVR: Reward-Free Neutrality and Conflict Reasoning Without CoT Grading",
+      "url": "http://arxiv.org/abs/2612.51113v1",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-31T18:39:34.000Z",
+      "summary": "Outcome-supervised reinforcement learning with verifiable rewards (RLVR) improves reasoning without critics, yet uniform credit fails under perturbed premises by conflating prompt-coupled steps with boilerplate and trigg",
+      "category": "Research",
+      "score": 40.397
+    },
+    {
+      "id": "post-linearization-physical-state-realization-for-constraine-w5smpj",
+      "title": "Post-linearization physical-state realization for constrained rigid-flexible multibody systems at moving operating points",
+      "url": "http://arxiv.org/abs/2612.51110v1",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-31T18:38:42.000Z",
+      "summary": "Multibody solvers linearize constrained rigid-flexible systems in independent states selected by numerical pivoting or tangent-space orthogonalization. At moving operating points of rolling vehicles or spinning rotorcraf",
+      "category": "Research",
+      "score": 40.395
+    },
+    {
+      "id": "forgetting-is-the-easy-part-what-continual-learning-actually-lrdrvt",
+      "title": "Forgetting Is the Easy Part: What Continual Learning Actually Requires, from Corrections to Shared Memory",
+      "url": "http://arxiv.org/abs/2612.51103v1",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-31T18:36:50.000Z",
+      "summary": "A deployed language model stays fixed, whereas the libraries and facts it was trained on continue to change. We ask what continued training from a store of versioned facts must contain for a model to retain prior knowled",
+      "category": "Research",
+      "score": 40.393
+    },
+    {
+      "id": "scaffolding-compression-not-latent-composition-controlled-gr-n3rf2v",
+      "title": "Scaffolding Compression, Not Latent Composition: Controlled GRPO Token Squeezing on a Variable-Loop Transformer",
+      "url": "http://arxiv.org/abs/2612.51096v1",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-31T18:32:32.000Z",
+      "summary": "Variable-loop transformers spend test-time compute vertically by repeating a recurrent layer block L times per token, rather than horizontally via longer Chain-of-Thought (CoT) traces. One might expect length-penalized r",
+      "category": "Research",
+      "score": 40.386
+    },
+    {
+      "id": "generalization-under-imperfect-geometry-an-empirical-study-o-wzkq8f",
+      "title": "Generalization Under Imperfect Geometry: An Empirical Study of LLM-Based Robot Coding Agents",
+      "url": "http://arxiv.org/abs/2612.51095v1",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-31T18:32:10.000Z",
+      "summary": "Code-based robot-use agents (RUAs) have achieved high success rates on manipulation benchmarks ranging from tabletop grasping to complex kitchen tasks. Humans continuously adjust their reach by observing their hands as t",
+      "category": "Research",
+      "score": 40.386
+    },
+    {
+      "id": "understanding-the-principles-and-techniques-of-efficient-llm-3fc504",
+      "title": "Understanding the Principles and Techniques of Efficient LLM Inference",
+      "url": "http://arxiv.org/abs/2612.51084v1",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-31T18:28:11.000Z",
+      "summary": "On the same phone, a language model can process a prompt faster on the GPU and generate subsequent tokens faster on the CPU. On a server, batch size offers a way to balance aggregate throughput and responsiveness for ind",
+      "category": "Research",
+      "score": 40.379
+    },
+    {
+      "id": "the-weight-of-intelligence-how-many-experts-does-a-robot-nee-bb5co0",
+      "title": "The Weight of Intelligence: How Many Experts Does a Robot Need?",
+      "url": "http://arxiv.org/abs/2612.51082v1",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-31T18:27:28.000Z",
+      "summary": "Large language models (LLMs) are a promising path to general robots: as robot-use agents (RUAs), they take on new tasks without any robot-specific training. The capable ones, however, are very large. DeepSeek V4.1 Flash ",
+      "category": "Research",
+      "score": 40.378
+    },
+    {
+      "id": "post-training-compression-of-triangle-splatting-with-geometr-wippun",
+      "title": "Post-Training Compression of Triangle Splatting with Geometry-Guided Appearance Coding",
+      "url": "http://arxiv.org/abs/2612.51081v1",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-31T18:27:18.000Z",
+      "summary": "Triangle Splatting represents a scene with millions of triangles, and one trained model takes hundreds of megabytes. This paper proposes a codec that compresses a trained model without training images, cameras, or retrai",
+      "category": "Research",
+      "score": 40.378
+    },
+    {
+      "id": "when-does-scheduling-help-rules-fixed-periods-and-a-learning-2guvde",
+      "title": "When Does Scheduling Help? Rules, Fixed Periods and a Learning Agent for Delta-CRDT Synchronization on Battery-Constrained Replicas",
+      "url": "http://arxiv.org/abs/2612.51079v1",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-31T18:25:58.000Z",
+      "summary": "Phones and other battery-powered devices that share data without a dependable network must decide when to send as well as what. Delta-state CRDTs reduce what replicas exchange but leave the timing open. We compare four w",
+      "category": "Research",
+      "score": 40.376
+    },
+    {
+      "id": "catch-conservative-analytic-tile-coverage-hierarchy-for-nonl-obrjq5",
+      "title": "CATCH: Conservative Analytic Tile Coverage Hierarchy for Nonlinear 3D Gaussian Splatting",
+      "url": "http://arxiv.org/abs/2612.51075v1",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-31T18:24:31.000Z",
+      "summary": "CATCH (Conservative Analytic Tile Coverage Hierarchy) is a training-free method for deciding which image tiles a 3D Gaussian can reach through nonlinear and rolling-shutter cameras. It replaces 3DGUT's 7-point Unscented ",
+      "category": "Research",
+      "score": 40.374
+    },
+    {
+      "id": "personalosworld-benchmarking-persistent-personal-agents-in-r-pqdpkm",
+      "title": "PersonalOSWorld: Benchmarking Persistent Personal Agents in Real Computer Environments",
+      "url": "http://arxiv.org/abs/2612.51073v1",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-31T18:23:48.000Z",
+      "summary": "AI agents are increasingly expected to act as persistent personal stewards rather than single-episode task solvers, yet existing benchmarks either test history-free single-session GUIs or abstract personal life into text",
+      "category": "Research",
+      "score": 40.373
+    },
+    {
+      "id": "retrieve-expand-decide-a-modular-design-framework-for-long-t-2ehzdy",
+      "title": "Retrieve, Expand, Decide: A Modular Design Framework for Long-Term Memory Access",
+      "url": "http://arxiv.org/abs/2612.51072v1",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-31T18:23:02.000Z",
+      "summary": "Long-term memory systems have moved well beyond single-step retrieval, yet the retriever remains virtually the only reusable component, leaving strong mechanisms across systems unable to work together. We propose RED, a ",
+      "category": "Research",
+      "score": 40.372
+    },
+    {
+      "id": "trellis-3-kwq3t6",
+      "title": "TRELLIS.3",
+      "url": "https://microsoft.github.io/TRELLIS.3/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2027-01-01T17:06:58Z",
+      "summary": "",
+      "category": "Tech",
+      "score": 19.796
+    },
+    {
+      "id": "the-1931-joy-of-cooking-s-epub-is-ready-for-your-phone-or-e--ltevop",
+      "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
+      "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2027-01-01T20:14:16Z",
+      "summary": "",
+      "category": "Tech",
+      "score": 19.521
     }
   ]
 }
