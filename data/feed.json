@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2027-01-01T23:23:26.424Z",
+  "updatedAt": "2027-01-02T05:24:59.097Z",
   "totalItems": 120,
   "categories": {
-    "AI": 44,
-    "Robotics": 14,
-    "Machine Learning": 4,
+    "AI": 35,
+    "Robotics": 15,
+    "Machine Learning": 3,
     "Research": 56,
-    "Tech": 2
+    "Tech": 11
   },
   "items": [
     {
@@ -18,16 +18,6 @@
       "summary": "",
       "category": "AI",
       "score": 52.991
-    },
-    {
-      "id": "anthropic-removes-claude-feature-that-silently-scanned-your--jt3tas",
-      "title": "Anthropic removes Claude feature that silently scanned your devices",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-29T11:12:53Z",
-      "summary": "",
-      "category": "AI",
-      "score": 52.858
     },
     {
       "id": "chatgpt-desktop-uploads-local-code-with-training-and-analyti-rxkvj5",
@@ -78,6 +68,16 @@
       "summary": "",
       "category": "AI",
       "score": 52.479
+    },
+    {
+      "id": "2026-in-llms-the-year-of-tools-in-a-loop-sjptbv",
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2027-01-02T01:14:47Z",
+      "summary": "",
+      "category": "AI",
+      "score": 52.445
     },
     {
       "id": "anthropic-is-stealing-researchers-work-and-banning-their-acc-cmk1t5",
@@ -180,16 +180,6 @@
       "score": 50.631
     },
     {
-      "id": "physical-ai-s-big-year-came-with-warning-signs-of-a-possible-9qeffu",
-      "title": "Physical AI’s big year came with warning signs of a possible slowdown",
-      "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
-      "sourceName": "Ars Technica",
-      "publishedAt": "2027-01-01T12:00:59.000Z",
-      "summary": "Physical AI trends to watch are remaking work, war, and robotics supply chains.",
-      "category": "Robotics",
-      "score": 49.312
-    },
-    {
       "id": "medical-imaging-how-x-ray-ct-ultrasound-pet-and-mri-work-m2tj8d",
       "title": "Medical Imaging: How X-Ray, CT, Ultrasound, Pet and MRI Work",
       "url": "https://iamtechartist.com/medical-imaging/",
@@ -208,6 +198,16 @@
       "summary": "",
       "category": "AI",
       "score": 49.023
+    },
+    {
+      "id": "physical-ai-s-big-year-came-with-warning-signs-of-a-possible-9qeffu",
+      "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+      "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+      "sourceName": "Ars Technica",
+      "publishedAt": "2027-01-01T12:00:59.000Z",
+      "summary": "Physical AI trends to watch are remaking work, war, and robotics supply chains.",
+      "category": "Robotics",
+      "score": 48.567
     },
     {
       "id": "openai-begins-rolling-out-gpt-6-astra-c7v0s0",
@@ -230,6 +230,16 @@
       "score": 47.939
     },
     {
+      "id": "anthropic-removes-claude-feature-that-silently-scanned-your--jt3tas",
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-29T11:12:53Z",
+      "summary": "",
+      "category": "AI",
+      "score": 47.046
+    },
+    {
       "id": "cybersecurity-researchers-aren-t-happy-about-the-guardrails--1efk70",
       "title": "Cybersecurity researchers aren't happy about the guardrails on Anthropic's Fable",
       "url": "https://techcrunch.com/2026/06/10/cybersecurity-researchers-arent-happy-about-the-guardrails-on-anthropics-fable/",
@@ -238,6 +248,36 @@
       "summary": "",
       "category": "AI",
       "score": 45.771
+    },
+    {
+      "id": "anthropic-apologizes-for-invisible-claude-fable-guardrails-e6sxyj",
+      "title": "Anthropic apologizes for invisible Claude Fable guardrails",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/948280/anthropic-claude-fable-invisible-distillation-guardrail",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-06-11T12:05:02Z",
+      "summary": "",
+      "category": "AI",
+      "score": 45.709
+    },
+    {
+      "id": "shift-will-clean-homes-for-free-to-train-future-robots-j6g53n",
+      "title": "Shift will clean homes for free to train future robots",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/939765/ai-training-data-startup-shift-free-cleaning",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-05-29T19:16:32Z",
+      "summary": "",
+      "category": "Robotics",
+      "score": 45.283
+    },
+    {
+      "id": "websites-are-closing-their-doors-to-ai-agents-k64ikh",
+      "title": "Websites are closing their doors to AI agents",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1013195/ai-agents-blocked-web",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-10-18T14:58:10Z",
+      "summary": "",
+      "category": "AI",
+      "score": 45.204
     },
     {
       "id": "ai-on-artificial-intelligence-open-network-35szny",
@@ -257,7 +297,7 @@
       "publishedAt": "2026-12-29T15:00:00.000Z",
       "summary": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
       "category": "AI",
-      "score": 44.499
+      "score": 44.322
     },
     {
       "id": "pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-a-tia2gr",
@@ -268,6 +308,16 @@
       "summary": "Awareness of predators seems to spread like a contagion through gaze networks.",
       "category": "AI",
       "score": 44.067
+    },
+    {
+      "id": "one-hacker-used-ai-agents-and-a-few-thousand-dollars-to-brea-fmtzdf",
+      "title": "One hacker used AI agents and a few thousand dollars to break into 100 sites",
+      "url": "https://www.reuters.com/legal/government/how-one-hacker-used-ai-agents-few-thousand-dollars-break-into-scores-sites-2026-10-19/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-10-19T13:16:59Z",
+      "summary": "",
+      "category": "AI",
+      "score": 43.903
     },
     {
       "id": "if-you-are-still-calling-ai-artificial-intelligence-you-are--isxrjv",
@@ -285,16 +335,6 @@
       "url": "https://www.vox.com/future-perfect/2018/12/21/18126576/ai-artificial-intelligence-machine-learning-safety-alignment",
       "sourceName": "Hacker News",
       "publishedAt": "2018-12-21T16:35:01Z",
-      "summary": "",
-      "category": "AI",
-      "score": 43.699
-    },
-    {
-      "id": "ai-show-artificial-intelligence-news-in-a-podcast-izvsvy",
-      "title": "AI Show - artificial intelligence news in a podcast",
-      "url": "http://aishow.org",
-      "sourceName": "Hacker News",
-      "publishedAt": "2010-03-23T21:36:01Z",
       "summary": "",
       "category": "AI",
       "score": 43.699
@@ -320,16 +360,6 @@
       "score": 43.699
     },
     {
-      "id": "quartz-has-acquired-intelligentsia-ai-an-artificial-intellig-gfmk84",
-      "title": "Quartz has acquired Intelligentsia.ai, an artificial intelligence research firm",
-      "url": "https://qz.com/887545/quartz-has-acquired-intelligentsia-ai-an-artificial-intelligence-research-firm/",
-      "sourceName": "Hacker News",
-      "publishedAt": "2017-01-18T21:52:30Z",
-      "summary": "",
-      "category": "AI",
-      "score": 43.602
-    },
-    {
       "id": "liquid-robotics-robot-vehicle-journeys-9-000-miles-across-th-yytsbf",
       "title": "Liquid Robotics’ robot vehicle journeys 9,000 miles across the Pacific Ocean",
       "url": "http://venturebeat.com/2012/12/05/liquid-robotics-robot-vehicle-journeys-9000-miles-across-the-pacific-ocean/",
@@ -350,66 +380,6 @@
       "score": 43.602
     },
     {
-      "id": "which-jobs-will-ai-artificial-intelligence-kill-f8du5g",
-      "title": "Which jobs will AI (Artificial Intelligence) kill?",
-      "url": "http://www.datasciencecentral.com/profiles/blogs/which-jobs-will-ai-artificial-intelligence-kill?xg_source=activity",
-      "sourceName": "Hacker News",
-      "publishedAt": "2016-02-17T16:49:18Z",
-      "summary": "",
-      "category": "AI",
-      "score": 43.477
-    },
-    {
-      "id": "gen-ai-artificial-intelligence-and-the-future-of-work-imf-j4ne8a",
-      "title": "Gen-AI: Artificial Intelligence and the Future of Work (IMF)",
-      "url": "https://www.imf.org/en/Publications/Staff-Discussion-Notes/Issues/2024/01/14/Gen-AI-Artificial-Intelligence-and-the-Future-of-Work-542379",
-      "sourceName": "Hacker News",
-      "publishedAt": "2024-01-28T08:40:06Z",
-      "summary": "",
-      "category": "AI",
-      "score": 43.477
-    },
-    {
-      "id": "workplace-ai-how-artificial-intelligence-will-transform-the--wq3dz7",
-      "title": "Workplace AI: How artificial intelligence will transform the workday",
-      "url": "https://www.bbc.com/worklife/article/20230515-workplace-ai-how-artificial-intelligence-will-transform-the-workday",
-      "sourceName": "Hacker News",
-      "publishedAt": "2023-05-19T17:32:18Z",
-      "summary": "",
-      "category": "AI",
-      "score": 43.477
-    },
-    {
-      "id": "spy-vs-ai-how-artificial-intelligence-will-remake-espionage-ur2uvw",
-      "title": "Spy vs. AI: How Artificial Intelligence Will Remake Espionage",
-      "url": "https://www.foreignaffairs.com/united-states/spy-vs-ai",
-      "sourceName": "Hacker News",
-      "publishedAt": "2025-01-31T18:00:45Z",
-      "summary": "",
-      "category": "AI",
-      "score": 43.477
-    },
-    {
-      "id": "ai-dr-artificial-intelligence-didn-t-read-48h5yw",
-      "title": "AI;DR: Artificial Intelligence, Didn't Read",
-      "url": "https://indieweb.org/ai;dr",
-      "sourceName": "Hacker News",
-      "publishedAt": "2023-04-20T10:36:56Z",
-      "summary": "",
-      "category": "AI",
-      "score": 43.477
-    },
-    {
-      "id": "django-ai-artificial-intelligence-for-django-6935u5",
-      "title": "Django-Ai: Artificial Intelligence for Django",
-      "url": "https://github.com/math-a3k/django-ai",
-      "sourceName": "Hacker News",
-      "publishedAt": "2017-11-13T14:51:13Z",
-      "summary": "",
-      "category": "AI",
-      "score": 43.477
-    },
-    {
       "id": "hi-robot-why-robotics-and-language-need-each-other-1btoze",
       "title": "Hi, robot: Why robotics and language need each other",
       "url": "https://knowablemagazine.org/article/technology/2020/teaching-robots-to-talk",
@@ -418,56 +388,6 @@
       "summary": "",
       "category": "Robotics",
       "score": 43.477
-    },
-    {
-      "id": "the-ai-daily-brief-formerly-the-ai-breakdown-artificial-inte-7k9v29",
-      "title": "The AI Daily Brief(Formerly the AI Breakdown): Artificial Intelligence News",
-      "url": "https://podcasts.apple.com/us/podcast/the-ai-daily-brief-formerly-the-ai-breakdown/id1680633614",
-      "sourceName": "Hacker News",
-      "publishedAt": "2024-05-30T03:45:27Z",
-      "summary": "",
-      "category": "AI",
-      "score": 43.301
-    },
-    {
-      "id": "lyrebird-ai-using-artificial-intelligence-to-enable-creative-8qmll1",
-      "title": "Lyrebird AI: Using artificial intelligence to enable creative expression",
-      "url": "https://www.descript.com/lyrebird",
-      "sourceName": "Hacker News",
-      "publishedAt": "2022-05-06T05:56:51Z",
-      "summary": "",
-      "category": "AI",
-      "score": 43.301
-    },
-    {
-      "id": "forbes-ai-artificial-intelligence-lessons-from-the-world-ser-eq8so6",
-      "title": "Forbes: AI (Artificial Intelligence) Lessons from the World Series",
-      "url": "https://www.forbes.com/sites/tomtaulli/2020/11/01/ai-artificial-intelligence-lessons-from-the-world-series/",
-      "sourceName": "Hacker News",
-      "publishedAt": "2020-11-02T15:14:17Z",
-      "summary": "",
-      "category": "AI",
-      "score": 43.301
-    },
-    {
-      "id": "how-spirit-ai-uses-artificial-intelligence-to-level-up-game--m2u3v1",
-      "title": "How Spirit AI uses artificial intelligence to level up game communities",
-      "url": "https://venturebeat.com/2018/06/17/how-spirit-ai-uses-artificial-intelligence-to-level-up-game-communities/",
-      "sourceName": "Hacker News",
-      "publishedAt": "2018-06-17T20:09:49Z",
-      "summary": "",
-      "category": "AI",
-      "score": 43.301
-    },
-    {
-      "id": "ai-artificial-intelligence-or-agonistes-intentionale-lqlgcx",
-      "title": "AI: Artificial Intelligence or Agonistes Intentionale",
-      "url": "http://7ctos.com/blog/2016/6/3/ai-artificial-intelligence-or-agonistes-intentionale",
-      "sourceName": "Hacker News",
-      "publishedAt": "2016-06-03T20:22:26Z",
-      "summary": "",
-      "category": "AI",
-      "score": 43.301
     },
     {
       "id": "moley-robotics-robot-chef-makes-gourmet-food-6c18qk",
@@ -547,7 +467,7 @@
       "publishedAt": "2026-12-21T16:00:00.000Z",
       "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
       "category": "AI",
-      "score": 43.028
+      "score": 43.025
     },
     {
       "id": "advancing-frontier-cyber-defense-with-gemini-titanium-r7z3xb",
@@ -598,16 +518,6 @@
       "summary": "",
       "category": "Machine Learning",
       "score": 41.976
-    },
-    {
-      "id": "hardening-neural-networks-for-space-mwpad9",
-      "title": "Hardening Neural Networks for Space",
-      "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-26T00:19:57Z",
-      "summary": "",
-      "category": "Machine Learning",
-      "score": 41.686
     },
     {
       "id": "optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb-o4k8nl",
@@ -830,26 +740,6 @@
       "score": 40.431
     },
     {
-      "id": "first-faithful-interactive-realistic-simulation-ready-twins-tvoez3",
-      "title": "FIRST: Faithful, Interactive, Realistic, Simulation-ready Twins",
-      "url": "http://arxiv.org/abs/2612.51199v1",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-31T18:59:55.000Z",
-      "summary": "Interactive digital twins must remain faithful to the captured world, even under physics and object rearrangement. Yet existing methods alter the observed geometry and appearance, leave objects incomplete, or produce phy",
-      "category": "Research",
-      "score": 40.428
-    },
-    {
-      "id": "worldrw-consistent-long-range-world-generation-by-learning-t-eqebk3",
-      "title": "WorldRW: Consistent Long-Range World Generation by Learning to Read and Write an Online 3D Gaussian Scene",
-      "url": "http://arxiv.org/abs/2612.51197v1",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-31T18:59:43.000Z",
-      "summary": "Video world models can turn a single image into a long, camera-controlled exploration, but keeping the generated world consistent as it is extended remains difficult. This requires a memory of what has been generated, ye",
-      "category": "Research",
-      "score": 40.428
-    },
-    {
       "id": "focusbranch-2-fast-few-pixel-robustness-verification-on-gpus-8an5ba",
       "title": "FocusBranch 2: Fast Few-Pixel Robustness Verification on GPUs",
       "url": "http://arxiv.org/abs/2612.49125v1",
@@ -878,16 +768,6 @@
       "summary": "In the parity learning problem, an unknown vector $x\\in\\mathbb{F}_2^n$ is to be recovered from a stream of random linear equations in $x$. In a seminal paper, Raz (FOCS 2016) proved that every learner requires $Ω(n^2)$ b",
       "category": "Research",
       "score": 40.427
-    },
-    {
-      "id": "dreamone-video-only-dreaming-enables-self-improving-unified--krbxe1",
-      "title": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
-      "url": "http://arxiv.org/abs/2612.51192v1",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-31T18:58:47.000Z",
-      "summary": "We aim to unlock the full potential of world-action models (WAMs) in transferring their rich video knowledge of physical interactions and language grounding to robotic actions, particularly for generalization to unseen t",
-      "category": "Research",
-      "score": 40.426
     },
     {
       "id": "dispatch-early-keep-reviewing-persistent-false-alarms-in-dro-q9oadr",
@@ -930,6 +810,36 @@
       "score": 40.426
     },
     {
+      "id": "first-faithful-interactive-realistic-simulation-ready-twins-tvoez3",
+      "title": "FIRST: Faithful, Interactive, Realistic, Simulation-ready Twins",
+      "url": "http://arxiv.org/abs/2612.51199v1",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-31T18:59:55.000Z",
+      "summary": "Interactive digital twins must remain faithful to the captured world, even under physics and object rearrangement. Yet existing methods alter the observed geometry and appearance, leave objects incomplete, or produce phy",
+      "category": "Research",
+      "score": 39.906
+    },
+    {
+      "id": "worldrw-consistent-long-range-world-generation-by-learning-t-eqebk3",
+      "title": "WorldRW: Consistent Long-Range World Generation by Learning to Read and Write an Online 3D Gaussian Scene",
+      "url": "http://arxiv.org/abs/2612.51197v1",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-31T18:59:43.000Z",
+      "summary": "Video world models can turn a single image into a long, camera-controlled exploration, but keeping the generated world consistent as it is extended remains difficult. This requires a memory of what has been generated, ye",
+      "category": "Research",
+      "score": 39.905
+    },
+    {
+      "id": "dreamone-video-only-dreaming-enables-self-improving-unified--krbxe1",
+      "title": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
+      "url": "http://arxiv.org/abs/2612.51192v1",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-31T18:58:47.000Z",
+      "summary": "We aim to unlock the full potential of world-action models (WAMs) in transferring their rich video knowledge of physical interactions and language grounding to robotic actions, particularly for generalization to unseen t",
+      "category": "Research",
+      "score": 39.904
+    },
+    {
       "id": "silent-influence-how-minimal-inter-agent-context-shapes-llm--o06art",
       "title": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
       "url": "http://arxiv.org/abs/2612.51184v1",
@@ -937,7 +847,7 @@
       "publishedAt": "2026-12-31T18:57:20.000Z",
       "summary": "Language models are increasingly deployed as agents that interact with other agents, raising the possibility that information from prior interactions may shape subsequent behavior. We investigate whether a minimal amount",
       "category": "Research",
-      "score": 40.424
+      "score": 39.902
     },
     {
       "id": "clio-long-video-generation-with-memory-caching-sue16u",
@@ -947,7 +857,7 @@
       "publishedAt": "2026-12-31T18:56:41.000Z",
       "summary": "Long video generation requires models to maintain visual fidelity, temporal coherence, and semantic consistency across many scenes. Diffusion Transformers provide strong generative backbones, but scaling them to long dur",
       "category": "Research",
-      "score": 40.423
+      "score": 39.901
     },
     {
       "id": "low-count-whole-body-pet-denoising-with-a-residual-scaled-di-y1cd68",
@@ -957,7 +867,7 @@
       "publishedAt": "2026-12-31T18:55:33.000Z",
       "summary": "Objective: Low-count positron emission tomography (PET) reduces radiation dose or scan time but degrades image quality and quantification. Many diffusion-based denoisers start sampling from pure Gaussian noise and use th",
       "category": "Research",
-      "score": 40.421
+      "score": 39.9
     },
     {
       "id": "cross-solver-multibody-modelling-and-verification-with-langu-amuu0m",
@@ -967,7 +877,7 @@
       "publishedAt": "2026-12-31T18:55:31.000Z",
       "summary": "Multibody dynamics models are routinely exchanged across maximal-coordinate differential-algebraic engines, minimal-coordinate recursive formulations, and symbolic network tools whose reference frames, inertia convention",
       "category": "Research",
-      "score": 40.421
+      "score": 39.9
     },
     {
       "id": "high-dimensional-bayesian-inversion-with-black-box-simulator-x5pdc7",
@@ -977,7 +887,7 @@
       "publishedAt": "2026-12-31T18:53:58.000Z",
       "summary": "Efficient black-box simulation models are fundamental in hydrology and subsurface characterization due to their accuracy in mimicking complex subsurface processes. However, they do not provide practical ways to compute d",
       "category": "Research",
-      "score": 40.419
+      "score": 39.898
     },
     {
       "id": "supervised-extrapolation-of-quantum-many-body-eigenstates-wi-tlzoa0",
@@ -987,7 +897,7 @@
       "publishedAt": "2026-12-31T18:50:58.000Z",
       "summary": "Amongst quantum manybody methods exact diagonalization enjoys the unique advantage of producing the exact eigenstates of many-body Hamiltonians when not limited by the exponential growth of the many-body Hilbert space. H",
       "category": "Research",
-      "score": 40.414
+      "score": 39.893
     },
     {
       "id": "lego-sam-segment-any-lego-model-through-chain-of-disassembly-2zg3gs",
@@ -997,7 +907,7 @@
       "publishedAt": "2026-12-31T18:49:35.000Z",
       "summary": "This paper introduces LEGO SAM, the first 3D segmentation framework for partitioning LEGO models into semantic parts. To start, we formulate LEGO segmentation at atom level with our generalized LEGO-Atomizer to bypass am",
       "category": "Research",
-      "score": 40.412
+      "score": 39.892
     },
     {
       "id": "derived-rigid-bodies-in-global-coordinate-multibody-daes-hyb-w0sh24",
@@ -1007,7 +917,7 @@
       "publishedAt": "2026-12-31T18:46:39.000Z",
       "summary": "Global-coordinate differential-algebraic equation (DAE) solvers couple rigid bodies, structural finite elements, contact, and nonholonomic constraints through local interfaces, yet articulated subassemblies introduce lar",
       "category": "Research",
-      "score": 40.408
+      "score": 39.888
     },
     {
       "id": "sapience-a-hybrid-architecture-for-long-context-reasoning-an-1b7oaz",
@@ -1017,7 +927,7 @@
       "publishedAt": "2026-12-31T18:45:25.000Z",
       "summary": "Frontier models meet long inputs by widening the context window. Complementary learning systems theory predicts that a transformer alone is incomplete: like a neocortex without a hippocampus, one substrate cannot serve b",
       "category": "Research",
-      "score": 40.406
+      "score": 39.886
     },
     {
       "id": "i-init-imu-only-initialization-for-learning-inertial-odometr-upndke",
@@ -1027,7 +937,7 @@
       "publishedAt": "2026-12-31T18:42:38.000Z",
       "summary": "State initialization in simultaneous localization and mapping (SLAM) typically relies on exteroceptive sensors or ground-truth states. However, exteroceptive sensors might fail under challenging conditions, such as aggre",
       "category": "Research",
-      "score": 40.401
+      "score": 39.882
     },
     {
       "id": "lafree-world-model-label-free-pretraining-for-action-conditi-xttge",
@@ -1037,7 +947,7 @@
       "publishedAt": "2026-12-31T18:42:34.000Z",
       "summary": "World models that plan from images usually need an action label for every step of every episode. LaFreeWM needs labels for only a few: it trains a compact encoder and latent dynamics model end to end on unlabeled video a",
       "category": "Research",
-      "score": 40.401
+      "score": 39.882
     },
     {
       "id": "it-takes-two-learning-from-replayed-robot-failures-via-proac-8vl7b7",
@@ -1047,7 +957,7 @@
       "publishedAt": "2026-12-31T18:41:57.000Z",
       "summary": "A failed trial reveals where a vision-language-action (VLA) policy struggles but offers no example of a better action. We introduce RoboITT, a post-training method that replays a failed trial at two points. A proactive t",
       "category": "Research",
-      "score": 40.4
+      "score": 39.881
     },
     {
       "id": "understanding-state-tracking-in-multimodal-llms-a-study-of-f-butv6l",
@@ -1057,7 +967,7 @@
       "publishedAt": "2026-12-31T18:41:19.000Z",
       "summary": "State tracking asks a model to answer questions about the state that a sequence of updates produces. A multimodal large language model can answer such a question correctly under two orders of the same updates even when t",
       "category": "Research",
-      "score": 40.399
+      "score": 39.88
     },
     {
       "id": "modeling-longitudinal-patient-states-with-an-ehr-world-model-omd7tt",
@@ -1067,7 +977,7 @@
       "publishedAt": "2026-12-31T18:39:54.000Z",
       "summary": "Medical world models offer a framework for representing evolving patient states and anticipating future clinical outcomes. Longitudinal electronic health records (EHRs) provide a rich foundation for this goal, but their ",
       "category": "Research",
-      "score": 40.397
+      "score": 39.879
     },
     {
       "id": "sign-symmetric-perturbation-credit-for-rlvr-reward-free-neut-q9qtve",
@@ -1077,7 +987,7 @@
       "publishedAt": "2026-12-31T18:39:34.000Z",
       "summary": "Outcome-supervised reinforcement learning with verifiable rewards (RLVR) improves reasoning without critics, yet uniform credit fails under perturbed premises by conflating prompt-coupled steps with boilerplate and trigg",
       "category": "Research",
-      "score": 40.397
+      "score": 39.878
     },
     {
       "id": "post-linearization-physical-state-realization-for-constraine-w5smpj",
@@ -1087,7 +997,7 @@
       "publishedAt": "2026-12-31T18:38:42.000Z",
       "summary": "Multibody solvers linearize constrained rigid-flexible systems in independent states selected by numerical pivoting or tangent-space orthogonalization. At moving operating points of rolling vehicles or spinning rotorcraf",
       "category": "Research",
-      "score": 40.395
+      "score": 39.877
     },
     {
       "id": "forgetting-is-the-easy-part-what-continual-learning-actually-lrdrvt",
@@ -1097,7 +1007,7 @@
       "publishedAt": "2026-12-31T18:36:50.000Z",
       "summary": "A deployed language model stays fixed, whereas the libraries and facts it was trained on continue to change. We ask what continued training from a store of versioned facts must contain for a model to retain prior knowled",
       "category": "Research",
-      "score": 40.393
+      "score": 39.874
     },
     {
       "id": "scaffolding-compression-not-latent-composition-controlled-gr-n3rf2v",
@@ -1107,7 +1017,7 @@
       "publishedAt": "2026-12-31T18:32:32.000Z",
       "summary": "Variable-loop transformers spend test-time compute vertically by repeating a recurrent layer block L times per token, rather than horizontally via longer Chain-of-Thought (CoT) traces. One might expect length-penalized r",
       "category": "Research",
-      "score": 40.386
+      "score": 39.869
     },
     {
       "id": "generalization-under-imperfect-geometry-an-empirical-study-o-wzkq8f",
@@ -1117,7 +1027,7 @@
       "publishedAt": "2026-12-31T18:32:10.000Z",
       "summary": "Code-based robot-use agents (RUAs) have achieved high success rates on manipulation benchmarks ranging from tabletop grasping to complex kitchen tasks. Humans continuously adjust their reach by observing their hands as t",
       "category": "Research",
-      "score": 40.386
+      "score": 39.868
     },
     {
       "id": "understanding-the-principles-and-techniques-of-efficient-llm-3fc504",
@@ -1127,7 +1037,7 @@
       "publishedAt": "2026-12-31T18:28:11.000Z",
       "summary": "On the same phone, a language model can process a prompt faster on the GPU and generate subsequent tokens faster on the CPU. On a server, batch size offers a way to balance aggregate throughput and responsiveness for ind",
       "category": "Research",
-      "score": 40.379
+      "score": 39.863
     },
     {
       "id": "the-weight-of-intelligence-how-many-experts-does-a-robot-nee-bb5co0",
@@ -1137,7 +1047,7 @@
       "publishedAt": "2026-12-31T18:27:28.000Z",
       "summary": "Large language models (LLMs) are a promising path to general robots: as robot-use agents (RUAs), they take on new tasks without any robot-specific training. The capable ones, however, are very large. DeepSeek V4.1 Flash ",
       "category": "Research",
-      "score": 40.378
+      "score": 39.862
     },
     {
       "id": "post-training-compression-of-triangle-splatting-with-geometr-wippun",
@@ -1147,7 +1057,7 @@
       "publishedAt": "2026-12-31T18:27:18.000Z",
       "summary": "Triangle Splatting represents a scene with millions of triangles, and one trained model takes hundreds of megabytes. This paper proposes a codec that compresses a trained model without training images, cameras, or retrai",
       "category": "Research",
-      "score": 40.378
+      "score": 39.862
     },
     {
       "id": "when-does-scheduling-help-rules-fixed-periods-and-a-learning-2guvde",
@@ -1157,7 +1067,7 @@
       "publishedAt": "2026-12-31T18:25:58.000Z",
       "summary": "Phones and other battery-powered devices that share data without a dependable network must decide when to send as well as what. Delta-state CRDTs reduce what replicas exchange but leave the timing open. We compare four w",
       "category": "Research",
-      "score": 40.376
+      "score": 39.86
     },
     {
       "id": "catch-conservative-analytic-tile-coverage-hierarchy-for-nonl-obrjq5",
@@ -1167,7 +1077,7 @@
       "publishedAt": "2026-12-31T18:24:31.000Z",
       "summary": "CATCH (Conservative Analytic Tile Coverage Hierarchy) is a training-free method for deciding which image tiles a 3D Gaussian can reach through nonlinear and rolling-shutter cameras. It replaces 3DGUT's 7-point Unscented ",
       "category": "Research",
-      "score": 40.374
+      "score": 39.858
     },
     {
       "id": "personalosworld-benchmarking-persistent-personal-agents-in-r-pqdpkm",
@@ -1177,7 +1087,7 @@
       "publishedAt": "2026-12-31T18:23:48.000Z",
       "summary": "AI agents are increasingly expected to act as persistent personal stewards rather than single-episode task solvers, yet existing benchmarks either test history-free single-session GUIs or abstract personal life into text",
       "category": "Research",
-      "score": 40.373
+      "score": 39.857
     },
     {
       "id": "retrieve-expand-decide-a-modular-design-framework-for-long-t-2ehzdy",
@@ -1187,7 +1097,37 @@
       "publishedAt": "2026-12-31T18:23:02.000Z",
       "summary": "Long-term memory systems have moved well beyond single-step retrieval, yet the retriever remains virtually the only reusable component, leaving strong mechanisms across systems unable to work together. We propose RED, a ",
       "category": "Research",
-      "score": 40.372
+      "score": 39.856
+    },
+    {
+      "id": "stewart-brand-has-died-xeq2mr",
+      "title": "Stewart Brand has died",
+      "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+      "sourceName": "Hacker News",
+      "publishedAt": "2027-01-02T02:42:33Z",
+      "summary": "",
+      "category": "Tech",
+      "score": 19.947
+    },
+    {
+      "id": "174-new-polymarket-accounts-bet-18-6x-normal-before-the-iran-gj4lmz",
+      "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
+      "url": "https://www.petervijeh.com/projects/iran-strike",
+      "sourceName": "Hacker News",
+      "publishedAt": "2027-01-02T01:59:26Z",
+      "summary": "",
+      "category": "Tech",
+      "score": 19.723
+    },
+    {
+      "id": "starcraft-ghost-full-game-restored-mostly-trt60r",
+      "title": "StarCraft Ghost Full Game Restored (Mostly)",
+      "url": "https://ghost.hack.build",
+      "sourceName": "Hacker News",
+      "publishedAt": "2027-01-02T04:13:42Z",
+      "summary": "",
+      "category": "Tech",
+      "score": 19.202
     },
     {
       "id": "trellis-3-kwq3t6",
@@ -1197,7 +1137,27 @@
       "publishedAt": "2027-01-01T17:06:58Z",
       "summary": "",
       "category": "Tech",
-      "score": 19.796
+      "score": 19.067
+    },
+    {
+      "id": "openaudible-has-been-discontinued-tegy1h",
+      "title": "OpenAudible has been discontinued",
+      "url": "https://openaudible.org/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2027-01-02T00:52:42Z",
+      "summary": "",
+      "category": "Tech",
+      "score": 19.056
+    },
+    {
+      "id": "detecting-speech-without-ai-in-just-18-kib-of-c-w88vrn",
+      "title": "Detecting speech without AI in just 18 KiB of C",
+      "url": "https://arxiv.org/abs/2612.49265",
+      "sourceName": "Hacker News",
+      "publishedAt": "2027-01-01T20:54:03Z",
+      "summary": "",
+      "category": "Tech",
+      "score": 18.96
     },
     {
       "id": "the-1931-joy-of-cooking-s-epub-is-ready-for-your-phone-or-e--ltevop",
@@ -1207,7 +1167,47 @@
       "publishedAt": "2027-01-01T20:14:16Z",
       "summary": "",
       "category": "Tech",
-      "score": 19.521
+      "score": 18.898
+    },
+    {
+      "id": "is-there-anything-left-in-the-dream-of-cold-fusion-m8vpce",
+      "title": "Is there anything left in the dream of cold fusion?",
+      "url": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2027-01-01T22:25:11Z",
+      "summary": "",
+      "category": "Tech",
+      "score": 18.829
+    },
+    {
+      "id": "outperforming-rust-s-hashmap-with-300-lines-of-c-qkqw8h",
+      "title": "Outperforming Rust's HashMap with 300 Lines of C",
+      "url": "https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2027-01-01T23:40:58Z",
+      "summary": "",
+      "category": "Tech",
+      "score": 18.815
+    },
+    {
+      "id": "what-if-the-bottleneck-is-software-demand-not-supply-igy6t8",
+      "title": "What if the bottleneck is software demand, not supply?",
+      "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2027-01-01T15:43:02Z",
+      "summary": "",
+      "category": "Tech",
+      "score": 18.744
+    },
+    {
+      "id": "weirdstuff-warehouse-reopens-ycn1mo",
+      "title": "Weirdstuff Warehouse Reopens",
+      "url": "https://weirdstuff.com/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2027-01-01T22:17:40Z",
+      "summary": "",
+      "category": "Tech",
+      "score": 18.729
     }
   ]
 }
